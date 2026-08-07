@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[medclbyMrSandcrfat test]": "Lokalt hospital",
+  "Assets.DESCRIPTION[medclbyMrSandcrfat test]": "Lille hospital til 150 patienter",
+  "Assets.UPGRADE_NAME[scext1]": "Garage med parkering",
+  "Assets.UPGRADE_DESCRIPTION[scext1]": "Ekstra garage til 5 ambulancer",
+  "Assets.UPGRADE_NAME[scext2]": "Udvidelsesfløj med park",
+  "Assets.UPGRADE_DESCRIPTION[scext2]": "Udvidelsesfløj med park til 150 patienter"
+}

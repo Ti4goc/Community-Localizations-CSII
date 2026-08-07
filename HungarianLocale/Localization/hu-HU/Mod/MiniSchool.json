@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[MiniElementarySchool]": "Kis általános iskola",
+  "Assets.DESCRIPTION[MiniElementarySchool]": "Kis iskola 340 tanuló számára",
+  "Assets.UPGRADE_NAME[ext1]": "Iskolai parkoló",
+  "Assets.UPGRADE_DESCRIPTION[ext1]": "Kizárólag dolgozók számára",
+  "Assets.UPGRADE_NAME[ext2]": "Hátsó udvar",
+  "Assets.UPGRADE_DESCRIPTION[ext2]": "A fejlesztés elhelyezésekor átjáró jelenik meg az épületen keresztül. Játszótér, sportpálya és színpad"
+}

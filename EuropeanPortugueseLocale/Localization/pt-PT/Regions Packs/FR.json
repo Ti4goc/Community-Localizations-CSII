@@ -1,0 +1,189 @@
+﻿{
+  "Assets.NAME[FR Pack Filter]": "Pacote Francês",
+  "Assets.DESCRIPTION[FR Pack Filter]": "Pacote Francês",
+
+  "Assets.NAME[FR_CityHall01]": "Câmara municipal francesa",
+  "Assets.DESCRIPTION[FR_CityHall01]": "Um majestoso centro de governação que encarna o património da cidade, reduzindo os custos de importação e as taxas de juro dos empréstimos. Pode ser expandida com um gabinete de planeamento urbano e um tribunal municipal.",
+
+  "Assets.NAME[FR_CityHall01_Ext01]": "Tribunal municipal",
+  "Assets.DESCRIPTION[FR_CityHall01_Ext01]": "Reforça o sistema judiciário local, reduzindo efetivamente a taxa de criminalidade em toda a cidade.",
+  "Assets.UPGRADE_NAME[FR_CityHall01_Ext01]": "Tribunal municipal",
+  "Assets.UPGRADE_DESCRIPTION[FR_CityHall01_Ext01]": "Reforça o sistema judiciário local, reduzindo efetivamente a taxa de criminalidade em toda a cidade.",
+
+  "Assets.NAME[FR_CityHall01_Ext02]": "Gabinete de planeamento urbano",
+  "Assets.DESCRIPTION[FR_CityHall01_Ext02]": "Aumenta a eficiência dos urbanistas, resultando em menores custos de melhoria dos edifícios zonados.",
+  "Assets.UPGRADE_NAME[FR_CityHall01_Ext02]": "Gabinete de planeamento urbano",
+  "Assets.UPGRADE_DESCRIPTION[FR_CityHall01_Ext02]": "Aumenta a eficiência dos urbanistas, resultando em menores custos de melhoria dos edifícios zonados.",
+
+  "Assets.NAME[FR_Hospital]": "Hospital francês",
+  "Assets.DESCRIPTION[FR_Hospital]": "Hospital central especializado no tratamento de doenças. Conta com departamentos com médicos de renome. Os jardins oferecem muito espaço e ar fresco para doentes e visitantes.",
+
+  "Assets.NAME[FR_HospitalExt01]": "Ala de extensão",
+  "Assets.DESCRIPTION[FR_HospitalExt01]": "Acrescenta uma grande ala de extensão ao edifício principal. À custa da vegetação, a capacidade de internamento aumenta consideravelmente. Também introduz vias de acesso lateral para ambulâncias, camiões de entregas e veículos de recolha de lixo.",
+  "Assets.UPGRADE_NAME[FR_HospitalExt01]": "Ala de extensão",
+  "Assets.UPGRADE_DESCRIPTION[FR_HospitalExt01]": "Acrescenta uma grande ala de extensão ao edifício principal. À custa da vegetação, a capacidade de internamento aumenta consideravelmente. Também introduz vias de acesso lateral para ambulâncias, camiões de entregas e veículos de recolha de lixo.",
+
+  "Assets.NAME[FR_MedicalCenter]": "Centro médico francês",
+  "Assets.DESCRIPTION[FR_MedicalCenter]": "Centro médico urbano para tratar lesões e urgências médicas.",
+
+  "Assets.NAME[FR_MedicalCenter Extension]": "Extensão do pátio",
+  "Assets.DESCRIPTION[FR_MedicalCenter Extension]": "Extensão do pátio com comodidades adicionais para doentes e familiares, aumentando a eficiência dos tratamentos e o bem-estar.",
+  "Assets.UPGRADE_NAME[FR_MedicalCenter Extension]": "Extensão do pátio",
+  "Assets.UPGRADE_DESCRIPTION[FR_MedicalCenter Extension]": "Extensão do pátio com comodidades adicionais para doentes e familiares, aumentando a eficiência dos tratamentos e o bem-estar.",
+
+  "Assets.NAME[FR_FireStation01]": "Quartel de bombeiros francês",
+  "Assets.DESCRIPTION[FR_FireStation01]": "Um quartel bem equipado que alberga vários veículos de combate a incêndios. Desempenha um papel fundamental na prevenção de incêndios e na resposta a emergências na sua área de serviço. Pode ser expandido com expansão de garagem e anexo de resposta de emergência.",
+
+  "Assets.NAME[FR_FireStation01_Ext01]": "Expansão de garagem",
+  "Assets.DESCRIPTION[FR_FireStation01_Ext01]": "Aumenta a capacidade do quartel com dois espaços adicionais para veículos, permitindo uma resposta a emergências mais rápida e eficaz.",
+  "Assets.UPGRADE_NAME[FR_FireStation01_Ext01]": "Expansão de garagem",
+  "Assets.UPGRADE_DESCRIPTION[FR_FireStation01_Ext01]": "Aumenta a capacidade do quartel com dois espaços adicionais para veículos, permitindo uma resposta a emergências mais rápida e eficaz.",
+
+  "Assets.NAME[FR_FireStation01_Ext02]": "Anexo de resposta de emergência",
+  "Assets.DESCRIPTION[FR_FireStation01_Ext02]": "Expande o quartel com cinco espaços adicionais para veículos. Esta expansão reforça a capacidade de resposta rápida e a gestão de múltiplas emergências em simultâneo.",
+  "Assets.UPGRADE_NAME[FR_FireStation01_Ext02]": "Anexo de resposta de emergência",
+  "Assets.UPGRADE_DESCRIPTION[FR_FireStation01_Ext02]": "Expande o quartel com cinco espaços adicionais para veículos. Esta expansão reforça a capacidade de resposta rápida e a gestão de múltiplas emergências em simultâneo.",
+
+  "Assets.NAME[FR_FireHouse01]": "Posto de bombeiros francês",
+  "Assets.DESCRIPTION[FR_FireHouse01]": "Um posto de bombeiros rural que alberga alguns veículos de combate a incêndios, focado na prevenção rápida e eficiente de incêndios na sua área de cobertura. Pode ser expandido com garagem de resposta rápida, dormitório de bombeiros, expansão de garagem e depósito de resposta rápida.",
+
+  "Assets.NAME[FR_FireHouse01_Ext01]": "Garagem de resposta rápida",
+  "Assets.DESCRIPTION[FR_FireHouse01_Ext01]": "Acomoda duas unidades rápidas adicionais, permitindo mobilizações de emergência mais céleres.",
+  "Assets.UPGRADE_NAME[FR_FireHouse01_Ext01]": "Garagem de resposta rápida",
+  "Assets.UPGRADE_DESCRIPTION[FR_FireHouse01_Ext01]": "Acomoda duas unidades rápidas adicionais, permitindo mobilizações de emergência mais céleres.",
+
+  "Assets.NAME[FR_FireHouse01_Ext02]": "Dormitório de bombeiros",
+  "Assets.DESCRIPTION[FR_FireHouse01_Ext02]": "Área de descanso que aumenta a prontidão dos bombeiros, garantindo tempos de resposta mais rápidos em situações de emergência.",
+  "Assets.UPGRADE_NAME[FR_FireHouse01_Ext02]": "Dormitório de bombeiros",
+  "Assets.UPGRADE_DESCRIPTION[FR_FireHouse01_Ext02]": "Área de descanso que aumenta a prontidão dos bombeiros, garantindo tempos de resposta mais rápidos em situações de emergência.",
+
+  "Assets.NAME[FR_FireHouse01_Ext03]": "Expansão de garagem",
+  "Assets.DESCRIPTION[FR_FireHouse01_Ext03]": "Expande a capacidade com garagens adicionais e uma área de ginásio, aumentando tanto a disponibilidade de veículos como a preparação física dos bombeiros.",
+  "Assets.UPGRADE_NAME[FR_FireHouse01_Ext03]": "Expansão de garagem",
+  "Assets.UPGRADE_DESCRIPTION[FR_FireHouse01_Ext03]": "Expande a capacidade com garagens adicionais e uma área de ginásio, aumentando tanto a disponibilidade de veículos como a preparação física dos bombeiros.",
+
+  "Assets.NAME[FR_FireHouse01_Ext04]": "Depósito de resposta rápida",
+  "Assets.DESCRIPTION[FR_FireHouse01_Ext04]": "Melhora a prontidão de emergência com espaço extra para preparação mais rápida e maior armazenamento de equipamento.",
+  "Assets.UPGRADE_NAME[FR_FireHouse01_Ext04]": "Depósito de resposta rápida",
+  "Assets.UPGRADE_DESCRIPTION[FR_FireHouse01_Ext04]": "Melhora a prontidão de emergência com espaço extra para preparação mais rápida e maior armazenamento de equipamento.",
+
+  "Assets.NAME[FR_PoliceHQ]": "Sede da polícia francesa",
+  "Assets.DESCRIPTION[FR_PoliceHQ]": "Quartel-general das unidades de aplicação da lei da cidade, com instalações de detenção de grande dimensão, unidades de patrulha e intervenção, garantindo a segurança dos centros urbanos. Pode ser expandida com unidades de patrulha adicionais, medidas de vigilância e capacidade de detenção.",
+
+  "Assets.NAME[FR_PoliceHQ Facility Expansion]": "Expansão das instalações",
+  "Assets.DESCRIPTION[FR_PoliceHQ Facility Expansion]": "Adição moderna à sede, na sequência da renovação interior do edifício, que permitiu criar espaço extra para expansão da garagem subterrânea. A nova ala é utilizada por unidades de vigilância e o café melhora o bem-estar dos agentes.",
+  "Assets.UPGRADE_NAME[FR_PoliceHQ Facility Expansion]": "Expansão das instalações",
+  "Assets.UPGRADE_DESCRIPTION[FR_PoliceHQ Facility Expansion]": "Adição moderna à sede, na sequência da renovação interior do edifício, que permitiu criar espaço extra para expansão da garagem subterrânea. A nova ala é utilizada por unidades de vigilância e o café melhora o bem-estar dos agentes.",
+
+  "Assets.NAME[FR_PoliceHQ Extra Detention Cells]": "Celas de detenção adicionais",
+  "Assets.DESCRIPTION[FR_PoliceHQ Extra Detention Cells]": "Adiciona garagem extra e uma oficina de manutenção básica para viaturas de patrulha.",
+  "Assets.UPGRADE_NAME[FR_PoliceHQ Extra Detention Cells]": "Celas de detenção adicionais",
+  "Assets.UPGRADE_DESCRIPTION[FR_PoliceHQ Extra Detention Cells]": "Adiciona garagem extra e uma oficina de manutenção básica para viaturas de patrulha.",
+
+  "Assets.NAME[FR_PoliceStation01]": "Esquadra da polícia francesa",
+  "Assets.DESCRIPTION[FR_PoliceStation01]": "Centro nevrálgico da polícia local, com instalações para o pessoal, um pátio para viaturas de patrulha e uma pequena área de detenção. Desempenha um papel vital na manutenção da segurança pública. Pode ser expandida com expansão de garagem.",
+
+  "Assets.NAME[FR_PoliceStation01_Ext01]": "Expansão de garagem",
+  "Assets.DESCRIPTION[FR_PoliceStation01_Ext01]": "Aumenta a capacidade da esquadra com espaço adicional para veículos, permitindo uma resposta a emergências mais rápida e eficaz.",
+  "Assets.UPGRADE_NAME[FR_PoliceStation01_Ext01]": "Expansão de garagem",
+  "Assets.UPGRADE_DESCRIPTION[FR_PoliceStation01_Ext01]": "Aumenta a capacidade da esquadra com espaço adicional para veículos, permitindo uma resposta a emergências mais rápida e eficaz.",
+
+  "Assets.NAME[FR_ElementarySchool]": "Escola primária francesa",
+  "Assets.DESCRIPTION[FR_ElementarySchool]": "Este edifício decorativo de escola primária oferece um espaço de aprendizagem para crianças no centro da cidade. O espaçoso pátio proporciona espaço para brincadeiras entre as aulas.",
+
+  "Assets.NAME[FR_ElementarySchoolExt01]": "Salas envidraçadas no pátio",
+  "Assets.DESCRIPTION[FR_ElementarySchoolExt01]": "Duas salas envidraçadas adicionais com áreas de recreio no interior. Proporcionam muita luz para os dias de tempo frio ou mau.",
+  "Assets.UPGRADE_NAME[FR_ElementarySchoolExt01]": "Salas envidraçadas no pátio",
+  "Assets.UPGRADE_DESCRIPTION[FR_ElementarySchoolExt01]": "Duas salas envidraçadas adicionais com áreas de recreio no interior. Proporcionam muita luz para os dias de tempo frio ou mau.",
+
+  "Assets.NAME[FR_HighSchool]": "Liceu francês",
+  "Assets.DESCRIPTION[FR_HighSchool]": "Liceu urbano de grande capacidade, com espaço verde ou pátio desportivo para os alunos nas cidades francesas em crescimento.",
+
+  "Assets.NAME[FR_HighSchool Extension Hall]": "Extensão do pátio",
+  "Assets.DESCRIPTION[FR_HighSchool Extension Hall]": "Espaço extra para os alunos, com comodidades para o seu bem-estar enquanto se preparam para os exames do Baccalauréat.",
+  "Assets.UPGRADE_NAME[FR_HighSchool Extension Hall]": "Extensão do pátio",
+  "Assets.UPGRADE_DESCRIPTION[FR_HighSchool Extension Hall]": "Espaço extra para os alunos, com comodidades para o seu bem-estar enquanto se preparam para os exames do Baccalauréat.",
+
+  "Assets.NAME[FR_HighSchool Extension Wing]": "Laboratórios de ciências",
+  "Assets.DESCRIPTION[FR_HighSchool Extension Wing]": "Laboratórios de ciências adicionais construídos no telhado como extensões estruturais, aumentando a qualidade do ensino.",
+  "Assets.UPGRADE_NAME[FR_HighSchool Extension Wing]": "Laboratórios de ciências",
+  "Assets.UPGRADE_DESCRIPTION[FR_HighSchool Extension Wing]": "Laboratórios de ciências adicionais construídos no telhado como extensões estruturais, aumentando a qualidade do ensino.",
+
+  "Assets.NAME[FR_College]": "Escola superior francesa",
+  "Assets.DESCRIPTION[FR_College]": "Este edifício de escola superior é uma adição perfeita a qualquer cidade. Apresenta um design elegante que combina o tijolo tradicional com um traço racionalista dos anos 30.",
+
+  "Assets.NAME[FR_CollegeExt01]": "Área de lazer no terraço",
+  "Assets.DESCRIPTION[FR_CollegeExt01]": "Um espaço no terraço para relaxar ou conversar com colegas. Inclui vários guarda-sóis e mesas.",
+  "Assets.UPGRADE_NAME[FR_CollegeExt01]": "Área de lazer no terraço",
+  "Assets.UPGRADE_DESCRIPTION[FR_CollegeExt01]": "Um espaço no terraço para relaxar ou conversar com colegas. Inclui vários guarda-sóis e mesas.",
+
+  "Assets.NAME[FR_Station]": "Estação de comboios francesa",
+  "Assets.DESCRIPTION[FR_Station]": "Uma estação de comboios de dimensão modesta mas bastante ornamentada, que oferece ligação ferroviária aos cidadãos. Pode ser expandida com dois edifícios adicionais.",
+
+  "Assets.NAME[FR_StationExt1]": "Extensão das salas de espera",
+  "Assets.DESCRIPTION[FR_StationExt1]": "Dois edifícios adicionais que proporcionam espaço de espera e serviços para os viajantes. Esta expansão também alarga as coberturas das plataformas para proteger uma área maior da chuva.",
+  "Assets.UPGRADE_NAME[FR_StationExt1]": "Extensão das salas de espera",
+  "Assets.UPGRADE_DESCRIPTION[FR_StationExt1]": "Dois edifícios adicionais que proporcionam espaço de espera e serviços para os viajantes. Esta expansão também alarga as coberturas das plataformas para proteger uma área maior da chuva.",
+
+  "Assets.NAME[FR_WaterTower]": "Torre de água francesa",
+  "Assets.DESCRIPTION[FR_WaterTower]": "Esta torre de água inspira-se na famosa homóloga real situada no topo da colina de Montmartre, em Paris.",
+
+  "Assets.NAME[FR_WaterTowerExtension01]": "Sistema de filtragem",
+  "Assets.DESCRIPTION[FR_WaterTowerExtension01]": "A modernização dos sistemas de bombagem e filtragem permite agora a filtragem de águas residuais no sistema hídrico da torre.",
+  "Assets.UPGRADE_NAME[FR_WaterTowerExtension01]": "Sistema de filtragem",
+  "Assets.UPGRADE_DESCRIPTION[FR_WaterTowerExtension01]": "A modernização dos sistemas de bombagem e filtragem permite agora a filtragem de águas residuais no sistema hídrico da torre.",
+
+  "Assets.NAME[FR_ElectricalSubstation]": "Subestação elétrica francesa",
+  "Assets.DESCRIPTION[FR_ElectricalSubstation]": "Uma subestação de aspeto clássico que pode fornecer eletricidade de alta tensão diretamente ao centro da cidade sem utilizar linhas de energia. Toda a eletricidade discreta e segura no subsolo.",
+
+  "Assets.NAME[FR_Crematorium]": "Crematório francês",
+  "Assets.DESCRIPTION[FR_Crematorium]": "Este pequeno edifício Art Déco alberga um negócio funerário que presta serviços de cremação.",
+
+  "Assets.NAME[FR_CrematoriumExtension01]": "Câmara frigorífica adicional",
+  "Assets.DESCRIPTION[FR_CrematoriumExtension01]": "Espaço adicional para corpos na câmara frigorífica.",
+  "Assets.UPGRADE_NAME[FR_CrematoriumExtension01]": "Câmara frigorífica adicional",
+  "Assets.UPGRADE_DESCRIPTION[FR_CrematoriumExtension01]": "Espaço adicional para corpos na câmara frigorífica.",
+
+  "Assets.NAME[FR_ResidentialMixedSignature01]": "Café de Paris",
+  "Assets.DESCRIPTION[FR_ResidentialMixedSignature01]": "Complexo residencial com um café no seu pátio, onde os habitantes podem apreciar croissants frescos e café de manhã cedo.",
+
+  "Assets.NAME[FR_MixedCornerSignature01_3x3]": "Le Carré Gastronomique",
+  "Assets.DESCRIPTION[FR_MixedCornerSignature01_3x3]": "Este luxuoso edifício de esquina alberga um refinado restaurante francês no piso térreo, com apartamentos elegantes nos andares superiores. Uma verdadeira expressão do art de vivre francês, fundindo prestígio histórico com luxo moderno.",
+
+  "Assets.NAME[FR_ResidentialSignature01_2x2]": "Au Coin de la Bouteille",
+  "Assets.DESCRIPTION[FR_ResidentialSignature01_2x2]": "Um edifício residencial de esquina que deve o seu nome à forma de garrafa da cúpula.",
+
+  "Assets.NAME[FR_OfficeSignature01_7x3]": "Maison des Savoirs Numériques",
+  "Assets.DESCRIPTION[FR_OfficeSignature01_7x3]": "Outrora um imponente banco, este edifício alberga atualmente uma empresa líder em publicação de software e media.",
+
+  "Assets.NAME[FR_Folies]": "Folies Bergère",
+  "Assets.DESCRIPTION[FR_Folies]": "As Folies Bergère são uma sala de espetáculos de cabaret localizada no 9.º arrondissement de Paris. Foi construída como ópera pelo arquiteto Plumeret.",
+
+  "Assets.NAME[FR Residential Medium]": "Habitações de média densidade francesas",
+  "Assets.DESCRIPTION[FR Residential Medium]": "Pequenos edifícios de apartamentos no estilo francês.",
+
+  "Assets.NAME[FR Residential Medium Row]": "Habitações em banda de média densidade francesas",
+  "Assets.DESCRIPTION[FR Residential Medium Row]": "Habitações em banda no estilo francês.",
+
+  "Assets.NAME[FR Residential Mixed]": "Habitações mistas francesas",
+  "Assets.DESCRIPTION[FR Residential Mixed]": "Edifícios de apartamentos no estilo francês, com espaço comercial no rés-do-chão e apartamentos nos andares superiores.",
+
+  "Assets.NAME[FR Residential LowRent]": "Habitação social francesa",
+  "Assets.DESCRIPTION[FR Residential LowRent]": "Edifícios de apartamentos no estilo francês com apartamentos pequenos e acessíveis. As rendas mais baixas resultam numa menor receita fiscal.",
+
+  "Assets.NAME[FR Office High]": "Escritórios de alta densidade franceses",
+  "Assets.DESCRIPTION[FR Office High]": "Grandes edifícios de escritórios no estilo francês.",
+
+  "Assets.NAME[FRPrimarySchool]": "Escola primária francesa rural",
+  "Assets.DESCRIPTION[FRPrimarySchool]": "Uma escola primária rural francesa típica, inspirada na arquitetura tradicional da aldeia, com um edifício principal organizado em torno de um pátio central. Concebida para se integrar harmoniosamente em áreas de baixa e média densidade, alberga 380 alunos e pode ser expandida com uma ala adicional e um pátio melhorado com salas de aula extra.",
+
+  "Assets.NAME[FRPrimarySchool_Ext01]": "Ala de extensão escolar",
+  "Assets.DESCRIPTION[FRPrimarySchool_Ext01]": "Adiciona uma ala dedicada ao edifício, aumentando a capacidade em 300 alunos adicionais.",
+  "Assets.UPGRADE_NAME[FRPrimarySchool_Ext01]": "Ala de extensão escolar",
+  "Assets.UPGRADE_DESCRIPTION[FRPrimarySchool_Ext01]": "Adiciona uma ala dedicada ao edifício, aumentando a capacidade em 300 alunos adicionais.",
+
+  "Assets.NAME[FRPrimarySchool_Ext02]": "Pátio melhorado e sala de aula extra",
+  "Assets.DESCRIPTION[FRPrimarySchool_Ext02]": "Melhora o espaço do pátio e acrescenta uma sala de aula extra, com espaço para 50 alunos adicionais.",
+  "Assets.UPGRADE_NAME[FRPrimarySchool_Ext02]": "Pátio melhorado e sala de aula extra",
+  "Assets.UPGRADE_DESCRIPTION[FRPrimarySchool_Ext02]": "Melhora o espaço do pátio e acrescenta uma sala de aula extra, com espaço para 50 alunos adicionais."
+}

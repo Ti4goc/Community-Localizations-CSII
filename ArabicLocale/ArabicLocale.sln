@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.8.12023.21
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArabicLocale", "ArabicLocale.csproj", "{6B8B32F7-025F-033E-867F-F91959B137AA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Éléments de solution", "Éléments de solution", "{0D013413-1DDD-4880-B068-D3CFF6823E42}"
+	ProjectSection(SolutionItems) = preProject
+		convert_arabic.py = convert_arabic.py
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6B8B32F7-025F-033E-867F-F91959B137AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B8B32F7-025F-033E-867F-F91959B137AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B8B32F7-025F-033E-867F-F91959B137AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B8B32F7-025F-033E-867F-F91959B137AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D791F435-CDC4-4E7A-AF01-274A7D33D49E}
+	EndGlobalSection
+EndGlobal

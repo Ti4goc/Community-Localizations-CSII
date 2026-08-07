@@ -1,0 +1,19 @@
+{
+  "Assets.NAME[BR422VRREngineCar01]": "S-Bahn VRR Verde (Carruagem 1x4 - 600)",
+  "Assets.NAME[BR422VRREngineCar02]": "S-Bahn VRR Green (2x4 Car - 1.200)",
+  "Assets.NAME[BR422VRREngineCar03]": "S-Bahn VRR Red (1x4 Car - 600)",
+  "Assets.NAME[BR422VRREngineCar04]": "S-Bahn VRR Red (2x4 Car - 1.200)",
+  "Assets.NAME[BR422VRREngineCar05]": "S-Bahn VRR Mix (2x4 Car - 1.200)",
+  "Assets.NAME[BR422VRR_Prop01]": "BR422 VRR Green Train-Prop",
+  "Assets.DESCRIPTION[BR422VRR_Prop01]": "O DB BR422 do S-Bahn Rhein-Ruhr, fabricado pela Bombardier e Alstom, é uma unidade múltipla elétrica operada pela Deutsche Bahn e amplamente utilizada na densa rede S-Bahn da região do Ruhr na Alemanha. Com a sua pintura S-Bahn Rhein-Ruhr VRR, o comboio tornou-se uma vista familiar nas rotas de transporte de passageiros que ligam grandes cidades como Dortmund, Essen, Duisburg e Düsseldorf.\n\nEste veículo tem uma velocidade máxima de 140 km/h e uma capacidade máxima de 600 pessoas por comboio.",
+  "Assets.NAME[BR422VRR_Prop02]": "BR422 VRR Red Train-Prop",
+  "Assets.DESCRIPTION[BR422VRR_Prop02]": "O DB BR422 do S-Bahn Rhein-Ruhr, fabricado pela Bombardier e Alstom, é uma unidade múltipla elétrica operada pela Deutsche Bahn e amplamente utilizada na densa rede S-Bahn da região do Ruhr na Alemanha. Com a sua pintura VRR S-Bahn Rhein-Ruhr, o comboio tornou-se uma visão familiar nas rotas de transporte de passageiros que ligam grandes cidades como Dortmund, Essen, Duisburg e Düsseldorf.\n\nEste veículo tem uma velocidade máxima de 140 km/h e uma capacidade máxima de 600 pessoas por comboio.",
+  "Assets.NAME[BR422VRRFakeEngineMiddleCar01]": "BR422VRRFakeEngineMiddleCar01",
+  "Assets.DESCRIPTION[BR422VRRFakeEngineMiddleCar01]": "Este Prefab de Carruagem de Locomotiva imita uma Carruagem de Passageiros. É utilizado na Unidade de Comboio Misto.",
+  "Assets.NAME[BR422VRRFakeEngineMiddleCar02]": "BR422VRRFakeEngineMiddleCar02",
+  "Assets.DESCRIPTION[BR422VRRFakeEngineMiddleCar02]": "Este prefab de carro de locomotiva imita um carro de passageiros. É utilizado na unidade de comboio misto.",
+  "Assets.NAME[BR422VRRPantoCar01]": "BR422VRRPantoCar01",
+  "Assets.NAME[BR422VRRPantoCar02]": "BR422VRRPantoCar02",
+  "Assets.NAME[BR422VRRPassengerCar01]": "BR422VRRPassengerCar01",
+  "Assets.NAME[BR422VRRPassengerCar02]": "BR422VRRPassengerCar02"
+}

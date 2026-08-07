@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod]": "Trees Reduce Noise Pollution",
+  "Options.TAB[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Main]": "Principal",
+  "Options.OPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.ModEnabled]": "Mod ativado",
+  "Options.OPTION_DESCRIPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.ModEnabled]": "Ativa ou desativa a lógica de redução de ruído para árvores.",
+  "Options.OPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.TreeNoiseStrength]": "Intensidade de redução do ruído",
+  "Options.OPTION_DESCRIPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.TreeNoiseStrength]": "Quanto ruído cada árvore absorve.",
+  "Options.OPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.AbsorptionRadius]": "Raio do efeito de propagação",
+  "Options.OPTION_DESCRIPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.AbsorptionRadius]": "0 = Apenas as árvores na célula exata absorvem ruído. 1-5 = As árvores em células próximas podem absorver ruído com redução de distância.",
+  "Options.OPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.ReductionMode]": "Cálculo de redução",
+  "Options.OPTION_DESCRIPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.ReductionMode]": "Linear é uniforme por árvore; Realístico usa retornos decrescentes logarítmicos.",
+  "Options.OPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.UpdateInterval]": "Frequência de atualização",
+  "Options.OPTION_DESCRIPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.UpdateInterval]": "Com que frequência (em fotogramas) o mapa de ruído é atualizado. Valores mais baixos são mais precisos mas pesam mais no processador.",
+  "Options.OPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.VerboseLogging]": "Registo detalhado",
+  "Options.OPTION_DESCRIPTION[Trees Reduce Noise Pollution Main.TreesReduceNoisePollution.Mod.Setting.VerboseLogging]": "Ativa informações detalhadas no ficheiro de registo para depuração."
+}

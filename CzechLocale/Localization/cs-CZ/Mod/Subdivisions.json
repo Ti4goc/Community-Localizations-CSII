@@ -1,0 +1,10 @@
+{
+  "Options.SECTION[Subdivisions.Subdivisions.Mod]": "Subdivisions",
+  "Options.TAB[Subdivisions.Subdivisions.Mod.Main]": "Hlavní",
+  "Options.GROUP[Subdivisions.Subdivisions.Mod.About]": "O aplikaci",
+  "Options.OPTION[Subdivisions.Subdivisions.Mod.Setting.Version]": "Verze",
+  "Options.OPTION_DESCRIPTION[Subdivisions.Subdivisions.Mod.Setting.Version]": "Verze modu.",
+  "Options.OPTION[Subdivisions.Subdivisions.Mod.Settings.Version]": "Verze",
+  "Options.OPTION_DESCRIPTION[Subdivisions.Subdivisions.Mod.Settings.Version]": "Verze modu.",
+  "Subdivisions.TOOLTIP_TOGGLE": "Subdivisions — kreslí silnice k vymezení čtvrti"
+}

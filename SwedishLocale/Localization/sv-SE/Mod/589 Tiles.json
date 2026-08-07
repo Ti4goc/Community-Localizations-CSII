@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Inga extra rutor",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Behåller spelets grundläggande beteende och lägger inte till några extra rutupplåsningar.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Lås upp alla rutor",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Låser automatiskt och omedelbart upp alla rutor på kartan när du börjar en ny stad (eller laddar en befintlig).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Ge extra rutor från början",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Lägger till extra rutor som är tillgängliga direkt när du startar en ny stad (milstolparna fortsätter att ge sina vanliga rutor utöver detta).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Ge extra rutor vid sista milstolpen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Lägger till de extra rutorna vid spelets sista milstolpe.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Fördela extra rutor på milstolparna",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Fördelar de extra rutorna på alla spelets vanliga milstolpar, proportionellt mot den mängd varje milstolpe normalt ger.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Välj startrutor manuellt",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Om du aktiverar detta låses ingen startruta upp automatiskt när du börjar en ny stad. Istället kan du själv välja dina startrutor (de nio första är gratis).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Multiplikator för rutornas underhåll",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Rutornas standardunderhållskostnad multipliceras med denna procentandel. Ställ in på noll för att helt inaktivera underhåll.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Återställ inställningar",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Återställer alla inställningar för modden 529 Tiles till standardvärdena.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Återställ alla inställningar för 529 Tiles till standard? Denna åtgärd kan inte ångras.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Lås alla rutor igen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Låser alla upplåsta rutor igen; du kan köpa upp dem igen direkt upp till den gräns du redan har uppnått."
+}

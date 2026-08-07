@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[TrainVisuals.TrainVisuals.Mod]": "Train Visuals",
+  "Options.TAB[TrainVisuals.TrainVisuals.Mod.Main]": "Definições",
+  "Options.OPTION[TrainVisuals.TrainVisuals.Mod.Settings.DestinationTypeDropdown]": "Tipo de destino",
+  "Options.OPTION_DESCRIPTION[TrainVisuals.TrainVisuals.Mod.Settings.DestinationTypeDropdown]": "Escolhe o que deve aparecer como destino na frente dos comboios",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[FinalDestination]": "Destino final",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[NextStation]": "Próxima estação",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[LineName]": "Nome da linha"
+}

@@ -1,0 +1,15 @@
+{
+  "Assets.NAME[KFCMAINBUILDING]": "مطعم كنتاكي",
+  "Assets.DESCRIPTION[KFCMAINBUILDING]": "مطعم كنتاكي — النكهة المميزة لوصفة الأعشاب والتوابل السرية المكونة من 11 عنصرًا.",
+
+  "Assets.NAME[Mcdonald's]": "ماكدونالدز",
+  "Assets.DESCRIPTION[Mcdonald's]": "مستوحى من التصميم الأوروبي لمطاعم ماكدونالدز، يتميز هذا المبنى بالألوان الأخضر والأصفر المميزة ويشمل خدمة طلب من السيارة كاملة. إضافة مثالية للمواطنين الباحثين عن وجبة سريعة ومألوفة في مدينتهم.",
+
+  "Assets.NAME[StarbucksCorner]": "ستاربكس كورنر",
+  "Assets.DESCRIPTION[StarbucksCorner]": "مبنى مختلط الاستخدام في زاوية الشارع مصمم لاستضافة مقهى ستاربكس، ويضم 38 شقة سكنية في الطوابق العلوية.",
+
+  "Assets.NAME[StarbucksCornerBrand]": "امتياز ستاربكس",
+  "Assets.DESCRIPTION[StarbucksCornerBrand]": "امتياز ستاربكس بمساحات جلوس في الطابق الأرضي وتراس على السطح بسعة واسعة للعملاء وعدة طاولات.",
+  "Assets.UPGRADE_NAME[StarbucksCornerBrand]": "امتياز ستاربكس",
+  "Assets.UPGRADE_DESCRIPTION[StarbucksCornerBrand]": "امتياز ستاربكس بمساحات جلوس في الطابق الأرضي وتراس على السطح بسعة واسعة للعملاء وعدة طاولات."
+}

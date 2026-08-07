@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[CentralStation]": "केंद्रीय स्टेशन",
+  "Assets.DESCRIPTION[CentralStation]": "कई ट्रेनों के लिए प्लेटफ़ॉर्म वाला एक बड़ा केंद्रीय रेलवे स्टेशन।",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Lounge]": "अतिरिक्त प्रतीक्षालय",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Lounge]": "एक अतिरिक्त प्रतीक्षालय जो यात्रियों के आराम में सुधार करता है।",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Platforms]": "अतिरिक्त प्लेटफ़ॉर्म",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Platforms]": "अतिरिक्त प्लेटफ़ॉर्म जो स्टेशन की अधिक ट्रेनों के लिए क्षमता बढ़ाते हैं।"
+}

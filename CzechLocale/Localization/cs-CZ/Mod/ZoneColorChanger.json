@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[ZoneColorChanger.ZoneColorChanger.Mod]": "Zone Color Changer",
+  "Options.TAB[ZoneColorChanger.ZoneColorChanger.Mod.MainSection]": "Hlavní",
+  "Options.GROUP[ZoneColorChanger.ZoneColorChanger.Mod.OptionsGroup]": "Nastavení",
+  "Options.OPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.RecolorIcons]": "Změnit barvu ikon zón",
+  "Options.OPTION_DESCRIPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.RecolorIcons]": "Je-li povoleno, ikony zón se aktualizují tak, aby odpovídaly vybrané barvě. Změny se projeví po opětovném otevření panelu zón. Vypnutí této možnosti vyžaduje k projevení restart.",
+  "Options.OPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.GroupThemes]": "Seskupit motivy typů zón",
+  "Options.OPTION_DESCRIPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.GroupThemes]": "Je-li povoleno, zóny s více motivy (evropský, severoamerický atd.) se seskupí do jedné možnosti."
+}

@@ -1,0 +1,8 @@
+{
+  "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Custom Chirps",
+  "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Nastavení",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Zakázat základní chirpy",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Zakáže základní chirpy. Chirpy z ostatních modů se budou nadále zobrazovat.",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Skrýt základní chirpy v panelu Chirperu",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Při otevření panelu Chirperu zobrazí pouze vlastní chirpy"
+}

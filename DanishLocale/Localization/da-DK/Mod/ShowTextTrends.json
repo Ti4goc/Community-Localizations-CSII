@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[Show Text Trends.Show_Text_Trends.Mod]": "Show Text Trends",
+  "Options.TAB[Show Text Trends.Show_Text_Trends.Mod.Main]": "Hovedmenu",
+  "Options.GROUP[Show Text Trends.Show_Text_Trends.Mod.Money Display]": "Pengevisning",
+  "Options.OPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Pengevisningstilstand",
+  "Options.OPTION_DESCRIPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Vælg om pengeændringer vises pr. time eller pr. måned",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Hourly]": "Pr. time (/t)",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Monthly]": "Pr. måned (/m)"
+}

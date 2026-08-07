@@ -1,0 +1,15 @@
+{
+  "Assets.NAME[KFCMAINBUILDING]": "KFC étterem",
+  "Assets.DESCRIPTION[KFCMAINBUILDING]": "KFC étterem — a titkos 11 gyógynövényből és fűszerből álló recept egyedülálló íze.",
+
+  "Assets.NAME[Mcdonald's]": "McDonald's",
+  "Assets.DESCRIPTION[Mcdonald's]": "Az európai McDonald's éttermek megjelenése ihlette ezt a létesítményt, amely a jellegzetes zöld és sárga színeket viseli, és teljes körű autós kiszolgálással (drive-through) rendelkezik. Tökéletes kiegészítés azoknak a polgároknak, akik gyors és ismerős gyorséttermi megállót keresnek városukban.",
+
+  "Assets.NAME[StarbucksCorner]": "Starbucks Corner",
+  "Assets.DESCRIPTION[StarbucksCorner]": "Sarki vegyes funkciójú épület, amelyet egy Starbucks kávézó befogadására terveztek, a felső szinteken 38 lakással.",
+
+  "Assets.NAME[StarbucksCornerBrand]": "Starbucks franchise",
+  "Assets.DESCRIPTION[StarbucksCornerBrand]": "Starbucks franchise földszinti üléshelyekkel és tetőteraszos terasszal, bőséges vendégkapacitással és számos asztallal.",
+  "Assets.UPGRADE_NAME[StarbucksCornerBrand]": "Starbucks franchise",
+  "Assets.UPGRADE_DESCRIPTION[StarbucksCornerBrand]": "Starbucks franchise földszinti üléshelyekkel és tetőteraszos terasszal, bőséges vendégkapacitással és számos asztallal."
+}

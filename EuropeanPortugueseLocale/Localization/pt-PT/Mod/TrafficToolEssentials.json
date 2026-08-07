@@ -1,0 +1,60 @@
+{
+  "Options.SECTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings]": "Traffic Tool Essentials",
+
+  "Options.TAB[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.TabGeneral]": "Geral",
+  "Options.TAB[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.TabKeyBindings]": "Teclas de atalho",
+
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupGeneral]": "Geral",
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupLanguage]": "Idioma",
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupDefault]": "Predefinição",
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupVersion]": "Versão",
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupMainPanel]": "Painel Principal",
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupKeyBindingReset]": "Repor",
+  "Options.GROUP[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.GroupDepotZones]": "Zonas de Garagem",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_LocaleOption]": "Idioma",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_LocaleOption]": "Define o idioma utilizado no mod.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_CompatibilityModeOption]": "Modo de Compatibilidade",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_CompatibilityModeOption]": "Ativa o modo de compatibilidade para resolver conflitos com outros mods.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DefaultSplitPhasing]": "Faseamento Dividido",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DefaultSplitPhasing]": "Ativa o faseamento dividido como comportamento predefinido para novos semáforos. Cada via de acesso recebe a sua própria fase.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DefaultAlwaysGreenKerbsideTurn]": "Viragem com Sinal Vermelho",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DefaultAlwaysGreenKerbsideTurn]": "Permite por defeito a viragem com sinal vermelho em novas interseções.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DefaultExclusivePedestrian]": "Fase Exclusiva para Peões",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DefaultExclusivePedestrian]": "Ativa por defeito a fase exclusiva para peões em novos semáforos. Todos os veículos aguardam durante esta fase.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DebugLogging]": "Registo de Depuração",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DebugLogging]": "Ativa o registo de depuração. A utilização frequente pode afetar o desempenho.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DepotZonesEnabled]": "Ativar Zonas de Garagem",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_DepotZonesEnabled]": "Ativa a funcionalidade de zonas de garagem, permitindo restringir o despacho de veículos a garagens específicas.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ForceNodeUpdate]": "Forçar Atualização de Todos os Nós",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ForceNodeUpdate]": "Força a atualização de todos os nós de semáforos no jogo.",
+  "Options.WARNING[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ForceNodeUpdate]": "Tem a certeza de que pretende forçar a atualização de todos os nós?",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ReleaseChannel]": "Canal de Lançamento",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ReleaseChannel]": "Canal de lançamento atual do mod.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_SuppressCanaryWarning]": "Suprimir Aviso de Versão Canary",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_SuppressCanaryWarning]": "Suprime o aviso apresentado ao utilizar uma versão canary do mod.",
+  "Options.WARNING[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_SuppressCanaryWarning]": "Tem a certeza de que pretende suprimir o aviso de versão canary?",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_MainPanelToggleKeyboardBinding]": "Abrir/Fechar Painel Principal",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_MainPanelToggleKeyboardBinding]": "Tecla de atalho para abrir e fechar o painel principal do mod.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_IntersectionToolKeyboardBinding]": "Ferramenta de Cruzamentos",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_IntersectionToolKeyboardBinding]": "Tecla de atalho para a ferramenta de edição de cruzamentos.",
+
+  "Options.OPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ResetBindings]": "Repor Teclas de Atalho",
+  "Options.OPTION_DESCRIPTION[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ResetBindings]": "Repõe todas as teclas de atalho para os valores predefinidos do mod.",
+  "Options.WARNING[C2VM.TrafficToolEssentials.C2VM.TrafficToolEssentials.Settings.m_ResetBindings]": "Tem a certeza de que pretende repor todas as teclas de atalho?",
+
+  "C2VM.TLE.Tooltips.Configure": "Configurar",
+  "C2VM.TLE.Tooltips.RemoveTLEConfiguration": "Remover Configuração TLE",
+  "C2VM.TLE.Tooltips.RemoveTrafficLights": "Remover Semáforos"
+}

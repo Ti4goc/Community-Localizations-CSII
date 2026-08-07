@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[TrainVisuals.TrainVisuals.Mod]": "Train Visuals",
+  "Options.TAB[TrainVisuals.TrainVisuals.Mod.Main]": "Nastavení",
+  "Options.OPTION[TrainVisuals.TrainVisuals.Mod.Settings.DestinationTypeDropdown]": "Typ cíle",
+  "Options.OPTION_DESCRIPTION[TrainVisuals.TrainVisuals.Mod.Settings.DestinationTypeDropdown]": "Vyberte, co se má zobrazovat jako cíl na přední straně vlaků",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[FinalDestination]": "Konečná stanice",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[NextStation]": "Další stanice",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[LineName]": "Název linky"
+}

@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[MastTyp1D-Median]": "ZIM-mast, midterarm, Typ1",
+  "Assets.DESCRIPTION[MastTyp1D-Median]": "ZIM1-mast, kompatibel med Typ1. Standard armhøjde: 3m",
+  "Assets.NAME[MastTyp1D-SingleArm]": "ZIM-mast, enkeltarm, Typ1",
+  "Assets.DESCRIPTION[MastTyp1D-SingleArm]": "ZIM1-mast, kompatibel med Typ1. Standard armhøjde: 3m",
+  "Assets.NAME[MastTyp5D-Median1]": "ZIM-mast, midterarm, Typ5",
+  "Assets.DESCRIPTION[MastTyp5D-Median1]": "ZIM1-mast, kompatibel med Typ5. Standard armhøjde: 3m",
+  "Assets.NAME[MastTyp5D-SingleArm]": "ZIM-mast, enkeltarm, Typ5",
+  "Assets.DESCRIPTION[MastTyp5D-SingleArm]": "ZIM1-mast, kompatibel med Typ5. Standard armhøjde: 3m"
+}

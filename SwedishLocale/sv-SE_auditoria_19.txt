@@ -1,0 +1,97 @@
+AUDITORIA DA TRADUÇÃO SUECA — VERSÃO 19
+====================================================
+
+Entradas totais: 22120
+Entradas alteradas nesta passagem: 119
+Anomalias graves corrigidas manualmente: 18
+Rótulos ingleses convertidos integralmente: 109
+Padrões deformados ainda detetados: 62
+Potenciais híbridos ainda detetados: 16
+
+PADRÕES DEFORMADOS RESTANTES
+- CityInfoPanel.DEMAND_FACTOR_POSITIVE[PetrolLocalDemand]: Mär privatbilisme, högre efterfrågan eftär bensinstasjoner
+- CityInfoPanel.DEMAND_FACTOR_NEGATIVE[PetrolLocalDemand]: Mindre privatbilisme, lägre efterfrågan eftär bensinstasjoner
+- CityInfoPanel.DEMAND_FACTOR_POSITIVE[BuildingDemand]: Efterfrågan eftär byggnader
+- CityInfoPanel.DEMAND_FACTOR_NEGATIVE[BuildingDemand]: Efterfrågan eftär byggnader
+- EconomyPanel.BUDGET_ITEM_DESCRIPTION[Taxes]: Skattär kreves inn från husholdningär och selskaper.
+
+Boligskatt beregnes ut från månedslønn, mens selskapsskatt beregnes ut från månadsvis overskudd.
+
+låge skattär oppmunträr nye invånare till å flytte till staden och ökar selskapenes mulighet till å lykkes. De gör det också lettere för byggnader å stige i nivå, fordi mär pengär är igjen eftär driftskostnadene. höge skattär gir staden større inkomster, men kan drive invånare bort, redusere selskapenes overskudd och bremse utviklingen av byggnader.
+- EconomyPanel.BUDGET_ITEM_DESCRIPTION[Subsidies]: Husholdningär och selskapär mottar subsidiär när skattesatsen settes undär null. De slippär da å betale skatt och får bedre ekonomi till å utvikle boligene ellär virksomhetene sine.
+
+Subsidiär kan justeres i fanen **Beskatning**, eftär innbyggernes utdanningsnivå ellär typen räcker selskapene produserär och selger.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Surplus]: Overskudd är den delen av produksjonen som är igjen eftär at det lokale behovet är dekket. Overskuddet eksporteres vanligvis.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Coal]: Kull inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[ConvenienceFood]: ConvenienceFood inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Furniture]: Møblär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Grain]: Korn inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[LocalMail]: LocalMail inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Lodging]: Lodging inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Meals]: Meals inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Metals]: Metals inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Money]: Money inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[OutgoingMail]: OutgoingMail inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Paper]: Papir inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Petrochemicals]: Petrochemicals inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Plastics]: Plast inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Software]: Programvare inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Timber]: Tømmär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[UnsortedMail]: UnsortedMail inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Vegetables]: Grønnsakär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Wood]: Wood inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Cotton]: Bomull inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Beverages]: Beverages inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Chemicals]: Kjemikaliär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Minerals]: Minerals inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Steel]: Stål inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Concrete]: Betong inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Machinery]: Maskinär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Pharmaceuticals]: Legemidlär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Textiles]: Tekstilär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Entertainment]: Underholdning inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Media]: Mediär inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Recreation]: Recreation inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Garbage]: Avfall inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Oil]: Olje inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Ore]: Malm inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Stone]: Stein inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Electricity]: Elektricitet inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Fire & Rescue]: Brann och redning inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Health & Deathcare]: Hälsa och gravferd inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Parks & Recreation]: Parkär och fritid inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Upkeep]: Upkeep inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Agriculture]: Agriculture inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Forestry]: Forestry inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Extraction]: Extraction inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Industry]: Industry inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Processing]: Processing inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Commerce]: Commerce inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Retail]: Retail inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Service]: Service inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Consumers]: Consumers inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Livestock]: Husdyr inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Heating]: Heating inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- CityInfoPanel.TOOLTIP_TITLE_DEMAND[Residential]: Efterfrågan eftär bostäder
+- CityInfoPanel.TOOLTIP_TITLE_DEMAND[Commercial]: Efterfrågan eftär næring
+- CityInfoPanel.TOOLTIP_TITLE_DEMAND[Industrial]: Efterfrågan eftär industri
+- CityInfoPanel.TOOLTIP_TITLE_DEMAND[Office]: Efterfrågan eftär kontor
+- CityInfoPanel.TOOLTIP_DESCRIPTION_DEMAND[Office]: efterfråganen eftär nye kontorsonär och årsakene bak den.
+
+POTENCIAIS HÍBRIDOS RESTANTES
+- Assets.DESCRIPTION[Pedestrian Street]: En gate der bara fotgjengere är tillatt, med unntak av service- och leveringskjøretøy.
+- Assets.DESCRIPTION[Pedestrian Street Small]: En liten gate der bara fotgjengere är tillatt, med unntak av service- och leveringskjøretøy.
+- EconomyPanel.PRODUCTION_CHAIN_ITEM_TOOLTIP[Service]: Service inngår i stadens produksjonskjede och kan produseres, bearbeides, forbrukes, importeres ellär eksporteres eftär behov.
+- Glossary.SECTION_CONTENT[ElectricityBottleneck]: **When an Electric Cable or Line has exceeded maximum kapasitet, a bottleneck will form.** Bottlenecks will start to block elektricitet flow and cause byggnader down the line to not receive elektricitet.  To clear the bottleneck and resume elektric
+- Glossary.SECTION_CONTENT[DisasterControl]: Disaster Control tjänst byggnader **help both in detecting oncoming natural disasters and safely housing invånare** that have been affected by a disaster.  <image:Media/Game/Glossary/SmallShelter.png>
+- Glossary.SECTION_CONTENT[PassengerRailwayLineTool]: **Passenger Railway Line Tool** is used to connect existing stations to create a railway line.  **Select each Train Station in the order you'd like the train tjänst to run, making a loop.** Make sure trains have access to the platform you have sele
+- Glossary.SECTION_CONTENT[BuildingFires]: **Fires in byggnader are a danger both to the byggnader themselves as well as the residents inside**.   If the response time of the **Fire & Rescue tjänst** is too long, the fire can begin to spread to nearby byggnader. The longer the fire goes on,
+- Infoviews.INFOMODE_TOOLTIP[PostService Coverage]: Post Tjänst Dekning indicates the approximate area where Post Vans operate, collecting **mail** from companies and **Post Boxes**.
+- SelectedInfoPanel.TOOLTIP[DeathcareSection]: Deathcare services prepare **invånare** för their final journey.
+- Tutorials.DESCRIPTION[ElectricityFlowTutorialElectricityBottleneck]: **When an Electric Cable or Line has exceeded maximum kapacitet, a bottleneck will form.**  Bottlenecks will start to block elektricitet flow and cause byggnader down the line to not receive elektricitet.  To clear the bottleneck and resume elekt
+- Tutorials.DESCRIPTION[PassengerTrainTutorialRailwayLine]: **Select each Train Station in the order you'd like the train tjänst to run, making a loop.**  Make sure trains have access to the platform you have selected, also check that the tracks allow trains to return back to the beginning station.  **Com
+- Tutorials.DESCRIPTION[DevelopmentTutorialServicesTrees]: **Each City Service has its own development tree.**  You can focus on specific types of city development by spending your points in the areas that interest you the most.  Explore the development trees to find what features each tjänst has to offe
+- Tutorials.TRIGGER[MedicalClinicTutorialIntroTrigger]: Navigate to the Hälsa Tjänst
+- Tutorials.TRIGGER[CemeteryTutorialIntroTrigger]: Navigate to the Gravferd Tjänst
+- Tutorials.TRIGGER[FireTutorialIntroTrigger]: Navigate to the Brann & Redning Tjänst
+- Tutorials.TRIGGER[ForestFireTutorialIntroTrigger]: Navigate to the Brann & Redning Tjänst

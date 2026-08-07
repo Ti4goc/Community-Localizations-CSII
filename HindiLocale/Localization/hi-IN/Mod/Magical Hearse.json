@@ -1,0 +1,5 @@
+{
+  "Options.SECTION[MagicalHearse.MagicalHearse.Mod]": "Magical Hearse",
+  "Options.OPTION[MagicalHearse.MagicalHearse.Mod.Setting.EnableMagicalHearse]": "Magical Hearse सक्षम करें",
+  "Options.OPTION_DESCRIPTION[MagicalHearse.MagicalHearse.Mod.Setting.EnableMagicalHearse]": "Magical Hearse सक्षम करता है। मृत नागरिक स्वतः गायब हो जाएँगे।"
+}

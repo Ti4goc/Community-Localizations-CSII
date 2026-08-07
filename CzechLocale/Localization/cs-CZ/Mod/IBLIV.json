@@ -1,0 +1,14 @@
+{
+  "Infoviews.INFOMODE[IBLIVLevelResidential]": "Úroveň budovy - Obytná",
+  "Infoviews.INFOMODE[IBLIVLevelCommercial]": "Úroveň budovy - Komerční",
+  "Infoviews.INFOMODE[IBLIVLevelIndustrial]": "Úroveň budovy - Průmyslová",
+  "Infoviews.INFOMODE[IBLIVLevelOffice]": "Úroveň budovy - Kanceláře",
+
+  "Infoviews.INFOMODE_TOOLTIP[IBLIVLevelResidential]": "Peníze, které zbydou po zaplacení **nájmu** a **údržby**, obyvatelé používají k **zvýšení úrovně** budovy. Pokud **bohatství** obyvatel klesne, budova může být nakonec **opuštěna**.\n\nObytné budovy vyšší úrovně mají vyšší náklady na **údržbu**, ale spotřebovávají méně **vody** a **elektřiny** a produkují méně **odpadu**.\n**Obytné bohatství** závisí na **zaměstnanosti** obyvatel a jejich **pracovní úrovni**.",
+
+  "Infoviews.INFOMODE_TOOLTIP[IBLIVLevelCommercial]": "Peníze, které zbydou po zaplacení **nájmu** a **údržby**, obyvatelé používají k **zvýšení úrovně** budovy. Pokud **bohatství** obyvatel klesne, budova může být nakonec **opuštěna**.\n\nKomerční budovy vyšší úrovně mají lepší **efektivitu** a spotřebovávají méně elektřiny na každý vyrobený a prodaný **zdroj**, díky čemuž jsou produkty levnější a přitahují více zákazníků než budovy nižší úrovně.\n**Komerční bohatství** závisí na **ziscích** z prodeje zboží a služeb obyvatelům.",
+
+  "Infoviews.INFOMODE_TOOLTIP[IBLIVLevelIndustrial]": "Peníze, které zbydou po zaplacení **nájmu** a **údržby**, obyvatelé používají k **zvýšení úrovně** budovy. Pokud **bohatství** obyvatel klesne, budova může být nakonec **opuštěna**.\n\nPrůmyslové budovy vyšší úrovně mají lepší **efektivitu** a spotřebovávají méně elektřiny na každý vyrobený a prodaný **zdroj**.\n**Průmyslové bohatství** závisí na **ziscích** z prodeje produktů obchodníkům.",
+
+  "Infoviews.INFOMODE_TOOLTIP[IBLIVLevelOffice]": "Peníze, které zbydou po zaplacení **nájmu** a **údržby**, obyvatelé používají k **zvýšení úrovně** budovy. Pokud **bohatství** obyvatel klesne, budova může být nakonec **opuštěna**.\n\nKanceláře vyšší úrovně mají lepší **efektivitu** a spotřebovávají méně **elektřiny** na každý vyrobený a prodaný **zdroj**, díky čemuž jsou služby levnější a přitahují více zákazníků než kanceláře nižší úrovně.\n**Bohatství kanceláří** závisí na **ziscích** z prodeje nehmotného zboží a služeb obchodníkům a obyvatelům."
+}

@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Allmänt",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Inställningar",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Anpassat",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️ Att ändra dessa inställningar kräver omstart av spelet för att träda i kraft.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Skriv över befintliga ikoner",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "När aktiverat kommer Asset Icon Library att skriva över spelets och andra moddars standardikoner, när sådana finns tillgängliga.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Ikonstil",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Ändrar stilen som används för resursikoner, när tillämpligt.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Använd anpassade ikoner för resurser genom att placera bildfiler med resursernas namn i den anpassade miniatyrmappen.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Öppna anpassad miniatyrmapp",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Låter dig lägga till anpassade miniatyrer att använda istället för spelets standardikoner eller Asset Icon Librarys ikoner.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Färgad utan detaljer",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Vit och utan detaljer",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Färgad med detaljer"
+}

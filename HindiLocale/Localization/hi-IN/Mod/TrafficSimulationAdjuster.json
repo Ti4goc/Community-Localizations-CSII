@@ -1,0 +1,5 @@
+{
+  "Options.SECTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod]": "Traffic Simulation Adjuster",
+  "Options.OPTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod.TrafficSimulationAdjusterOptions.TrafficReductionCoefficient]": "ट्रैफ़िक कमी मान",
+  "Options.OPTION_DESCRIPTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod.TrafficSimulationAdjusterOptions.TrafficReductionCoefficient]": "ट्रैफ़िक कमी की मात्रा। मान 4 गेम का डिफ़ॉल्ट मान है। कम मान बड़े शहरों में ट्रैफ़िक बढ़ाते हैं, जिसका परफ़ॉर्मेंस पर असर पड़ता है। उच्च मान इसका उल्टा करते हैं।"
+}

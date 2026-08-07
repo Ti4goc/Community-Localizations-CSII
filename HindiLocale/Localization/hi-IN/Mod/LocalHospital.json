@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[medclbyMrSandcrfat test]": "स्थानीय अस्पताल",
+  "Assets.DESCRIPTION[medclbyMrSandcrfat test]": "150 मरीज़ों के लिए छोटा अस्पताल",
+  "Assets.UPGRADE_NAME[scext1]": "पार्किंग वाला गैराज",
+  "Assets.UPGRADE_DESCRIPTION[scext1]": "5 एम्बुलेंस के लिए अतिरिक्त गैराज",
+  "Assets.UPGRADE_NAME[scext2]": "पार्क सहित विस्तार विंग",
+  "Assets.UPGRADE_DESCRIPTION[scext2]": "150 मरीज़ों के लिए पार्क सहित विस्तार विंग"
+}

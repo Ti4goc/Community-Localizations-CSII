@@ -1,0 +1,16 @@
+﻿{
+  "Assets.NAME[HBLR-Generic (1x3) (190 Capacity)]": "HBLR Genérico (1×3) (190 lugares)",
+  "Assets.DESCRIPTION[HBLR-Generic (1x3) (190 Capacity)]": "Composição de metro ligeiro genérica de um só módulo com 3 carruagens e capacidade para 190 passageiros. Adequada para linhas de baixa procura.",
+  "Assets.NAME[HBLR-Generic (1x5) (270 Capacity)]": "HBLR Genérico (1×5) (270 lugares)",
+  "Assets.DESCRIPTION[HBLR-Generic (1x5) (270 Capacity)]": "Composição de metro ligeiro genérica de um só módulo com 5 carruagens e capacidade para 270 passageiros. Equilibra capacidade e comprimento de plataforma.",
+  "Assets.NAME[HBLR-Generic (1x5 + 1x3) (460 Capacity)]": "HBLR Genérico (1×5 + 1×3) (460 lugares)",
+  "Assets.DESCRIPTION[HBLR-Generic (1x5 + 1x3) (460 Capacity)]": "Composição dupla de metro ligeiro com dois módulos acoplados — um de 5 e outro de 3 carruagens — com capacidade para 460 passageiros. Ideal para as horas de ponta em linhas movimentadas.",
+  "Assets.NAME[HBLR-Generic (2x3) (380 Capacity)]": "HBLR Genérico (2×3) (380 lugares)",
+  "Assets.DESCRIPTION[HBLR-Generic (2x3) (380 Capacity)]": "Composição dupla de metro ligeiro com dois módulos de 3 carruagens e capacidade para 380 passageiros. Boa opção para linhas de média procura.",
+  "Assets.NAME[HBLR-GenericCar01]": "Vagão Genérico HBLR 1",
+  "Assets.DESCRIPTION[HBLR-GenericCar01]": "Carruagem individual de metro ligeiro genérico HBLR. Pode ser combinada com outras carruagens para formar composições de maior capacidade.",
+  "Assets.NAME[HBLR-GenericCar02]": "Vagão Genérico HBLR 2",
+  "Assets.DESCRIPTION[HBLR-GenericCar02]": "Segunda variante de carruagem individual de metro ligeiro genérico HBLR, com configuração interior ligeiramente diferente.",
+  "Assets.NAME[HBLR-GenericCar03]": "Vagão Genérico HBLR 3",
+  "Assets.DESCRIPTION[HBLR-GenericCar03]": "Terceira variante de carruagem individual de metro ligeiro genérico HBLR, complementando as demais na formação de composições adaptadas à procura."
+}

@@ -1,0 +1,12 @@
+{
+  "Assets.NAME[CarProp]": "CarProp",
+  "Assets.DESCRIPTION[CarProp]": "En lille bilrekvisit uden funktion",
+  "Assets.NAME[Bus04]": "Bus med høj kapacitet",
+  "Assets.DESCRIPTION[Bus04]": "En rummelig og effektiv bus med plads til op til 120 passagerer, ideel til at transportere store grupper i byen.",
+  "Assets.NAME[Bus05]": "Elektrisk bus med høj kapacitet",
+  "Assets.DESCRIPTION[Bus05]": "Moderne og miljøvenlig eldrevet bus med plads til op til 120 passagerer.",
+  "Assets.NAME[Taxi03]": "SUV-taxi",
+  "Assets.DESCRIPTION[Taxi03]": "Rummelig SUV-taxi med plads til op til 6 passagerer.",
+  "Assets.NAME[Taxi04]": "Elektrisk SUV-taxi",
+  "Assets.DESCRIPTION[Taxi04]": "Bæredygtig eldrevet SUV-taxi med plads til op til 6 passagerer."
+}

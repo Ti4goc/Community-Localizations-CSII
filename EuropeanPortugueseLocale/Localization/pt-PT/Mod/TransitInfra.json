@@ -1,0 +1,43 @@
+﻿{
+  "Assets.NAME[NAZPedestrianUnderpasses24M]": "Passagem Pedonal Subterrânea — 24 m",
+  "Assets.DESCRIPTION[NAZPedestrianUnderpasses24M]": "Uma passagem pedonal subterrânea de 24 m para estradas de média dimensão.",
+
+  "Assets.NAME[NAZPedestrianUnderpasses32M]": "Passagem Pedonal Subterrânea — 32 m",
+  "Assets.DESCRIPTION[NAZPedestrianUnderpasses32M]": "Uma passagem pedonal subterrânea de 32 m para estradas de grande dimensão.",
+
+  "Assets.NAME[NAZPedestrianUnderpasses40M]": "Passagem Pedonal Subterrânea — 40 m",
+  "Assets.DESCRIPTION[NAZPedestrianUnderpasses40M]": "Uma passagem pedonal subterrânea de 40 m para estradas de muito grande dimensão.",
+
+  "Assets.NAME[Spiral Underpass]": "Passagem Subterrânea em Espiral",
+  "Assets.DESCRIPTION[Spiral Underpass]": "Caixa de escadas em espiral para ligação a túneis pedonais a uma profundidade de -6,25 m.",
+
+  "Assets.NAME[WavePark]": "Parque Wave",
+  "Assets.DESCRIPTION[WavePark]": "Sente o ritmo urbano da tua cidade enquanto percorres este parque.",
+
+  "Assets.NAME[Pack7-StandaloneSubwayInterface01]": "Interface de Metro Autónoma",
+  "Assets.DESCRIPTION[Pack7-StandaloneSubwayInterface01]": "Uma interface simples de metro com plataforma central.",
+
+  "Assets.NAME[SubwayStationExtension]": "Extensão de estação de metro",
+  "Assets.UPGRADE_NAME[SubwayStationExtension]": "Extensão de estação de metro",
+
+  "Assets.NAME[Basic Subway Entrance]": "Entrada de Metro Básica",
+  "Assets.DESCRIPTION[Basic Subway Entrance]": "Uma entrada subterrânea ao ar livre; pode ser melhorada com uma estação de metro.",
+
+  "Assets.NAME[Basic Subway Entrance Prop]": "Adereço — entrada de metro básica",
+  "Assets.DESCRIPTION[Basic Subway Entrance Prop]": "Versão decorativa sem funcionalidade de estação.",
+
+  "Assets.NAME[UndergroundParking01]": "Parque de Estacionamento Subterrâneo 01",
+  "Assets.DESCRIPTION[UndergroundParking01]": "Parque de estacionamento subterrâneo com 280 lugares.",
+
+  "Assets.NAME[UndergroundParking02]": "Parque de Estacionamento Subterrâneo 02",
+  "Assets.DESCRIPTION[UndergroundParking02]": "Parque de estacionamento subterrâneo com 320 lugares, com estrutura helicoidal e entradas e saídas separadas para uma circulação fluida.",
+
+  "Assets.NAME[SneakyParkingLot01_2x3]": "Parque de estacionamento subterrâneo pequeno 2×3",
+  "Assets.DESCRIPTION[SneakyParkingLot01_2x3]": "Um pequeno parque de estacionamento subterrâneo de 2×3.",
+
+  "Assets.NAME[SneakyParkingLot02_1x3]": "Parque de estacionamento subterrâneo pequeno 1×3",
+  "Assets.DESCRIPTION[SneakyParkingLot02_1x3]": "Um pequeno parque de estacionamento subterrâneo de 1×3.",
+
+  "Assets.NAME[SneakyParkingLot03_1x3]": "Parque de estacionamento subterrâneo pequeno 1×3 — espelhado",
+  "Assets.DESCRIPTION[SneakyParkingLot03_1x3]": "Um pequeno parque de estacionamento subterrâneo de 1×3 — espelhado."
+}

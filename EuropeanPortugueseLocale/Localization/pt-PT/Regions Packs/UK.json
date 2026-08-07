@@ -1,0 +1,419 @@
+﻿{
+  "Assets.NAME[UK Pack Filter]": "Pacote Reino Unido",
+  "Assets.DESCRIPTION[UK Pack Filter]": "Pacote Reino Unido",
+
+  "Assets.NAME[UK Residential Low]": "Habitações de baixa densidade britânicas",
+  "Assets.DESCRIPTION[UK Residential Low]": "Casas individuais isoladas no estilo britânico.",
+
+  "Assets.NAME[UK Residential Low Terraced]": "Habitações em banda de baixa densidade britânicas",
+  "Assets.DESCRIPTION[UK Residential Low Terraced]": "Habitações em banda e triplex de estilo britânico.",
+
+  "Assets.NAME[UK Residential Low Semi-Detached]": "Habitações em banda de baixa densidade britânicas",
+  "Assets.DESCRIPTION[UK Residential Low Semi-Detached]": "Habitações em banda de dois fogos de estilo britânico.",
+
+  "Assets.NAME[UK Residential Medium Flats]": "Habitações de média densidade britânicas",
+  "Assets.DESCRIPTION[UK Residential Medium Flats]": "Pequenos edifícios de apartamentos ao estilo britânico.",
+
+  "Assets.NAME[UK Residential High Flats]": "Habitações de alta densidade britânicas",
+  "Assets.DESCRIPTION[UK Residential High Flats]": "Grandes edifícios de apartamentos ao estilo britânico.",
+
+  "Assets.NAME[UK Residential Mixed]": "Habitações mistas britânicas",
+  "Assets.DESCRIPTION[UK Residential Mixed]": "Edifícios ao estilo britânico com espaços comerciais no rés-do-chão e apartamentos nos pisos superiores.",
+
+  "Assets.NAME[UK Executive Mansion]": "Mansão executiva britânica",
+  "Assets.DESCRIPTION[UK Executive Mansion]": "Uma bela mansão com jardins amplos, ideal para o CEO mais exigente da empresa local.",
+
+  "Assets.NAME[UK City Apartments]": "Apartamentos urbanos britânicos",
+  "Assets.DESCRIPTION[UK City Apartments]": "Para quem adora viver em edifícios altos e quer uma vista incrível sobre a cidade.",
+
+  "Assets.NAME[UK Mixed Suburban Shops 01]": "Lojas mistas suburbanas britânicas",
+  "Assets.DESCRIPTION[UK Mixed Suburban Shops 01]": "Lojas locais que vendem alimentos aos moradores, com apartamentos de 1 e 2 quartos nos pisos superiores.",
+
+  "Assets.NAME[UK Large Supermarket]": "Supermercado Morrissey's",
+  "Assets.DESCRIPTION[UK Large Supermarket]": "Lançado em Manchester e agora um ícone nacional, este grande supermercado tem 'tudo agora' para as compras da semana.",
+
+  "Assets.NAME[Supermarket Shopping Trolley x6]": "Pilha de carrinhos de supermercado",
+  "Assets.DESCRIPTION[Supermarket Shopping Trolley x6]": "Uma pilha de seis carrinhos de supermercado.",
+
+  "Assets.NAME[Supermarket Shopping Trolley x1]": "Carrinho de supermercado",
+  "Assets.DESCRIPTION[Supermarket Shopping Trolley x1]": "Um único carrinho de supermercado.",
+
+  "Assets.NAME[UK Country Hotel (2 Star)]": "Hotel rural de 2 estrelas",
+  "Assets.DESCRIPTION[UK Country Hotel (2 Star)]": "Este hotel rural de 2 estrelas oferece um ambiente descontraído para famílias jovens ou para um fim de semana prolongado no campo. Melhora o bem-estar e a atratividade da cidade.",
+
+  "Assets.NAME[UK Country Hotel (3 Star)]": "Hotel rural de 3 estrelas",
+  "Assets.DESCRIPTION[UK Country Hotel (3 Star)]": "Um hotel rural de 3 estrelas que oferece um serviço de boa qualidade para viagens de negócios ou férias em família. Melhora o bem-estar e a atratividade da cidade.",
+
+  "Assets.NAME[UK Country Hotel (5 Star)]": "Hotel rural de 5 estrelas",
+  "Assets.DESCRIPTION[UK Country Hotel (5 Star)]": "Um sofisticado hotel rural de 5 estrelas que oferece serviços da mais alta qualidade, com jardins relaxantes e um restaurante de topo. Melhora o bem-estar e a atratividade da cidade.",
+
+  "Assets.NAME[UK Petrol Station 1 (Small)]": "Estação de serviço pequena britânica",
+  "Assets.DESCRIPTION[UK Petrol Station 1 (Small)]": "Uma estação de serviço local com uma loja aberta 24 horas para encher o depósito rapidamente e comprar um snack antes das viagens pela cidade.",
+
+  "Assets.NAME[UK Petrol Station 1 (Medium)]": "Estação de serviço média britânica",
+  "Assets.DESCRIPTION[UK Petrol Station 1 (Medium)]": "Uma estação de serviço maior com uma loja aberta 24 horas, com mais bombas e estacionamento adicional para abastecer antes de uma longa viagem.",
+
+  "Assets.NAME[UK Petrol Station 1 (Large)]": "Estação de serviço grande britânica",
+  "Assets.DESCRIPTION[UK Petrol Station 1 (Large)]": "Uma grande estação de serviço com uma loja aberta 24 horas e várias bombas. O local ideal para abastecer e comprar um snack antes de uma inspeção periódica ou lavagem do veículo.",
+
+  "Assets.NAME[UK Pub 01]": "The Fox Inn Pub",
+  "Assets.DESCRIPTION[UK Pub 01]": "O pub da zona, perfeito para ficar no centro de qualquer comunidade. Um sítio onde os residentes podem ir para beber um copo descansados.",
+
+  "Assets.NAME[UK Pub 01 - Upgrade 1]": "The Fox Inn Pub com estacionamento",
+  "Assets.DESCRIPTION[UK Pub 01 - Upgrade 1]": "O teu pub local, agora melhorado com um agradável parque de estacionamento.",
+
+  "Assets.NAME[UK Pub 01 - Upgrade 2]": "The Larger Fox Inn Pub",
+  "Assets.DESCRIPTION[UK Pub 01 - Upgrade 2]": "O pub rural com um grande parque de estacionamento e jardim.",
+
+  "Assets.NAME[UK Pub 2]": "Pub The Heath",
+  "Assets.DESCRIPTION[UK Pub 2]": "Um pub vitoriano no centro da cidade, onde os locais podem relaxar e esquecer as suas preocupações.",
+
+  "Assets.NAME[UK Pub 2 (Upgrade 1)]": "The Heath Pub com lounge",
+  "Assets.DESCRIPTION[UK Pub 2 (Upgrade 1)]": "Um pub vitoriano no centro da cidade, ampliado com um bar lounge para os clientes mais exigentes.",
+
+  "Assets.NAME[UK Pub 2 (Upgrade 2)]": "Pub The Heath com esplanada",
+  "Assets.DESCRIPTION[UK Pub 2 (Upgrade 2)]": "Um pub vitoriano no centro da cidade com amplo estacionamento e uma área exterior para desfrutar das noites quentes de verão.",
+
+  "Assets.NAME[UK Pub 3]": "The Church Inn",
+  "Assets.DESCRIPTION[UK Pub 3]": "Em tempos um pub de aldeia, agora serve os subúrbios como um pub rústico na cidade. Perfeito para os locais se encontrarem e falarem de râguebi.",
+
+  "Assets.NAME[UK Pub 3 (Upgrade 1)]": "The Church Inn e Bistro",
+  "Assets.DESCRIPTION[UK Pub 3 (Upgrade 1)]": "Antigamente um pub de aldeia, agora serve os subúrbios como um pub rural na cidade. Ampliado com um bistrô para os almoços de domingo em família.",
+
+  "Assets.NAME[UK Pub 3 (Upgrade 2)]": "The Church Inn e restaurante",
+  "Assets.DESCRIPTION[UK Pub 3 (Upgrade 2)]": "Antigamente um pub de aldeia, agora serve os subúrbios como um pub rural e restaurante na cidade. Perfeito para uma noite em família ou uma bebida descontraída com amigos.",
+
+  "Assets.NAME[UK Pub 4]": "Pub Y Mochyn Du",
+  "Assets.DESCRIPTION[UK Pub 4]": "Um pub galês, Y Mochyn Du (O Porco Preto), é um pub moderno nos subúrbios que serve a comunidade local e proporciona momentos de descontração com amigos.",
+
+  "Assets.NAME[UK Pub 4 (Upgrade 1)]": "Pub Y Mochyn Du com lounge",
+  "Assets.DESCRIPTION[UK Pub 4 (Upgrade 1)]": "Um pub galês, Y Mochyn Du (O Porco Preto), é um pub suburbano moderno ampliado com um bar lounge, perfeito para noites em família.",
+
+  "Assets.NAME[UK Pub 4 (Upgrade 2)]": "Pub e restaurante Y Mochyn Du",
+  "Assets.DESCRIPTION[UK Pub 4 (Upgrade 2)]": "O 'Y Mochyn Du' (O Porco Preto) é um pub e restaurante galês moderno nos subúrbios, com áreas exteriores perfeitas para ótimas refeições e convívios em família.",
+
+  "Assets.NAME[UK Fire Station 01]": "Quartel de bombeiros britânico",
+  "Assets.DESCRIPTION[UK Fire Station 01]": "Um quartel de pequeno porte com um número reduzido de veículos disponíveis. Também reduz a probabilidade de incêndios em edifícios na área de serviço ao realizar supervisões regulares de segurança. Pode ser melhorado com garagens adicionais e uma instalação de treino.",
+
+  "Assets.NAME[Extra Garages]": "Garagens adicionais",
+  "Assets.DESCRIPTION[Extra Garages]": "Garagens adicionais para mais veículos.",
+  "Assets.UPGRADE_NAME[Extra Garages]": "Garagens adicionais",
+  "Assets.UPGRADE_DESCRIPTION[Extra Garages]": "Garagens adicionais para mais veículos.",
+
+  "Assets.NAME[Training Facility]": "Centro de treino",
+  "Assets.DESCRIPTION[Training Facility]": "Centro de treino para a equipa.",
+  "Assets.UPGRADE_NAME[Training Facility]": "Centro de treino",
+  "Assets.UPGRADE_DESCRIPTION[Training Facility]": "Centro de treino para a equipa.",
+
+  "Assets.NAME[UK Police Station 01]": "Esquadra da polícia britânica",
+  "Assets.DESCRIPTION[UK Police Station 01]": "Uma pequena esquadra local com várias celas de detenção e um pequeno parque de viaturas policiais. Pode ser melhorada com celas adicionais e instalações de garagem para mais viaturas policiais.",
+
+  "Assets.NAME[Cell Extension]": "Extensão de celas",
+  "Assets.DESCRIPTION[Cell Extension]": "Celas de detenção adicionais.",
+  "Assets.UPGRADE_NAME[Cell Extension]": "Extensão de celas",
+  "Assets.UPGRADE_DESCRIPTION[Cell Extension]": "Celas de detenção adicionais.",
+
+  "Assets.NAME[Garage Extension]": "Extensão de garagem",
+  "Assets.DESCRIPTION[Garage Extension]": "Expansão da garagem para acomodar mais viaturas policiais.",
+  "Assets.UPGRADE_NAME[Garage Extension]": "Extensão de garagem",
+  "Assets.UPGRADE_DESCRIPTION[Garage Extension]": "Expansão da garagem para acomodar mais viaturas policiais.",
+
+  "Assets.NAME[UK Hospital General Infirmary]": "Hospital geral vitoriano britânico",
+  "Assets.DESCRIPTION[UK Hospital General Infirmary]": "Uma enfermaria geral vitoriana muito britânica, que ajuda a manter a sua cidade saudável e os seus cidadãos felizes. Inclui extensões de enfermaria pediátrica e cuidados oncológicos.",
+
+  "Assets.NAME[UK Hospital Children's Ward]": "Unidade pediátrica",
+  "Assets.DESCRIPTION[UK Hospital Children's Ward]": "Uma ala de expansão que adiciona mais espaço para cuidados aos doentes e uma ala pediátrica especializada.",
+  "Assets.UPGRADE_NAME[UK Hospital Children's Ward]": "Unidade pediátrica",
+  "Assets.UPGRADE_DESCRIPTION[UK Hospital Children's Ward]": "Uma ala de expansão que adiciona mais espaço para cuidados aos doentes e uma ala pediátrica especializada.",
+
+  "Assets.NAME[UK Hospital Cancer Care]": "Centro de cuidados oncológicos",
+  "Assets.DESCRIPTION[UK Hospital Cancer Care]": "Um centro especializado em cuidados oncológicos, juntamente com enfermarias adicionais para ajudar a responder à procura por serviços de saúde.",
+  "Assets.UPGRADE_NAME[UK Hospital Cancer Care]": "Centro de cuidados oncológicos",
+  "Assets.UPGRADE_DESCRIPTION[UK Hospital Cancer Care]": "Um centro especializado em cuidados oncológicos, juntamente com enfermarias adicionais para ajudar a responder à procura por serviços de saúde.",
+
+  "Assets.NAME[UK Medical Practice 01]": "Centro de saúde britânico",
+  "Assets.DESCRIPTION[UK Medical Practice 01]": "Cuidados de saúde básicos para a área local. Os doentes podem vir aqui quando se sentirem indispostos e precisarem de uma consulta. Pode ser melhorada com uma ala de extensão e um depósito de ambulâncias.",
+
+  "Assets.NAME[Ward Extension]": "Ala de extensão",
+  "Assets.DESCRIPTION[Ward Extension]": "Extensão de ala com algumas camas para internamento.",
+  "Assets.UPGRADE_NAME[Ward Extension]": "Ala de extensão",
+  "Assets.UPGRADE_DESCRIPTION[Ward Extension]": "Extensão de ala com algumas camas para internamento.",
+
+  "Assets.NAME[Ambulance Station]": "Estação de ambulâncias",
+  "Assets.DESCRIPTION[Ambulance Station]": "Depósito de ambulâncias para ampliar a área de alcance.",
+  "Assets.UPGRADE_NAME[Ambulance Station]": "Estação de ambulâncias",
+  "Assets.UPGRADE_DESCRIPTION[Ambulance Station]": "Depósito de ambulâncias para ampliar a área de alcance.",
+
+  "Assets.NAME[UK Urban Primary School]": "Escola básica urbana britânica",
+  "Assets.DESCRIPTION[UK Urban Primary School]": "Uma escola básica urbana vitoriana no centro da cidade que serve a comunidade local. Inclui extensões adicionais para acomodar um maior número de alunos.",
+
+  "Assets.NAME[UK Urban Primary Expansion 1]": "Melhoria da escola",
+  "Assets.DESCRIPTION[UK Urban Primary Expansion 1]": "A adição de mais salas de aula para ajudar a responder à elevada procura pela escola.",
+  "Assets.UPGRADE_NAME[UK Urban Primary Expansion 1]": "Melhoria da escola",
+  "Assets.UPGRADE_DESCRIPTION[UK Urban Primary Expansion 1]": "A adição de mais salas de aula para ajudar a responder à elevada procura pela escola.",
+
+  "Assets.NAME[UK Urban Primary Expansion 2]": "Melhoria escolar",
+  "Assets.DESCRIPTION[UK Urban Primary Expansion 2]": "Mais salas de aula para atender à crescente área de abrangência.",
+  "Assets.UPGRADE_NAME[UK Urban Primary Expansion 2]": "Melhoria escolar",
+  "Assets.UPGRADE_DESCRIPTION[UK Urban Primary Expansion 2]": "Mais salas de aula para atender à crescente área de abrangência.",
+
+  "Assets.NAME[UK Suburban Primary School]": "Escola básica suburbana britânica",
+  "Assets.DESCRIPTION[UK Suburban Primary School]": "Uma escola básica suburbana moderna com grandes campos de jogos para educar os vastos subúrbios. Inclui extensões de salas de aula adicionais para aliviar a pressão dos alunos.",
+
+  "Assets.NAME[UK Suburban Primary Expansion 1]": "Melhoria escolar",
+  "Assets.DESCRIPTION[UK Suburban Primary Expansion 1]": "A crescente procura por mais salas de aula pode ser atendida à medida que a área de abrangência se expande.",
+  "Assets.UPGRADE_NAME[UK Suburban Primary Expansion 1]": "Melhoria escolar",
+  "Assets.UPGRADE_DESCRIPTION[UK Suburban Primary Expansion 1]": "A crescente procura por mais salas de aula pode ser atendida à medida que a área de abrangência se expande.",
+
+  "Assets.NAME[UK Suburban Primary Expansion 2]": "Melhoria escolar",
+  "Assets.DESCRIPTION[UK Suburban Primary Expansion 2]": "Esta escola popular pode ser ampliada com mais salas de aula para garantir que as crianças locais recebam a educação que merecem.",
+  "Assets.UPGRADE_NAME[UK Suburban Primary Expansion 2]": "Melhoria escolar",
+  "Assets.UPGRADE_DESCRIPTION[UK Suburban Primary Expansion 2]": "Esta escola popular pode ser ampliada com mais salas de aula para garantir que as crianças locais recebam a educação que merecem.",
+
+  "Assets.NAME[UK Secondary School]": "Escola secundária britânica",
+  "Assets.DESCRIPTION[UK Secondary School]": "Uma grande escola secundária com amplos terrenos e campos desportivos. O lugar perfeito para os estudantes se prepararem para os exames. Possui extensões, incluindo um pavilhão desportivo interior e uma ala de tecnologia.",
+
+  "Assets.NAME[UK Secondary Sports Building]": "Pavilhão desportivo interior",
+  "Assets.DESCRIPTION[UK Secondary Sports Building]": "Uma extensão para desportos interiores, perfeita para aqueles raros dias chuvosos no Reino Unido.",
+  "Assets.UPGRADE_NAME[UK Secondary Sports Building]": "Pavilhão desportivo interior",
+  "Assets.UPGRADE_DESCRIPTION[UK Secondary Sports Building]": "Uma extensão para desportos interiores, perfeita para aqueles raros dias chuvosos no Reino Unido.",
+
+  "Assets.NAME[UK Secondary Technology Wing]": "Ala de tecnologia",
+  "Assets.DESCRIPTION[UK Secondary Technology Wing]": "Uma extensão para o departamento de ciência e tecnologia da escola.",
+  "Assets.UPGRADE_NAME[UK Secondary Technology Wing]": "Ala de tecnologia",
+  "Assets.UPGRADE_DESCRIPTION[UK Secondary Technology Wing]": "Uma extensão para o departamento de ciência e tecnologia da escola.",
+
+  "Assets.NAME[UK Parish Church]": "Igreja paroquial britânica",
+  "Assets.DESCRIPTION[UK Parish Church]": "Esta igreja do século XII funciona como o centro da comunidade local e serve como cemitério para todas as necessidades de cuidados mortuários. Inclui extensões de cemitério para aumentar a capacidade do espaço funerário.",
+
+  "Assets.NAME[UK Parish Church Expansion 1]": "Expansão do cemitério",
+  "Assets.DESCRIPTION[UK Parish Church Expansion 1]": "Uma área de cemitério adicional para aliviar a pressão sobre as necessidades locais de cuidados mortuários.",
+  "Assets.UPGRADE_NAME[UK Parish Church Expansion 1]": "Expansão do cemitério",
+  "Assets.UPGRADE_DESCRIPTION[UK Parish Church Expansion 1]": "Uma área de cemitério adicional para aliviar a pressão sobre as necessidades locais de cuidados mortuários.",
+
+  "Assets.NAME[UK Parish Church Expansion 2]": "Expansão do cemitério",
+  "Assets.DESCRIPTION[UK Parish Church Expansion 2]": "Uma segunda área de cemitério para lidar com a crescente procura por espaços de cuidados mortuários.",
+  "Assets.UPGRADE_NAME[UK Parish Church Expansion 2]": "Expansão do cemitério",
+  "Assets.UPGRADE_DESCRIPTION[UK Parish Church Expansion 2]": "Uma segunda área de cemitério para lidar com a crescente procura por espaços de cuidados mortuários.",
+
+  "Assets.NAME[UK Rotary Washing Line 01]": "Estendal rotativo britânico 1",
+  "Assets.DESCRIPTION[UK Rotary Washing Line 01]": "Está sol, por isso põe a roupa a secar no estendal.",
+
+  "Assets.NAME[UK Rotary Washing Line 02]": "Estendal rotativo britânico 2",
+  "Assets.DESCRIPTION[UK Rotary Washing Line 02]": "Aproveita as abertas no tempo para secar a roupa gratuitamente.",
+
+  "Assets.NAME[UK Rotary Washing Line 03]": "Estendal rotativo britânico 3",
+  "Assets.DESCRIPTION[UK Rotary Washing Line 03]": "Evita usar a máquina de secar, pendura a roupa no estendal.",
+
+  "Assets.NAME[UK Garden Room 01]": "Sala de jardim britânica 1",
+  "Assets.DESCRIPTION[UK Garden Room 01]": "Amplia o espaço com um refúgio no fundo do jardim.",
+
+  "Assets.NAME[UK Garden Room 02]": "Sala de jardim britânica 2",
+  "Assets.DESCRIPTION[UK Garden Room 02]": "Relaxa e descansa no fundo do jardim nesta sala fantástica.",
+
+  "Assets.NAME[UK Garden Room 03]": "Sala de jardim britânica 3",
+  "Assets.DESCRIPTION[UK Garden Room 03]": "Sofisticação e diversão no fundo do jardim.",
+
+  "Assets.NAME[UK Garden Room 04]": "Sala de jardim britânica 4",
+  "Assets.DESCRIPTION[UK Garden Room 04]": "Uma sala compacta para simplesmente relaxar no jardim.",
+
+  "Assets.NAME[UK Garden Room 05]": "Sala de jardim britânica 5",
+  "Assets.DESCRIPTION[UK Garden Room 05]": "Relaxa em luxo e vê o mundo (ou pelo menos a família) passar.",
+
+  "Assets.NAME[UK Garden Room 06]": "Sala de jardim britânica 6",
+  "Assets.DESCRIPTION[UK Garden Room 06]": "A sala definitiva para prolongar a casa até ao jardim, combinando luxo e diversão.",
+
+  "Assets.NAME[UK Estate Gate 02]": "Portão de propriedade britânico 2",
+  "Assets.DESCRIPTION[UK Estate Gate 02]": "O portão perfeito para a entrada daquela casa de luxo.",
+
+  "Assets.NAME[UK Garden Wall 02 - Tall (Pillar)]": "Pilar alto de tijolos vermelhos britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 02 - Tall (Pillar)]": "Um pilar alto feito de tijolos vermelhos.",
+
+  "Assets.NAME[UK Garden Wall 04 - Tall (Pillar)]": "Pilar alto de tijolos castanhos",
+  "Assets.DESCRIPTION[UK Garden Wall 04 - Tall (Pillar)]": "Um pilar alto feito de tijolos castanhos.",
+
+  "Assets.NAME[UK Garden Wall 04 - Short (4m)]": "Muro baixo de tijolos castanhos britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 04 - Short (4m)]": "Um muro baixo de tijolos castanhos com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Hedge 01 - Short (4m)]": "Sebe curta de buxo britânica (4m)",
+  "Assets.DESCRIPTION[UK Garden Hedge 01 - Short (4m)]": "Uma sebe curta de buxo com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 03 - Tall (4m)]": "Grade metálica alta britânica 3 (4m)",
+  "Assets.DESCRIPTION[UK Metal Railing 03 - Tall (4m)]": "Uma grade metálica alta com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 03 - Short (2m)]": "Grade metálica curta britânica 3 (2m)",
+  "Assets.DESCRIPTION[UK Metal Railing 03 - Short (2m)]": "Uma grade metálica curta com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Shed 01]": "Abrigo de jardim britânico 1",
+  "Assets.DESCRIPTION[UK Garden Shed 01]": "Um pequeno espaço para todas as ferramentas de jardinagem.",
+
+  "Assets.NAME[UK Garden Shed 05]": "Abrigo de jardim britânico 5",
+  "Assets.DESCRIPTION[UK Garden Shed 05]": "Guarda confortavelmente todas as ferramentas e aproveita para te esconder enquanto trabalhas em algo.",
+
+  "Assets.NAME[UK Garden Shed 02]": "Abrigo de jardim britânico 2",
+  "Assets.DESCRIPTION[UK Garden Shed 02]": "Um lugar para guardar todas as ferramentas de jardinagem.",
+
+  "Assets.NAME[UK Garden Shed 03]": "Abrigo de jardim britânico 3",
+  "Assets.DESCRIPTION[UK Garden Shed 03]": "Espaço suficiente para esconder todas as ferramentas de jardinagem.",
+
+  "Assets.NAME[UK Garden Shed 04]": "Abrigo de jardim britânico 4",
+  "Assets.DESCRIPTION[UK Garden Shed 04]": "Armazém para ferramentas de jardinagem e talvez uma pequena oficina.",
+
+  "Assets.NAME[UK Garden Shed 06]": "Abrigo de jardim britânico 6",
+  "Assets.DESCRIPTION[UK Garden Shed 06]": "Um espaço para organizar ferramentas e criar a obra-prima de marcenaria.",
+
+  "Assets.NAME[UK Garden Hedge 01 - Short (2m)]": "Sebe curta de buxo britânica (2m)",
+  "Assets.DESCRIPTION[UK Garden Hedge 01 - Short (2m)]": "Uma sebe curta de buxo com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Hedge 01 - Tall (2m)]": "Sebe alta de buxo britânica (2m)",
+  "Assets.DESCRIPTION[UK Garden Hedge 01 - Tall (2m)]": "Uma sebe alta de buxo com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Hedge 01 - Tall (4m)]": "Sebe alta de buxo britânica (4m)",
+  "Assets.DESCRIPTION[UK Garden Hedge 01 - Tall (4m)]": "Uma sebe alta de buxo com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 01 - Short (2m)]": "Muro baixo de pedra britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 01 - Short (2m)]": "Um muro baixo de pedra com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 01 - Short (4m)]": "Muro baixo de pedra britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 01 - Short (4m)]": "Um muro baixo de pedra com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 01 - Short (Pillar)]": "Pilar baixo de pedra britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 01 - Short (Pillar)]": "Um pilar baixo de pedra.",
+
+  "Assets.NAME[UK Garden Wall 01 - Tall (2m)]": "Muro alto de pedra britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 01 - Tall (2m)]": "Um muro alto de pedra com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 01 - Tall (4m)]": "Muro alto de pedra britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 01 - Tall (4m)]": "Um muro alto de pedra com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 01 - Tall (Pillar)]": "Pilar alto de pedra britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 01 - Tall (Pillar)]": "Um pilar alto de pedra.",
+
+  "Assets.NAME[UK Garden Wall 02 - Short (2m)]": "Muro baixo de tijolos vermelhos britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 02 - Short (2m)]": "Um muro baixo de tijolos vermelhos com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 02 - Short (4m)]": "Muro baixo de tijolos vermelhos britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 02 - Short (4m)]": "Um muro baixo de tijolos vermelhos com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 02 - Short (Pillar)]": "Pilar baixo de tijolos vermelhos britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 02 - Short (Pillar)]": "Um pilar baixo de tijolos vermelhos.",
+
+  "Assets.NAME[UK Garden Wall 02 - Tall (2m)]": "Muro alto de tijolos vermelhos britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 02 - Tall (2m)]": "Um muro alto de tijolos vermelhos com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 02 - Tall (4m)]": "Muro alto de tijolos vermelhos britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 02 - Tall (4m)]": "Um muro alto de tijolos vermelhos com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 03 - Short (2m)]": "Muro baixo de tijolos pálidos britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 03 - Short (2m)]": "Um muro baixo de tijolos amarelo-pálidos com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 03 - Short (4m)]": "Muro baixo de tijolos pálidos britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 03 - Short (4m)]": "Um muro baixo de tijolos amarelo-pálidos com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 03 - Short (Pillar)]": "Pilar baixo de tijolos pálidos britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 03 - Short (Pillar)]": "Um pilar baixo de tijolos amarelo-pálidos.",
+
+  "Assets.NAME[UK Garden Wall 03 - Tall (2m)]": "Muro alto de tijolos pálidos britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 03 - Tall (2m)]": "Um muro alto de tijolos amarelo-pálidos com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 03 - Tall (4m)]": "Muro alto de tijolos pálidos britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 03 - Tall (4m)]": "Um muro alto de tijolos amarelo-pálidos com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 03 - Tall (Pillar)]": "Pilar alto de tijolos pálidos britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 03 - Tall (Pillar)]": "Um pilar alto de tijolos amarelo-pálidos.",
+
+  "Assets.NAME[UK Garden Wall 04 - Short (2m)]": "Muro baixo de tijolos castanhos britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 04 - Short (2m)]": "Um muro baixo de tijolos castanhos com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 04 - Short (Pillar)]": "Pilar baixo de tijolos castanhos britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 04 - Short (Pillar)]": "Um pilar baixo de tijolos castanhos.",
+
+  "Assets.NAME[UK Garden Wall 04 - Tall (2m)]": "Muro alto de tijolos castanhos britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 04 - Tall (2m)]": "Um muro alto de tijolos castanhos com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 05 - Short (2m)]": "Muro baixo de estuque britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 05 - Short (2m)]": "Um muro baixo de estuque com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 05 - Short (4m)]": "Muro baixo de estuque britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 05 - Short (4m)]": "Um muro baixo de estuque com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 05 - Short (Pillar)]": "Pilar baixo de estuque britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 05 - Short (Pillar)]": "Um pilar baixo de estuque.",
+
+  "Assets.NAME[UK Garden Wall 05 - Tall (2m)]": "Muro alto de estuque britânico (2m)",
+  "Assets.DESCRIPTION[UK Garden Wall 05 - Tall (2m)]": "Um muro alto de estuque com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 05 - Tall (4m)]": "Muro alto de estuque britânico (4m)",
+  "Assets.DESCRIPTION[UK Garden Wall 05 - Tall (4m)]": "Um muro alto de estuque com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Garden Wall 05 - Tall (Pillar)]": "Pilar alto de estuque britânico",
+  "Assets.DESCRIPTION[UK Garden Wall 05 - Tall (Pillar)]": "Um pilar alto de estuque.",
+
+  "Assets.NAME[UK Metal Railing 01 - Short (2m)]": "Grade metálica curta britânica 1 (2m)",
+  "Assets.DESCRIPTION[UK Metal Railing 01 - Short (2m)]": "Uma grade metálica curta com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 01 - Short (4m)]": "Grade metálica curta britânica 1 (4m)",
+  "Assets.DESCRIPTION[UK Metal Railing 01 - Short (4m)]": "Uma grade metálica curta com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 01 - Tall (2m)]": "Grade metálica alta britânica 1 (2m)",
+  "Assets.DESCRIPTION[UK Metal Railing 01 - Tall (2m)]": "Uma grade metálica alta com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 01 - Tall (4m)]": "Grade metálica alta britânica 1 (4m)",
+  "Assets.DESCRIPTION[UK Metal Railing 01 - Tall (4m)]": "Uma grade metálica alta com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 02 - Short (2m)]": "Grade metálica curta britânica 2 (2m)",
+  "Assets.DESCRIPTION[UK Metal Railing 02 - Short (2m)]": "Uma grade metálica curta com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 02 - Short (4m)]": "Grade metálica curta britânica 2 (4m)",
+  "Assets.DESCRIPTION[UK Metal Railing 02 - Short (4m)]": "Uma grade metálica curta com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 02 - Tall (2m)]": "Grade metálica alta britânica 2 (2m)",
+  "Assets.DESCRIPTION[UK Metal Railing 02 - Tall (2m)]": "Uma grade metálica alta com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 02 - Tall (4m)]": "Grade metálica alta britânica 2 (4m)",
+  "Assets.DESCRIPTION[UK Metal Railing 02 - Tall (4m)]": "Uma grade metálica alta com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 03 - Short (4m)]": "Grade metálica curta britânica 3 (4m)",
+  "Assets.DESCRIPTION[UK Metal Railing 03 - Short (4m)]": "Uma grade metálica curta com 4 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Railing 03 - Tall (2m)]": "Grade metálica alta britânica 3 (2m)",
+  "Assets.DESCRIPTION[UK Metal Railing 03 - Tall (2m)]": "Uma grade metálica alta com 2 metros de comprimento.",
+
+  "Assets.NAME[UK Metal Garden Gate 01 - Short]": "Portão de jardim metálico curto britânico 1",
+  "Assets.DESCRIPTION[UK Metal Garden Gate 01 - Short]": "Um portão metálico curto para o jardim da frente.",
+
+  "Assets.NAME[UK Metal Garden Gate 01 - Tall]": "Portão de jardim metálico alto britânico 1",
+  "Assets.DESCRIPTION[UK Metal Garden Gate 01 - Tall]": "Um portão metálico alto para a entrada lateral do jardim traseiro.",
+
+  "Assets.NAME[UK Metal Garden Gate 02 - Short]": "Portão de jardim metálico curto britânico 2",
+  "Assets.DESCRIPTION[UK Metal Garden Gate 02 - Short]": "Um portão metálico curto para o jardim da frente.",
+
+  "Assets.NAME[UK Metal Garden Gate 02 - Tall]": "Portão de jardim metálico alto britânico 2",
+  "Assets.DESCRIPTION[UK Metal Garden Gate 02 - Tall]": "Um portão metálico alto para a entrada lateral do jardim traseiro.",
+
+  "Assets.NAME[UK Metal Garden Gate 03 - Short]": "Portão de jardim metálico curto britânico 3",
+  "Assets.DESCRIPTION[UK Metal Garden Gate 03 - Short]": "Um portão metálico curto para o jardim da frente.",
+
+  "Assets.NAME[UK Metal Garden Gate 03 - Tall]": "Portão de jardim metálico alto britânico 3",
+  "Assets.DESCRIPTION[UK Metal Garden Gate 03 - Tall]": "Um portão metálico alto para a entrada lateral do jardim traseiro.",
+
+  "Assets.NAME[UK Metal Drive Gate 01]": "Portão de entrada metálico britânico 1",
+  "Assets.DESCRIPTION[UK Metal Drive Gate 01]": "Torna a entrada da frente mais privada com este portão metálico.",
+
+  "Assets.NAME[UK Metal Drive Gate 02]": "Portão de entrada metálico britânico 2",
+  "Assets.DESCRIPTION[UK Metal Drive Gate 02]": "Dá estilo à entrada da frente com um portão metálico.",
+
+  "Assets.DESCRIPTION[UK Metal Drive Gate 03]": "Um portão metálico para encher a entrada de orgulho.",
+
+  "Assets.NAME[UK Estate Gate 01]": "Portão de propriedade britânico 1",
+  "Assets.DESCRIPTION[UK Estate Gate 01]": "Adiciona um ar de sofisticação com este grande portão metálico.",
+
+  "Assets.NAME[UK Estate Gate 03]": "Portão de propriedade britânico 3",
+  "Assets.DESCRIPTION[UK Estate Gate 03]": "Mantém os intrusos à distância com estilo, com este grande portão metálico.",
+
+  "Assets.DESCRIPTION[UK Wheelie Bin (120Ltr)]": "Um caixote do lixo com rodas de 120 litros com 4 variações de cor.",
+
+  "Assets.DESCRIPTION[UK Wheelie Bin (240Ltr)]": "Um caixote do lixo com rodas de 240 litros com 4 variações de cor.",
+
+  "Assets.DESCRIPTION[UK Wheelie Bin (660Ltr)]": "Um caixote do lixo com rodas de 660 litros com 4 variações de cor."
+}

@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[medclbyMrSandcrfat test]": "Helyi kórház",
+  "Assets.DESCRIPTION[medclbyMrSandcrfat test]": "Kis kórház 150 beteg számára",
+  "Assets.UPGRADE_NAME[scext1]": "Garázs parkolóval",
+  "Assets.UPGRADE_DESCRIPTION[scext1]": "További garázs 5 mentőautó számára",
+  "Assets.UPGRADE_NAME[scext2]": "Bővítő szárny parkkal",
+  "Assets.UPGRADE_DESCRIPTION[scext2]": "Bővítő szárny parkkal 150 beteg számára"
+}

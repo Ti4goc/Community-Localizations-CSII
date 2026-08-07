@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod]": "Autocarros articulados",
+  "Options.TAB[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.Main]": "Principal",
+  "Options.GROUP[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.Diagnostics]": "Diagnóstico",
+  "Options.GROUP[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.PreRemoval]": "Limpeza antes de remover o mod",
+  "Options.OPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.DiagnosticLogging]": "Registo de diagnóstico",
+  "Options.OPTION_DESCRIPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.DiagnosticLogging]": "Escreve registos de diagnóstico detalhados no log do programador (TINB.ArticulatedBuses.log). Desativado por predefinição; ativa para ajudar a diagnosticar um problema ou reportar um erro.",
+  "Options.OPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Remover todos os autocarros articulados",
+  "Options.OPTION_DESCRIPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Usa esta opção se pretenderes remover o mod: remove todos os autocarros articulados (tração e reboque) da cidade, permitindo-te guardar um estado limpo antes. As gravações funcionam bem sem o mod de qualquer forma — esta é apenas uma precaução para ficar 100% seguro. As linhas de transporte e os depósitos são mantidos e voltarão a despachar autocarros normais. Pode também ser usado para limpar uma gravação existente a qualquer momento.",
+  "Options.WARNING[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Remover TODOS os autocarros articulados da cidade? As linhas de transporte e os depósitos são mantidos."
+}

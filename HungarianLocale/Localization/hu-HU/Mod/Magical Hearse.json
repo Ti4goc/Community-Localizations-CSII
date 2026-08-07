@@ -1,0 +1,5 @@
+{
+  "Options.SECTION[MagicalHearse.MagicalHearse.Mod]": "Magical Hearse",
+  "Options.OPTION[MagicalHearse.MagicalHearse.Mod.Setting.EnableMagicalHearse]": "Magical Hearse engedélyezése",
+  "Options.OPTION_DESCRIPTION[MagicalHearse.MagicalHearse.Mod.Setting.EnableMagicalHearse]": "Engedélyezi a Magical Hearse funkciót. Az elhunyt polgárok automatikusan eltűnnek."
+}

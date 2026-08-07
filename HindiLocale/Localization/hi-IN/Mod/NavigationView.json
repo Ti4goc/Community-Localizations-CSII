@@ -1,0 +1,10 @@
+{
+  "NavigationView.UI.Title": "Navigation View",
+  "Options.SECTION[NavigationView.NavigationView.Mod]": "Navigation View",
+  "Options.OPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Navigation View की रिफ़्रेश दर (Hz)",
+  "Options.OPTION_DESCRIPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Navigation View की रिफ़्रेश दर (प्रति सेकंड)।",
+  "Assets.NAME[Invisible Pathway]": "अदृश्य पथ",
+  "Assets.NAME[Pathway]": "पथ",
+  "Assets.NAME[Train Track]": "रेल पटरी",
+  "Assets.NAME[Subway Track]": "मेट्रो पटरी"
+}

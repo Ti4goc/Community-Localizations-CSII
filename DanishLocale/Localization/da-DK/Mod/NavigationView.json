@@ -1,0 +1,10 @@
+{
+  "NavigationView.UI.Title": "Navigation View",
+  "Options.SECTION[NavigationView.NavigationView.Mod]": "Navigation View",
+  "Options.OPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Opdateringsfrekvens for Navigation View (Hz)",
+  "Options.OPTION_DESCRIPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Opdateringsfrekvensen (pr. sekund) for Navigation View.",
+  "Assets.NAME[Invisible Pathway]": "Usynlig sti",
+  "Assets.NAME[Pathway]": "Sti",
+  "Assets.NAME[Train Track]": "Togspor",
+  "Assets.NAME[Subway Track]": "Metrospor"
+}

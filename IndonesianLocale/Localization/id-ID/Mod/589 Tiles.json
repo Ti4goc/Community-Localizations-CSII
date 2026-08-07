@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Tanpa area tambahan",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Mempertahankan perilaku dasar game dan tidak menambahkan pembukaan area tambahan.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Buka semua area",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Membuka secara otomatis dan langsung semua area peta saat kamu memulai kota baru (atau memuat kota yang sudah ada).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Berikan area tambahan di awal",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Menambahkan area tambahan yang langsung tersedia saat kamu memulai kota baru (tonggak pencapaian tetap memberikan area normalnya di atas ini).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Berikan area tambahan di tonggak terakhir",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Menambahkan area tambahan ke tonggak terakhir dalam game.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Bagikan area tambahan ke tonggak pencapaian",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Membagikan area tambahan ke semua tonggak pencapaian normal dalam game, sebanding dengan jumlah biasa dari masing-masing tonggak.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Pilih area awal secara manual",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Jika diaktifkan, tidak ada area awal yang akan dibuka secara otomatis saat kamu memulai kota baru. Sebagai gantinya, kamu dapat memilih area awalmu sendiri (sembilan area pertama akan gratis).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Pengali biaya perawatan area",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Biaya perawatan standar area akan dikalikan dengan persentase ini. Atur ke nol untuk menonaktifkan perawatan sepenuhnya.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Reset pengaturan",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Mereset semua pengaturan mod 529 Tiles ke nilai default.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Reset semua pengaturan 529 Tiles ke default? Tindakan ini tidak dapat dibatalkan.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Kunci kembali semua area",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Mengunci kembali semua area yang telah dibuka; kamu dapat langsung membelinya kembali hingga batas yang sudah kamu capai."
+}

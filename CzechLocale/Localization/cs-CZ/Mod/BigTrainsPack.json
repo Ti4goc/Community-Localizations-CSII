@@ -1,0 +1,11 @@
+{
+  "Assets.NAME[EU_TrainCargoEngine_30Car]": "Evropský nákladní vlak s 30 vagony",
+  "Assets.DESCRIPTION[EU_TrainCargoEngine_30Car]": "Evropský nákladní vlak s jedinou lokomotivou a 30 vagony, ideální pro přepravu těžších nákladů.",
+  "Assets.NAME[HST 14 Car]": "Vysokorychlostní vlak TGV se 14 vozy",
+  "Assets.DESCRIPTION[HST 14 Car]": "Dlouhý vysokorychlostní vlak složený ze 14 vozů.",
+  "Assets.NAME[HST 18 Car]": "Vysokorychlostní vlak TGV s 18 vozy",
+  "Assets.NAME[NA_Train40]": "Severoamerický nákladní vlak se 40 vagony",
+  "Assets.DESCRIPTION[NA_Train40]": "Severoamerický nákladní vlak se 40 vagony a dvěma lokomotivami, ideální pro přepravu objemných nákladů.",
+  "Assets.NAME[NA_TrainCargo52]": "Severoamerický nákladní vlak s 52 vagony",
+  "Assets.DESCRIPTION[NA_TrainCargo52]": "Severoamerický nákladní vlak s 52 vagony a dvěma lokomotivami, ideální pro přepravu velkého množství zboží."
+}

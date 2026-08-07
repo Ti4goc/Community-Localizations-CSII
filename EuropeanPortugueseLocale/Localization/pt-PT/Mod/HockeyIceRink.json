@@ -1,0 +1,9 @@
+﻿{
+  "Assets.NAME[HockeyRink]": "Rinque de Hóquei",
+  "Assets.DESCRIPTION[HockeyRink]": "Um rinque de gelo ao ar livre para a prática de hóquei no gelo. Traz animação ao bairro durante os meses de inverno e serve de ponto de encontro para amadores do desporto.",
+  "Assets.NAME[HockeyRinkShelter]": "Cobertura do rinque de hóquei",
+  "Assets.UPGRADE_NAME[HockeyRinkShelter]": "Cobertura do rinque de hóquei",
+  "Assets.UPGRADE_DESCRIPTION[HockeyRinkShelter]": "Instala uma cobertura protetora sobre o rinque, permitindo a prática do desporto em qualquer condição meteorológica e prolongando a época de utilização.",
+  "Assets.NAME[HockeyArena]": "Pavilhão de Hóquei",
+  "Assets.DESCRIPTION[HockeyArena]": "Um pavilhão desportivo dedicado ao hóquei no gelo, com bancadas para adeptos, balneários e infraestruturas completas para competições oficiais."
+}

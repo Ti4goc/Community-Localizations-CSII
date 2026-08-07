@@ -1,0 +1,23 @@
+{
+  "Options.SECTION[CustomizeIt.CustomizeIt.Mod]": "Custom Tourism",
+  "Options.TAB[CustomizeIt.CustomizeIt.Mod.Tourism]": "Turizmus",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Tourism Settings]": "Turizmus beállításai",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Arrival Distribution]": "Érkezések eloszlása",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Reset]": "Visszaállítás",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Turistacél",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Beállítja a város célzott turistalétszámát.\n**0 = kikapcsolva** (a játék eredeti képletét használja).\nA magasabb értékek több turistát engednek meg. Az eredeti korlát körülbelül 2100. Tartomány: 0–60 000.\n\n**Megjegyzés:** A 20 000 fölötti célértékek a számítógéptől függően befolyásolhatják a játék teljesítményét.\nA turistáknak jó elérhetőségre is szükségük van a városhoz — győződjön meg róla, hogy vannak külső kapcsolatok úton, vasúton, repülőn vagy vízi úton, különben a turisták nem tudnak eljutni a városba.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Generálási sebesség",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Milyen gyorsan ad hozzá vagy távolít el a mod turistákat minden ciklusban a cél eléréséhez.\nAz alacsonyabb értékek simábbak; a magasabb értékek gyorsabban zárják be a nagy különbségeket, de kisebb akadásokat okozhatnak.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Érkezés úton",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Az úton érkező turisták relatív aránya. Az értékek relatívak — csak a módok közötti arány számít.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Érkezés vonattal",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "A vonattal érkező turisták relatív aránya. Szükséges hozzá egy személyvonat-vonal, amely érint egy vasúti külső kapcsolatot.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Érkezés repülővel",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "A repülővel érkező turisták relatív aránya. Szükséges hozzá egy légi személyszállító útvonal a repülőtér és egy légi külső kapcsolat között.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Érkezés hajóval",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "A hajóval érkező turisták relatív aránya. Szükséges hozzá egy személyszállító komphajójárat, amely érint egy vízi külső kapcsolatot.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Alapértelmezések visszaállítása",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Visszaállítja a turistacélt 0-ra (kikapcsolva). Újra aktiválja a játék eredeti turistagenerálását.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Minden turista hazaküldése",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Az összes turistát a városban távozóként jelöli meg. Ezt akkor érdemes használni, ha a mod egy korábbi verziójából megmaradt turisták vannak, akik nem távoznak maguktól.\n\n**Figyelem:** ha sok turista van, számítson némi lassulásra, amíg mindannyian távoznak. Elővigyázatosságból előbb mentse el a játékot.\n\nMindenkire hatással van, nem csak a mod által generált turistákra. Az eredeti játék ezután újra elkezdi generálni a saját turistáit, ha a cél 0."
+}

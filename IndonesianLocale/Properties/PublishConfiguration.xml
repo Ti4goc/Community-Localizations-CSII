@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Publish>
+  <ModId Value="153583" />
+  <DisplayName Value="Bahasa Indonesia Localization" />
+  <ShortDescription Value="Indonesian (Indonesia) translation" />
+  <LongDescription># Indonesian Localization Mod for Cities: Skylines II
+
+An Indonesian (id-ID) translation for Cities: Skylines II, adapted with clear terminology commonly used by Indonesian players.
+
+## Translation Progress
+
+It currently contains **16,093 localized game text entries**, covering core interface text, tutorials, statistics, gameplay messages, the full Glossary, and a growing selection of important assets. The translation is still in progress. DLC region packs, content packs, and less visible asset variants are not yet fully translated, but support for them is planned for upcoming updates.
+
+## A Note from the Creator
+
+I am not a native Indonesian speaker, and I do not speak Indonesian myself. This mod comes from a wish to see Cities: Skylines II translated for as many players as possible, in as many languages as possible. Translations are contributed and reviewed by the community on Crowdin for free. You can also contact me directly on Discord at **Ti4goc#0001**.
+
+## Requirements
+
+You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
+
+## Features
+
+* Indonesian translation without changing the game's visuals or gameplay
+* Mods translated automatically via I18NEverywhere
+* Consistent terminology throughout, from the base game to mods
+* Frequent translation updates
+
+## Compatibility Warning
+
+Do not enable this mod together with another custom language localization mod, for example a Portuguese, Dutch, Hungarian, Thai, Turkish, or other non-built-in language locale mod, at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
+
+## DLC Support
+
+DLC region packs and content packs, including Leisure Venues, Mediterranean Heritage, Urban Promenades, Bridges and Ports, and more, are not yet fully translated, but support is planned for future updates.</LongDescription>
+  <Thumbnail Value="C:\Dev\IndonesianLocale\Properties\Thumbnail.jpg" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\1.jpg" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\2.png" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\3.png" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\4.jpg" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\5.png" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\6.png" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\7.png" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\8.png" />
+  <Screenshot Value="C:\Dev\IndonesianLocale\Properties\9.png" />
+  <Tag Value="Code Mod" />
+  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/indonesian-localization.1937132/" />
+  <ModVersion Value="1.0.6" />
+  <GameVersion Value="1.6.*" />
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <ChangeLog>Completed Tutorials, Editor, PhotoMode, and the full Glossary, plus asset descriptions and upgrade texts. Localization grew from 13,639 to 16,093 entries.</ChangeLog>
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/IndonesianLocalization" />
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>

@@ -1,0 +1,10 @@
+{
+  "NavigationView.UI.Title": "Navigation View",
+  "Options.SECTION[NavigationView.NavigationView.Mod]": "Navigation View",
+  "Options.OPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Frekvence obnovování Navigation View (Hz)",
+  "Options.OPTION_DESCRIPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Frekvence obnovování (za sekundu) pro Navigation View.",
+  "Assets.NAME[Invisible Pathway]": "Neviditelná cesta",
+  "Assets.NAME[Pathway]": "Cesta",
+  "Assets.NAME[Train Track]": "Vlaková trať",
+  "Assets.NAME[Subway Track]": "Trať metra"
+}

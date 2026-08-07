@@ -1,0 +1,12 @@
+{
+  "Options.SECTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod]": "Building Height and Footprint",
+  "Options.OPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.HeightUnit]": "Unidades de altura",
+  "Options.OPTION_DESCRIPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.HeightUnit]": "Mostra a altura e a área de implantação dos edifícios em pés/acres ou metros/hectares.",
+  "Options.OPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.SeaLevelOffsetMeters]": "Desvio do nível do mar (m)",
+  "Options.OPTION_DESCRIPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.SeaLevelOffsetMeters]": "Coordenada Y do mundo (em metros) que deve ser considerada como elevação 0 pés.",
+  "Options.OPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.ResetSeaLevelOffset]": "Repor",
+  "Options.OPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.SeaLevelOffsetFeetDisplay]": "Desvio do nível do mar (pés)",
+  "Options.OPTION_DESCRIPTION[BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.ModSettings.SeaLevelOffsetFeetDisplay]": "Equivalente em pés do desvio (apenas para visualização).",
+  "Options.BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.HEIGHTUNITKIND[Feet]": "Pés / Acres",
+  "Options.BuildingHeightAndFootprint.BuildingHeightAndFootprint.Mod.HEIGHTUNITKIND[Meters]": "Metros / Hectares"
+}

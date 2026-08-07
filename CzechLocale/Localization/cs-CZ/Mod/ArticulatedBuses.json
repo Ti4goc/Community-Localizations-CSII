@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod]": "Kloubové autobusy",
+  "Options.TAB[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.Main]": "Hlavní",
+  "Options.GROUP[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.Diagnostics]": "Diagnostika",
+  "Options.GROUP[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.PreRemoval]": "Vyčištění před odebráním modu",
+  "Options.OPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.DiagnosticLogging]": "Diagnostické protokolování",
+  "Options.OPTION_DESCRIPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.DiagnosticLogging]": "Zapisuje podrobné diagnostické záznamy do vývojářského protokolu (TINB.ArticulatedBuses.log). Ve výchozím nastavení vypnuto; zapněte pro pomoc s diagnostikou problému nebo nahlášením chyby.",
+  "Options.OPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Odebrat všechny kloubové autobusy",
+  "Options.OPTION_DESCRIPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Použijte tuto možnost, pokud chcete odebrat mod: odstraní všechny kloubové autobusy (tažné i vlečné vozy) z města, což vám umožní předem uložit čistý stav. Uložené hry fungují dobře i bez modu, toto je jen preventivní opatření pro 100% jistotu. Dopravní linky a vozovny zůstanou zachovány a budou opět vypravovat běžné autobusy. Lze také kdykoli použít k vyčištění existující uložené hry.",
+  "Options.WARNING[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Odebrat VŠECHNY kloubové autobusy z města? Dopravní linky a vozovny zůstanou zachovány."
+}

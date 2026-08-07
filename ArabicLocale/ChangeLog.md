@@ -1,0 +1,1 @@
+Change Thumbnail + add strings

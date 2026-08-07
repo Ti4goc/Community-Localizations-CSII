@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[DBZIM1-Typ1-2A]": "ZIM Typ1 oboustranný",
+  "Assets.DESCRIPTION[DBZIM1-Typ1-2A]": "ZugInfoMonitor Typ1 bez příslušenství. Displeje na obou stranách. Vhodné pro stanice kategorií 1-3.",
+  "Assets.NAME[DBZIM1-Typ1-1A]": "ZIM Typ1 — jednostranný",
+  "Assets.DESCRIPTION[DBZIM1-Typ1-1A]": "ZugInfoMonitor Typ1 bez příslušenství. Vhodné pro stanice kategorií 1-3.",
+  "Assets.NAME[DBZIM1-Typ5-1A]": "ZIM Typ5 — jednostranný",
+  "Assets.DESCRIPTION[DBZIM1-Typ5-1A]": "ZugInfoMonitor Typ5 bez příslušenství. Vhodné pro stanice kategorií 1-3.",
+  "Assets.NAME[DBZIM1-Typ5-2B]": "ZIM Typ5 oboustranný, zavěšený",
+  "Assets.DESCRIPTION[DBZIM1-Typ5-2B]": "ZugInfoMonitor Typ5 s vestavěnými úchytnými body. Displeje na obou stranách. Vhodné pro stanice kategorií 1-3."
+}

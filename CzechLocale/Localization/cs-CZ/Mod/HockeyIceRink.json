@@ -1,0 +1,9 @@
+{
+  "Assets.NAME[HockeyRink]": "Hokejové kluziště",
+  "Assets.DESCRIPTION[HockeyRink]": "Venkovní ledové kluziště pro lední hokej. Oživuje čtvrť během zimních měsíců a slouží jako místo setkávání pro milovníky sportu.",
+  "Assets.NAME[HockeyRinkShelter]": "Zastřešení hokejového kluziště",
+  "Assets.UPGRADE_NAME[HockeyRinkShelter]": "Zastřešení hokejového kluziště",
+  "Assets.UPGRADE_DESCRIPTION[HockeyRinkShelter]": "Instaluje ochranné zastřešení nad kluzištěm, což umožňuje provozovat sport za jakéhokoli počasí a prodlužuje sezónu využití.",
+  "Assets.NAME[HockeyArena]": "Hokejová hala",
+  "Assets.DESCRIPTION[HockeyArena]": "Sportovní hala určená pro lední hokej, s tribunami pro fanoušky, šatnami a kompletní infrastrukturou pro oficiální soutěže."
+}

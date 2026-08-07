@@ -1,0 +1,23 @@
+{
+  "Options.SECTION[TransitTimetables.TransitTimetables.Mod]": "Horários de transportes",
+  "Options.TAB[TransitTimetables.TransitTimetables.Mod.Main]": "Principal",
+  "Options.GROUP[TransitTimetables.TransitTimetables.Mod.Peak windows]": "Períodos de ponta",
+  "Options.GROUP[TransitTimetables.TransitTimetables.Mod.Vehicle limit]": "Limite de veículos",
+  "Options.GROUP[TransitTimetables.TransitTimetables.Mod.Experimental]": "Experimental",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.VehicleLimitMultiplier]": "Veículos máximos por linha (× capacidade normal)",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.VehicleLimitMultiplier]": "Aumenta o número de veículos que uma linha pode operar acima do máximo definido pelo jogo com base no comprimento e nas paragens. 1 = valor original; valores mais altos permitem adicionar mais autocarros, elétricos ou comboios por linha. Aplica-se também ao controlo de veículos do próprio jogo e é ajustado automaticamente enquanto uma linha seguir um horário.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakStart]": "Início da hora de ponta matinal",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakStart]": "Hora a que começa o nível de serviço da hora de ponta matinal.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakEnd]": "Fim da hora de ponta matinal",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakEnd]": "Hora a que termina o nível de serviço da hora de ponta matinal.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakStart]": "Início da hora de ponta vespertina",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakStart]": "Hora a que começa o nível de serviço da hora de ponta vespertina.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakEnd]": "Fim da hora de ponta vespertina",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakEnd]": "Hora a que termina o nível de serviço da hora de ponta vespertina.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightStart]": "Início do período noturno",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightStart]": "Hora a que começa o serviço noturno (pode ultrapassar a meia-noite).",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightEnd]": "Fim do período noturno",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightEnd]": "Hora a que termina o serviço noturno.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.AnalyzeSharedStops]": "Analisar paragens partilhadas (apenas registo)",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.AnalyzeSharedStops]": "Escreve um relatório único no registo com o número de paragens partilhadas por duas ou mais linhas — as paragens onde uma futura funcionalidade de espera na paragem necessitaria de paragens duplicadas. Nunca altera nada na cidade."
+}

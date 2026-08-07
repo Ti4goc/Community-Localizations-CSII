@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[Dome Parking Hall 01]": "Nadzemní parkovací dům",
+  "Assets.DESCRIPTION[Dome Parking Hall 01]": "Malé dvoupodlažní parkoviště s kapacitou 66 vozidel.",
+  "Assets.NAME[Dome Parking Hall 01 LHT]": "Nadzemní parkovací dům LHT",
+  "Assets.DESCRIPTION[Dome Parking Hall 01 LHT]": "Malé dvoupodlažní parkoviště s kapacitou 66 vozidel.\r\nVerze pro levostranný provoz",
+  "Assets.UPGRADE_NAME[Dome Parking Hall 01 Floors Upgrade]": "Vylepšení podlaží parkoviště 01",
+  "Assets.UPGRADE_DESCRIPTION[Dome Parking Hall 01 Floors Upgrade]": "Vylepší parkoviště o další podlaží a dosáhne kapacity 190 vozidel",
+  "Assets.UPGRADE_NAME[Dome Parking Hall 01 Floors Upgrade LHT]": "Vylepšení podlaží parkoviště 01 LHT",
+  "Assets.UPGRADE_DESCRIPTION[Dome Parking Hall 01 Floors Upgrade LHT]": "Vylepší parkoviště o další podlaží a dosáhne kapacity 190 vozidel"
+}

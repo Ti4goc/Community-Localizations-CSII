@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[Show Text Trends.Show_Text_Trends.Mod]": "Show Text Trends",
+  "Options.TAB[Show Text Trends.Show_Text_Trends.Mod.Main]": "Fő",
+  "Options.GROUP[Show Text Trends.Show_Text_Trends.Mod.Money Display]": "Pénzmegjelenítés",
+  "Options.OPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Pénzmegjelenítési mód",
+  "Options.OPTION_DESCRIPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Kiválasztja, hogy a pénzügyi változások óránként vagy havonta jelenjenek-e meg",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Hourly]": "Óránként (/ó)",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Monthly]": "Havonta (/hó)"
+}

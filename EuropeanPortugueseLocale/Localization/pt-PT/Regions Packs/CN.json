@@ -1,0 +1,169 @@
+{
+  "Assets.NAME[CN Pack Filter]": "Pacote Chinês",
+  "Assets.DESCRIPTION[CN Pack Filter]": "Pacote Chinês",
+
+  "Assets.NAME[CN_SkylinePalace]": "Palácio Skyline",
+  "Assets.DESCRIPTION[CN_SkylinePalace]": "Com 500 metros de altura, este arranha-céus quase futurista representa o pináculo da ambição e inovação arquitetónica chinesa moderna. Como atração mundialmente reconhecida, atrai turistas de todo o mundo para admirar o seu design deslumbrante e as suas vistas panorâmicas.",
+
+  "Assets.NAME[CN_OfficeHighSignature01]": "Torre Peónia",
+  "Assets.DESCRIPTION[CN_OfficeHighSignature01]": "Um arranha-céus de escritórios marcante com design de modernismo curvilíneo. O estilo arquitetónico e a altura imponente encarnam o espírito do desenvolvimento urbano chinês moderno.",
+
+  "Assets.NAME[CN_LandmarkTower]": "Torre Yin Yun",
+  "Assets.DESCRIPTION[CN_LandmarkTower]": "A Torre Yin Yun (Torre da Nuvem de Prata) é uma torre tradicional chinesa de 4 andares. Do topo da torre, os visitantes têm uma vista espetacular sobre a cidade.",
+
+  "Assets.NAME[CN_FinancialCenter]": "Centro financeiro",
+  "Assets.DESCRIPTION[CN_FinancialCenter]": "Um arranha-céus moderno com um átrio panorâmico. Com mais de 300 metros de altura, é um potencial marco da cidade. A sua fachada contemporânea elegante representa o elevado nível de desenvolvimento moderno da cidade.",
+
+  "Assets.NAME[CN_WesternObservationTower]": "Torre de observação ocidental",
+  "Assets.DESCRIPTION[CN_WesternObservationTower]": "A torre de observação foi concebida com inspiração numa flor de lótus em flor. Oferece aos cidadãos serviços de contemplação, lazer e restauração.",
+
+  "Assets.NAME[CN_Hospital01]": "Hospital do Povo Chinês",
+  "Assets.DESCRIPTION[CN_Hospital01]": "Um hospital capaz de acolher centenas de doentes. Amplamente reconhecido pelo público pela sua excelente eficiência de diagnóstico e tratamento e pelos seus serviços de qualidade.",
+
+  "Assets.NAME[CN_Hospital01_Ext01]": "Edifício de internamento",
+  "Assets.DESCRIPTION[CN_Hospital01_Ext01]": "Um centro de diagnóstico e tratamento. Facilita a triagem rápida e o tratamento da população.",
+  "Assets.UPGRADE_NAME[CN_Hospital01_Ext01]": "Edifício de internamento",
+  "Assets.UPGRADE_DESCRIPTION[CN_Hospital01_Ext01]": "Um centro de diagnóstico e tratamento. Facilita a triagem rápida e o tratamento da população.",
+
+  "Assets.NAME[CN_Hospital01_Ext02]": "Casa de serviços e heliporto",
+  "Assets.DESCRIPTION[CN_Hospital01_Ext02]": "Os cidadãos podem receber formação em meditação ou serviços de aconselhamento psicológico para recuperar a saúde mais depressa. Adiciona um heliporto ao telhado do hospital.",
+  "Assets.UPGRADE_NAME[CN_Hospital01_Ext02]": "Casa de serviços e heliporto",
+  "Assets.UPGRADE_DESCRIPTION[CN_Hospital01_Ext02]": "Os cidadãos podem receber formação em meditação ou serviços de aconselhamento psicológico para recuperar a saúde mais depressa. Adiciona um heliporto ao telhado do hospital.",
+
+  "Assets.NAME[CN_BonusFireStation01]": "Quartel de bombeiros chinês",
+  "Assets.DESCRIPTION[CN_BonusFireStation01]": "Um grande quartel que alberga vários veículos de combate a incêndios. Também reduz a probabilidade de incêndios nos edifícios da sua área de serviço através de inspeções de segurança. Pode ser expandido com uma extensão de garagem.",
+
+  "Assets.NAME[CN_BonusFireStation01_Ext01]": "Extensão de garagem",
+  "Assets.DESCRIPTION[CN_BonusFireStation01_Ext01]": "Garagem para alargar a capacidade de veículos do quartel.",
+  "Assets.UPGRADE_NAME[CN_BonusFireStation01_Ext01]": "Extensão de garagem",
+  "Assets.UPGRADE_DESCRIPTION[CN_BonusFireStation01_Ext01]": "Garagem para alargar a capacidade de veículos do quartel.",
+
+  "Assets.NAME[CN_FireStation]": "Destacamento de bombeiros chinês",
+  "Assets.DESCRIPTION[CN_FireStation]": "Uma grande instalação de combate a incêndios que pode gerir diretamente brigadas de resgate, socorrer pessoas em perigo, eliminar riscos e extinguir incêndios.",
+
+  "Assets.NAME[CN_FireStation_Ext01]": "Torre de treino de bombeiros",
+  "Assets.DESCRIPTION[CN_FireStation_Ext01]": "Uma torre utilizada pelos bombeiros para treino. Com formação adicional, os bombeiros ficam preparados para responder a situações de catástrofe.",
+  "Assets.UPGRADE_NAME[CN_FireStation_Ext01]": "Torre de treino de bombeiros",
+  "Assets.UPGRADE_DESCRIPTION[CN_FireStation_Ext01]": "Uma torre utilizada pelos bombeiros para treino. Com formação adicional, os bombeiros ficam preparados para responder a situações de catástrofe.",
+
+  "Assets.NAME[CN_FireHouse]": "Brigada de salvamento chinesa",
+  "Assets.DESCRIPTION[CN_FireHouse]": "Um posto de bombeiros de estilo chinês, com o clássico esquema de cores branco e vermelho. Serve como centro de supervisão de incêndios, educação pública sobre segurança contra incêndios, formação profissional e gestão de esquadras.",
+
+  "Assets.NAME[CN_ModernPoliceStation]": "Esquadra da polícia local chinesa",
+  "Assets.DESCRIPTION[CN_ModernPoliceStation]": "Uma esquadra da polícia local. Equipada com excelentes agentes e viaturas, é uma instalação essencial para garantir a segurança da comunidade.",
+
+  "Assets.NAME[CN_ModernPoliceStation_Ext01]": "Garagem adicional",
+  "Assets.DESCRIPTION[CN_ModernPoliceStation_Ext01]": "Garagens adicionais para a esquadra da polícia, para aumentar a capacidade de resposta.",
+  "Assets.UPGRADE_NAME[CN_ModernPoliceStation_Ext01]": "Garagem adicional",
+  "Assets.UPGRADE_DESCRIPTION[CN_ModernPoliceStation_Ext01]": "Garagens adicionais para a esquadra da polícia, para aumentar a capacidade de resposta.",
+
+  "Assets.NAME[CN_BonusCityHall01]": "Câmara municipal chinesa",
+  "Assets.DESCRIPTION[CN_BonusCityHall01]": "Um centro para as diferentes repartições do governo municipal que reduz o preço dos bens importados e baixa as taxas de juro dos empréstimos. Pode ser expandido com gabinetes de planeamento urbano.",
+
+  "Assets.NAME[CN_BonusCityHall01_Ext01]": "Gabinetes de planeamento urbano",
+  "Assets.DESCRIPTION[CN_BonusCityHall01_Ext01]": "Urbanistas especializados ajudam a reduzir o custo de melhoria dos edifícios zonados.",
+  "Assets.UPGRADE_NAME[CN_BonusCityHall01_Ext01]": "Gabinetes de planeamento urbano",
+  "Assets.UPGRADE_DESCRIPTION[CN_BonusCityHall01_Ext01]": "Urbanistas especializados ajudam a reduzir o custo de melhoria dos edifícios zonados.",
+
+  "Assets.NAME[CN_CityHall]": "Câmara de Província Chinesa",
+  "Assets.DESCRIPTION[CN_CityHall]": "Uma câmara para o Governo de Província com um telhado em estilo arquitetónico chinês antigo. Apesar de pequena, tem todas as instalações e departamentos municipais necessários.",
+
+  "Assets.NAME[CN_University]": "Universidade Chinesa",
+  "Assets.DESCRIPTION[CN_University]": "Uma universidade inspirada na estrutura de telhado em estilo Hui e outras ideias da arquitetura chinesa antiga. Oferece ensino de licenciatura e atribui diplomas de licenciatura aos seus graduados.",
+
+  "Assets.NAME[CN_University_Sub01]": "Salas de aula e anfiteatros adicionais",
+  "Assets.DESCRIPTION[CN_University_Sub01]": "Este edifício acrescenta capacidade extra à universidade e aumenta a probabilidade de os estudantes terminarem o curso.",
+  "Assets.UPGRADE_NAME[CN_University_Sub01]": "Salas de aula e anfiteatros adicionais",
+  "Assets.UPGRADE_DESCRIPTION[CN_University_Sub01]": "Este edifício acrescenta capacidade extra à universidade e aumenta a probabilidade de os estudantes terminarem o curso.",
+
+  "Assets.NAME[CN_University_Sub02]": "Pista de atletismo",
+  "Assets.DESCRIPTION[CN_University_Sub02]": "Um campo de jogos normalizado com pista de corrida de 400 metros para os estudantes fazerem exercício e jogarem futebol.",
+  "Assets.UPGRADE_NAME[CN_University_Sub02]": "Pista de atletismo",
+  "Assets.UPGRADE_DESCRIPTION[CN_University_Sub02]": "Um campo de jogos normalizado com pista de corrida de 400 metros para os estudantes fazerem exercício e jogarem futebol.",
+
+  "Assets.NAME[CN_FacultyOfArt]": "Faculdade de humanidades",
+  "Assets.DESCRIPTION[CN_FacultyOfArt]": "Um edifício de faculdade de humanidades em estilo arquitetónico chinês clássico.",
+  "Assets.UPGRADE_NAME[CN_FacultyOfArt]": "Faculdade de humanidades",
+  "Assets.UPGRADE_DESCRIPTION[CN_FacultyOfArt]": "Um edifício de faculdade de humanidades em estilo arquitetónico chinês clássico.",
+
+  "Assets.NAME[CN_FacultyOfScience]": "Faculdade de ciências",
+  "Assets.DESCRIPTION[CN_FacultyOfScience]": "Um edifício de faculdade de ciências em estilo arquitetónico chinês clássico.",
+  "Assets.UPGRADE_NAME[CN_FacultyOfScience]": "Faculdade de ciências",
+  "Assets.UPGRADE_DESCRIPTION[CN_FacultyOfScience]": "Um edifício de faculdade de ciências em estilo arquitetónico chinês clássico.",
+
+  "Assets.NAME[CN_AcademyBuilding]": "Edifício da academia",
+  "Assets.DESCRIPTION[CN_AcademyBuilding]": "Um edifício de academia inspirado no estilo de telhado Hui e nas ideias da arquitetura chinesa antiga.",
+  "Assets.UPGRADE_NAME[CN_AcademyBuilding]": "Edifício da academia",
+  "Assets.UPGRADE_DESCRIPTION[CN_AcademyBuilding]": "Um edifício de academia inspirado no estilo de telhado Hui e nas ideias da arquitetura chinesa antiga.",
+
+  "Assets.NAME[CN_College]": "Escola politécnica comunitária chinesa",
+  "Assets.DESCRIPTION[CN_College]": "Um edifício de escola politécnica comunitária com o estilo arquitetónico comum no norte da China. Como escola profissional, oferece formação em áreas como construção e manufatura, e atribui diplomas de técnico superior aos seus graduados.",
+
+  "Assets.NAME[CN_HighSchool]": "Liceu Chinês",
+  "Assets.DESCRIPTION[CN_HighSchool]": "Um complexo de liceu em estilo chinês com salas de aula, corredores exteriores e um pequeno campo desportivo.",
+
+  "Assets.NAME[CN_RedStoneElementarySchool]": "Escola primária Pedra Rubim chinesa",
+  "Assets.DESCRIPTION[CN_RedStoneElementarySchool]": "Uma escola primária local que pode oferecer ensino primário a crianças em idade escolar.",
+
+  "Assets.NAME[CN_RedStoneElementarySchool_Ext01]": "Sala de música Pedra Rubim",
+  "Assets.DESCRIPTION[CN_RedStoneElementarySchool_Ext01]": "Sala de música adicional no último andar. Melhora o espaço exterior e outras instalações recreativas da escola.",
+  "Assets.UPGRADE_NAME[CN_RedStoneElementarySchool_Ext01]": "Sala de música Pedra Rubim",
+  "Assets.UPGRADE_DESCRIPTION[CN_RedStoneElementarySchool_Ext01]": "Sala de música adicional no último andar. Melhora o espaço exterior e outras instalações recreativas da escola.",
+
+  "Assets.NAME[CN_CommunityKindergarten]": "Jardim de infância comunitário chinês",
+  "Assets.DESCRIPTION[CN_CommunityKindergarten]": "Um jardim de infância comunitário, capaz de oferecer ensino pré-escolar e cuidados à infância. Pode melhorar o bem-estar dos residentes locais. A qualidade dos serviços torna-o popular entre a população local.",
+
+  "Assets.NAME[CN_ModernLibrary]": "Biblioteca municipal chinesa",
+  "Assets.DESCRIPTION[CN_ModernLibrary]": "Uma biblioteca que exprime os elementos de telhado da arquitetura chinesa antiga de forma moderna. É um ótimo local para os cidadãos lerem e relaxarem, melhorando o seu bem-estar.",
+
+  "Assets.NAME[CN_UnitedMall]": "Centro Comercial United",
+  "Assets.DESCRIPTION[CN_UnitedMall]": "Um grande centro comercial à antiga, onde os cidadãos podem comer, beber e divertir-se.",
+
+  "Assets.NAME[CN_ShoppingCenter]": "Centro comercial da cidade",
+  "Assets.DESCRIPTION[CN_ShoppingCenter]": "Um centro comercial ótimo para as compras. Inspirado no estilo arquitetónico comum na China dos anos 2000.",
+
+  "Assets.NAME[CN_BookShop]": "Livraria",
+  "Assets.DESCRIPTION[CN_BookShop]": "Uma livraria localizada na zona comercial da cidade. A variedade de livros é rica, satisfazendo as necessidades dos cidadãos de todas as idades.",
+
+  "Assets.NAME[CN_IndustryTradingBuilding]": "Edifício de escritórios no centro",
+  "Assets.DESCRIPTION[CN_IndustryTradingBuilding]": "Este edifício de escritórios oferece espaço de trabalho e empresas ligadas à indústria de software.",
+
+  "Assets.NAME[CN_LocalOfficeBuilding]": "Edifício de escritórios local",
+  "Assets.DESCRIPTION[CN_LocalOfficeBuilding]": "Um antigo edifício de escritórios tradicional. Oferece espaço de escritórios para empresas locais.",
+
+  "Assets.NAME[CN_GuestHouse]": "Tribunal",
+  "Assets.DESCRIPTION[CN_GuestHouse]": "Um pequeno tribunal criado para julgar casos jurídicos locais.",
+  "Assets.UPGRADE_NAME[CN_GuestHouse]": "Tribunal",
+  "Assets.UPGRADE_DESCRIPTION[CN_GuestHouse]": "Um pequeno tribunal criado para julgar casos jurídicos locais.",
+
+  "Assets.NAME[CN_SkylinePalaceBench]": "Banco contemporâneo chinês",
+  "Assets.DESCRIPTION[CN_SkylinePalaceBench]": "Um banco de estilo contemporâneo curvilíneo que combina bem com designs arquitetónicos orgânicos.",
+
+  "Assets.NAME[CN_SkylinePalaceSculpture]": "Escultura contemporânea chinesa",
+  "Assets.DESCRIPTION[CN_SkylinePalaceSculpture]": "Uma escultura abstrata de estilo contemporâneo.",
+
+  "Assets.NAME[CN_SkylinePalaceSculpture2]": "Obelisco contemporâneo chinês",
+  "Assets.DESCRIPTION[CN_SkylinePalaceSculpture2]": "Uma escultura metálica em forma de obelisco que representa aproximadamente uma maquete à escala 1:100 do Palácio Skyline.",
+
+  "Assets.NAME[CN_SkylinePalaceArch]": "Arco contemporâneo chinês",
+  "Assets.DESCRIPTION[CN_SkylinePalaceArch]": "Uma estrutura de arco exterior de estilo contemporâneo, adequada para decorar espaços públicos modernos.",
+  "Assets.NAME[CN_BookShop ProcReq]": "Requisito da livraria chinesa",
+  "Assets.NAME[CN_IndustryTradingBuilding Req01]": "Requisito do edifício comercial e industrial chinês",
+  "Assets.NAME[CN Residential Low 02]": "Habitações de baixa densidade chinesas",
+  "Assets.DESCRIPTION[CN Residential Low 02]": "Casas individuais inspiradas na arquitetura chinesa.",
+  "Assets.NAME[CN Residential High]": "Habitações de alta densidade chinesas",
+  "Assets.DESCRIPTION[CN Residential High]": "Grandes edifícios de apartamentos inspirados na arquitetura chinesa.",
+  "Assets.NAME[CN_SkylinePalace Req01]": "Requisito do Skyline Palace chinês",
+  "Assets.NAME[CN_FinancialCenter Req01]": "Requisito do centro financeiro chinês",
+  "Assets.NAME[CN_LocalOfficeBuilding Req01]": "Requisito do edifício de escritórios locais chineses",
+  "Assets.NAME[CN Office High]": "Escritórios de alta densidade chineses",
+  "Assets.DESCRIPTION[CN Office High]": "Grandes edifícios de escritórios inspirados na arquitetura chinesa.",
+  "Assets.NAME[CN Residential Medium]": "Habitações de média densidade chinesas",
+  "Assets.DESCRIPTION[CN Residential Medium]": "Pequenos edifícios de apartamentos inspirados na arquitetura chinesa.",
+  "Assets.NAME[CN_ShoppingCenter Req01]": "Requisito do centro comercial urbano chinês",
+  "Assets.NAME[CN Residential LowRent]": "Habitações de renda baixa chinesas",
+  "Assets.DESCRIPTION[CN Residential LowRent]": "Grandes edifícios de apartamentos inspirados na arquitetura chinesa, com pequenas habitações acessíveis. As rendas mais baixas reduzem a receita fiscal da cidade.",
+  "Assets.NAME[CN_UnitedMall Req]": "Requisito do centro comercial United",
+  "Assets.NAME[CN Residential Low]": "Habitações de baixa densidade chinesas",
+  "Assets.DESCRIPTION[CN Residential Low]": "Casas individuais inspiradas nos pátios tradicionais chineses."
+}

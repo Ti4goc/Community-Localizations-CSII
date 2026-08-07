@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[MiniElementarySchool]": "Malá základní škola",
+  "Assets.DESCRIPTION[MiniElementarySchool]": "Malá škola pro 340 žáků",
+  "Assets.UPGRADE_NAME[ext1]": "Školní parkoviště",
+  "Assets.UPGRADE_DESCRIPTION[ext1]": "Vyhrazeno pro zaměstnance",
+  "Assets.UPGRADE_NAME[ext2]": "Zadní dvůr",
+  "Assets.UPGRADE_DESCRIPTION[ext2]": "Po umístění vylepšení vznikne průchod skrz budovu. Hřiště, sportovní hřiště a pódium"
+}

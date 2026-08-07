@@ -1,0 +1,23 @@
+{
+  "Options.SECTION[TransitTimetables.TransitTimetables.Mod]": "Közlekedési menetrendek",
+  "Options.TAB[TransitTimetables.TransitTimetables.Mod.Main]": "Fő",
+  "Options.GROUP[TransitTimetables.TransitTimetables.Mod.Peak windows]": "Csúcsidőszakok",
+  "Options.GROUP[TransitTimetables.TransitTimetables.Mod.Vehicle limit]": "Járműkorlát",
+  "Options.GROUP[TransitTimetables.TransitTimetables.Mod.Experimental]": "Kísérleti",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.VehicleLimitMultiplier]": "Vonalankénti maximális járműszám (× normál kapacitás)",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.VehicleLimitMultiplier]": "Megnöveli azon járművek számát, amelyeket egy vonal üzemeltethet a játék által a hossz és a megállók alapján meghatározott maximum fölé. 1 = eredeti érték; a magasabb értékek több busz, villamos vagy vonat hozzáadását teszik lehetővé vonalanként. A játék saját járműszabályozására is vonatkozik, és automatikusan igazodik, amíg a vonal menetrendet követ.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakStart]": "Reggeli csúcsidő kezdete",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakStart]": "Az időpont, amikor a reggeli csúcsidőszaki szolgáltatási szint elkezdődik.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakEnd]": "Reggeli csúcsidő vége",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.MorningPeakEnd]": "Az időpont, amikor a reggeli csúcsidőszaki szolgáltatási szint véget ér.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakStart]": "Esti csúcsidő kezdete",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakStart]": "Az időpont, amikor az esti csúcsidőszaki szolgáltatási szint elkezdődik.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakEnd]": "Esti csúcsidő vége",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.EveningPeakEnd]": "Az időpont, amikor az esti csúcsidőszaki szolgáltatási szint véget ér.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightStart]": "Éjszakai időszak kezdete",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightStart]": "Az időpont, amikor az éjszakai szolgáltatás elkezdődik (átnyúlhat éjfélen).",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightEnd]": "Éjszakai időszak vége",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.NightEnd]": "Az időpont, amikor az éjszakai szolgáltatás véget ér.",
+  "Options.OPTION[TransitTimetables.TransitTimetables.Mod.Setting.AnalyzeSharedStops]": "Megosztott megállók elemzése (csak naplózás)",
+  "Options.OPTION_DESCRIPTION[TransitTimetables.TransitTimetables.Mod.Setting.AnalyzeSharedStops]": "Egyszeri jelentést ír a naplóba a két vagy több vonal által megosztott megállók számáról — azokról a megállókról, ahol egy jövőbeli, megállóban való várakozási funkció megkettőzött megállókat igényelne. Soha nem változtat semmit a városban."
+}

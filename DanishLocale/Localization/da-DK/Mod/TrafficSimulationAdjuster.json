@@ -1,0 +1,5 @@
+{
+  "Options.SECTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod]": "Traffic Simulation Adjuster",
+  "Options.OPTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod.TrafficSimulationAdjusterOptions.TrafficReductionCoefficient]": "Trafikreduktionsværdi",
+  "Options.OPTION_DESCRIPTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod.TrafficSimulationAdjusterOptions.TrafficReductionCoefficient]": "Mængden af trafikreduktion. Værdien 4 er spillets standardværdi. Lavere værdier øger trafikken i større byer med indvirkning på ydeevnen. Højere værdier gør det modsatte."
+}

@@ -1,0 +1,13 @@
+{
+  "Assets.NAME[ExtendedCargoTrainTerminal]": "Rozšířený nákladní vlakový terminál",
+  "Assets.DESCRIPTION[ExtendedCargoTrainTerminal]": "Velký nákladní vlakový terminál umožňující silniční nakládku. Lze vylepšit o seřaďovací nádraží, nakládací zónu i sklady.",
+
+  "Assets.UPGRADE_NAME[ExtendedCTTWarehouse]": "Sklad",
+  "Assets.UPGRADE_DESCRIPTION[ExtendedCTTWarehouse]": "Sklad umožňující uskladnit více zboží.",
+
+  "Assets.UPGRADE_NAME[ECTTLoading]": "Nakládací zóna",
+  "Assets.UPGRADE_DESCRIPTION[ECTTLoading]": "Druhá nakládací zóna schopná zvládnout větší objem provozu.",
+
+  "Assets.UPGRADE_NAME[YardExtension]": "Seřaďovací nádraží",
+  "Assets.UPGRADE_DESCRIPTION[YardExtension]": "Integrované seřaďovací nádraží, které terminálu umožňuje spravovat vlastní vlaky."
+}

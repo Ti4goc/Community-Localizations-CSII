@@ -1,0 +1,16 @@
+﻿{
+  "Options.SECTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod]": "Transport Policy Adjuster",
+  "Options.TAB[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Main]": "Principal",
+  "Options.OPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Bus]": "Número máximo de veículos (Autocarros)",
+  "Options.OPTION_DESCRIPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Bus]": "Ajusta o número máximo de veículos selecionáveis por linha",
+  "Options.OPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Train]": "Número máximo de veículos (Comboios)",
+  "Options.OPTION_DESCRIPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Train]": "Ajusta o número máximo de veículos selecionáveis por linha",
+  "Options.OPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Tram]": "Número máximo de veículos (Metro ligeiros)",
+  "Options.OPTION_DESCRIPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Tram]": "Ajusta o número máximo de veículos selecionáveis por linha",
+  "Options.OPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Ship]": "Número máximo de veículos (Navios)",
+  "Options.OPTION_DESCRIPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Ship]": "Ajusta o número máximo de veículos selecionáveis por linha",
+  "Options.OPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Airplane]": "Número máximo de veículos (Aviões)",
+  "Options.OPTION_DESCRIPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Airplane]": "Ajusta o número máximo de veículos selecionáveis por linha",
+  "Options.OPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Subway]": "Número máximo de veículos (Metro)",
+  "Options.OPTION_DESCRIPTION[TransportPolicyAdjuster.TransportPolicyAdjuster.Mod.Setting.Subway]": "Ajusta o número máximo de composições selecionáveis por linha"
+}

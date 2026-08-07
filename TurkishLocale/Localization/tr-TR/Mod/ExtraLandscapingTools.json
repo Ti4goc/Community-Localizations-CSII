@@ -1,0 +1,16 @@
+{
+  "Toolbar.BRUSH_ROTATION": "Fırça Döndürme",
+  "Assets.DESCRIPTION[Ore Resource Tool]": "Maden Cevheri Kaynak Aracı",
+  "Assets.DESCRIPTION[Oil Resource Tool]": "Petrol Kaynak Aracı",
+  "Assets.DESCRIPTION[FertileLand Resource Tool]": "Verimli Toprak Kaynak Aracı",
+  "Assets.DESCRIPTION[GroundWater Resource Tool]": "Yeraltı Suyu Kaynak Aracı",
+  "Options.SECTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT]": "Extra Landscaping Tools",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Tükenmiş Verimli Toprak Kaynaklarını Sıfırla",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Harita genelinde tükenmiş verimli toprak kaynaklarını sıfırlar.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Tükenmiş Maden Cevheri Kaynaklarını Sıfırla",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Harita genelinde tükenmiş maden cevheri kaynaklarını sıfırlar.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Tükenmiş Petrol Kaynaklarını Sıfırla",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Harita genelinde tükenmiş petrol kaynaklarını sıfırlar.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Tükenmiş Balık Kaynaklarını Sıfırla",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Harita genelinde tükenmiş balık kaynaklarını sıfırlar."
+}

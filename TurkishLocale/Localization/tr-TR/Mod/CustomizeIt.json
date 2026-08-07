@@ -1,0 +1,23 @@
+{
+  "Options.SECTION[CustomizeIt.CustomizeIt.Mod]": "Custom Tourism",
+  "Options.TAB[CustomizeIt.CustomizeIt.Mod.Tourism]": "Turizm",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Tourism Settings]": "Turizm ayarları",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Arrival Distribution]": "Varış dağılımı",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Reset]": "Sıfırla",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Turist hedefi",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Şehrin için hedef turist sayısını belirler.\n**0 = devre dışı** (oyunun orijinal formülünü kullanır).\nDaha yüksek değerler daha fazla turiste izin verir. Orijinal sınır yaklaşık 2100'dür. Aralık: 0-60.000.\n\n**Not:** 20.000'in üzerindeki hedefler, bilgisayarına bağlı olarak oyun performansını etkileyebilir.\nTuristlerin ayrıca şehrine iyi erişime ihtiyacı vardır — kara yolu, tren, uçak veya gemi ile dış bağlantıların olduğundan emin ol, aksi takdirde turistler ulaşamaz.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Oluşturma hızı",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Modun hedefe ulaşmak için her döngüde ne kadar hızlı turist eklediği veya çıkardığı.\nDaha düşük değerler daha yumuşaktır; daha yüksek değerler büyük farkları daha hızlı kapatır ama küçük takılmalara neden olabilir.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Kara yoluyla varışlar",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Kara yoluyla gelen turistlerin göreceli payı. Değerler görecelidir — yalnızca modlar arasındaki oran önemlidir.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Trenle varışlar",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Trenle gelen turistlerin göreceli payı. Bir dış demir yolu bağlantısına ulaşan bir yolcu treni hattı gerektirir.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Uçakla varışlar",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Uçakla gelen turistlerin göreceli payı. Havalimanın ile bir dış hava bağlantısı arasında bir yolcu uçuş hattı gerektirir.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Gemiyle varışlar",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Gemiyle gelen turistlerin göreceli payı. Bir dış deniz bağlantısına ulaşan bir yolcu feribot hattı gerektirir.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Varsayılanlara sıfırla",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Turist hedefini 0'a (devre dışı) sıfırlar. Oyunun orijinal turist oluşturmasını yeniden etkinleştirir.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Tüm turistleri eve gönder",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Şehirdeki tüm turistleri ayrılıyor olarak işaretler. Modun önceki bir sürümünden kalma ve kendiliğinden ayrılmayan turistlerin varsa bunu kullan.\n\n**Dikkat:** Çok sayıda turistin varsa, hepsi ayrılırken bir miktar yavaşlama bekle. Önlem olarak önce oyunu kaydet.\n\nSadece mod tarafından oluşturulan turistleri değil, herkesi etkiler. Hedef 0 ise oyun daha sonra kendi turistlerini yeniden oluşturmaya başlar."
+}

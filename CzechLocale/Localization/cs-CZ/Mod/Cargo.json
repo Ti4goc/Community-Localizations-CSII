@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[FedEx_TrainCargoCar_Prop]": "Intermodální kontejnerový vagon (FedEx) – rekvizita",
+  "Assets.NAME[FedEx_TrainCargoCar]": "Intermodální kontejnerový vagon (FedEx)",
+
+  "Assets.NAME[DHL_TrainCargoCar_Prop]": "Nákladní železniční vagon (DHL) – rekvizita",
+  "Assets.NAME[DHL_TrainCargoCar]": "Nákladní železniční vagon (DHL)",
+
+  "Assets.NAME[LKW Walter_TrainCargoCar_Prop]": "Nákladní železniční vagon (LKW Walter) – rekvizita",
+  "Assets.NAME[LKW Walter_TrainCargoCar]": "Intermodální kontejnerový vagon (LKW Walter)"
+}

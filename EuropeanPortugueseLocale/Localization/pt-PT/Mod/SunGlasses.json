@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[SunGlasses.SunGlasses.Mod]": "Sun Glasses",
+  "Options.TAB[SunGlasses.SunGlasses.Mod.Main]": "Principal",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SunSettings]": "Sol",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SkySettings]": "Céu",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.ExposureSettings]": "Exposição",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.MiscSettings]": "Outros",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SkyExposure]": "Exposição do céu",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunSize]": "Tamanho do disco solar",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunBloom]": "Intensidade do bloom solar",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.LensFlare]": "Reflexo de lente",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunLightIntensity]": "Intensidade da luz solar",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.IndirectDiffuseSunLighting]": "Iluminação indireta",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.BrightenLevel]": "Iluminar zonas escuras",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Repor predefinições",
+  "Options.WARNING[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Tens a certeza de que queres repor todas as definições?",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[None]": "Nenhum",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level1]": "Fraco",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level2]": "Médio",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level3]": "Forte"
+}

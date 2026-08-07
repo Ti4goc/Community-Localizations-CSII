@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[medclbyMrSandcrfat test]": "Yerel Hastane",
+  "Assets.DESCRIPTION[medclbyMrSandcrfat test]": "150 hasta için küçük hastane",
+  "Assets.UPGRADE_NAME[scext1]": "Otoparklı Garaj",
+  "Assets.UPGRADE_DESCRIPTION[scext1]": "5 ambulans için ek garaj",
+  "Assets.UPGRADE_NAME[scext2]": "Parklı Ek Bina",
+  "Assets.UPGRADE_DESCRIPTION[scext2]": "150 hasta için parklı ek bina"
+}

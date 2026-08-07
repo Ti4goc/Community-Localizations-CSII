@@ -1,0 +1,70 @@
+<Publish>
+  <!-- Leave empty for the first publication. After Paradox assigns an ID,
+       insert it here and change ModPublisherCommand to Update in the csproj. -->
+  <ModId Value="" />
+  <DisplayName Value="Swedish Localization" />
+  <ShortDescription Value="Swedish  translation for Cities: Skylines II" />
+  <!-- Updated automatically from LongDescription.md before every build. -->
+  <LongDescription># Swedish Localization Mod for Cities: Skylines II
+
+A Swedish (sv-SE) translation for Cities: Skylines II, adapted with clear terminology for Swedish players.
+
+## Translation Progress
+
+This is the first release. The main elements of the base game are already translated, and the overall translation is currently at **99%**. DLC region packs and other content packs are not yet translated, but support for them is planned for an upcoming update.
+
+## A Note from the Creator
+
+I am not a native Swedish speaker, and I don't speak Swedish myself. This mod comes from a wish to see Cities: Skylines II translated for as many players as possible, in as many languages as possible. Translations are contributed and reviewed by the community on [Crowdin](https://crowdin.com/project/community-localizations-csii) for free. You can also contact me directly on Discord at **Ti4goc#0001**.
+
+## Requirements
+
+You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
+
+## Compatibility Warning
+
+Do not enable this mod together with another custom language localization mod, for example a Portuguese, Thai, Dutch, or other non-built-in language locale mod, at the same time. The game crashes on startup when two such locale mods are active together because they conflict internally. Only one custom language locale mod can be active at a time.
+
+## Features
+
+* Swedish translation without changing the game's visuals or gameplay
+* Mods translated automatically via I18NEverywhere
+* Consistent glossary throughout, from the base game to mods
+* Additional translations maintained on [Crowdin](https://crowdin.com/project/community-localizations-csii)
+* Frequent updates
+
+## DLC Support
+
+DLC region packs and content packs, including Leisure Venues, Mediterranean Heritage, Urban Promenades, Bridges and Ports, and more, are not yet translated, but support is planned for a future update.
+
+## Source
+
+Source code available on [GitHub](https://github.com/Ti4goc/SwedishLocalization).</LongDescription>
+  <!-- Adapt the path only if the project is not stored in C:\Dev\SwedishLocale. -->
+  <Thumbnail Value="C:\Dev\SwedishLocale\Properties\Thumbnail.jpg" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\1.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\2.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\3.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\4.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\5.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\6.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\7.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\8.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\9.png" />
+  <Screenshot Value="C:\Dev\SwedishLocale\Properties\10.png" />
+  <Tag Value="Code Mod" />
+  <Tag Value="European" />
+  <ModVersion Value="1.0.0" />
+  <GameVersion Value="1.6.*" />
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <!-- Updated automatically from ChangeLog.md before every build. -->
+  <ChangeLog># Initial Release
+- Added the first public version of the Swedish localization.
+- Translated the main user interface, information views, selected information panels, policies, economy panels and other core gameplay elements.
+- Added compatibility with I18NEverywhere.
+- Added a Crowdin link for community translation contributions.
+- Some editor, tutorial, glossary and asset-related texts may still remain untranslated or require revision.</ChangeLog>
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/SwedishLocalization" />
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>

@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[FedEx_TrainCargoCar_Prop]": "Vagon Intermodal de Container (FedEx) – Element",
+  "Assets.NAME[FedEx_TrainCargoCar]": "Vagon Intermodal de Container (FedEx)",
+
+  "Assets.NAME[DHL_TrainCargoCar_Prop]": "Vagon Feroviar de Marfă (DHL) – Element",
+  "Assets.NAME[DHL_TrainCargoCar]": "Vagon Feroviar de Marfă (DHL)",
+
+  "Assets.NAME[LKW Walter_TrainCargoCar_Prop]": "Vagon Feroviar de Marfă (LKW Walter) – Element",
+  "Assets.NAME[LKW Walter_TrainCargoCar]": "Vagon Intermodal de Container (LKW Walter)"
+}

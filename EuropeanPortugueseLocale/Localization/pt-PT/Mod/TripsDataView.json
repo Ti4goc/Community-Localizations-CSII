@@ -1,0 +1,12 @@
+{
+  "Options.SECTION[TripsDataView.TripsDataView.Mod]": "Trips Data View",
+  "Options.TAB[TripsDataView.TripsDataView.Mod.Settings]": "Definições",
+  "Options.GROUP[TripsDataView.TripsDataView.Mod.Settings]": "Definições",
+  "Options.OPTION[TripsDataView.TripsDataView.Mod.Setting.MultilineText]": "Pasta de saída:\nC:/Users/ti4go/AppData/LocalLow/Colossal Order/Cities Skylines II\\ModsData\\TripsDataView",
+  "Options.OPTION[TripsDataView.TripsDataView.Mod.Setting.numOutputs]": "Número de ficheiros de saída a manter guardados",
+  "Options.OPTION[TripsDataView.TripsDataView.Mod.Setting.saveDuringAutoSaves]": "Guardar ficheiro de Trips Data durante gravações automáticas",
+  "Options.OPTION_DESCRIPTION[TripsDataView.TripsDataView.Mod.Setting.numOutputs]": "Número de ficheiros de saída que serão mantidos guardados.",
+  "Options.OPTION_DESCRIPTION[TripsDataView.TripsDataView.Mod.Setting.saveDuringAutoSaves]": "Se ativado, o arquivo temporário de propósito de viagem será gravado durante os salvamentos automáticos. Esse arquivo é necessário para exibir corretamente o gráfico de Propósito das Viagens caso o jogo seja reiniciado, mas pode tornar o salvamento automático mais lento em cidades grandes."
+
+
+}

@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[MiniElementarySchool]": "Lille grundskole",
+  "Assets.DESCRIPTION[MiniElementarySchool]": "Lille skole til 340 elever",
+  "Assets.UPGRADE_NAME[ext1]": "Skoleparkering",
+  "Assets.UPGRADE_DESCRIPTION[ext1]": "Kun for personale",
+  "Assets.UPGRADE_NAME[ext2]": "Baggård",
+  "Assets.UPGRADE_DESCRIPTION[ext2]": "Når opgraderingen tilføjes, opstår der en gennemgang gennem bygningen. Legeplads, sportsbane og scene"
+}

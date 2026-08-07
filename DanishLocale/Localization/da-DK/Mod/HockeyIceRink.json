@@ -1,0 +1,9 @@
+{
+  "Assets.NAME[HockeyRink]": "Hockeybane",
+  "Assets.DESCRIPTION[HockeyRink]": "En udendørs skøjtebane til ishockey. Bringer liv til kvarteret i vintermånederne og fungerer som et samlingssted for sportsentusiaster.",
+  "Assets.NAME[HockeyRinkShelter]": "Overdækning til hockeybane",
+  "Assets.UPGRADE_NAME[HockeyRinkShelter]": "Overdækning til hockeybane",
+  "Assets.UPGRADE_DESCRIPTION[HockeyRinkShelter]": "Installerer en beskyttende overdækning over banen, hvilket muliggør sportsudøvelse i alle vejrforhold og forlænger sæsonen.",
+  "Assets.NAME[HockeyArena]": "Hockeyhal",
+  "Assets.DESCRIPTION[HockeyArena]": "En sportshal dedikeret til ishockey, med tilskuerpladser, omklædningsrum og komplette faciliteter til officielle turneringer."
+}

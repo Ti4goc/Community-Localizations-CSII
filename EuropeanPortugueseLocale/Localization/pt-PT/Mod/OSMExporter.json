@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[OSMExport.OSMExport.Mod]": "OSM Export",
+  "Options.TAB[OSMExport.OSMExport.Mod.Main]": "Geral",
+  "Options.GROUP[OSMExport.OSMExport.Mod.Common Export]": "Opções de exportação comuns",
+  "Options.GROUP[OSMExport.OSMExport.Mod.OSM Export]": "OSM Export",
+  "Options.OPTION[OSMExport.OSMExport.Mod.Setting.ExportPBF]": "Exportar para PBF",
+  "Options.GROUP[OSMExport.OSMExport.Mod.Image Export]": "Exportar para PDF",
+  "Options.OPTION[OSMExport.OSMExport.Mod.Setting.ZoomLevel]": "Nível de zoom",
+  "Options.OPTION[OSMExport.OSMExport.Mod.Setting.ExportPDF]": "Gerar um PDF",
+  "Options.TAB[OSMExport.OSMExport.Mod.Advanced]": "Experimental"
+}

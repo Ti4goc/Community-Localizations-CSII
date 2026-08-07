@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "الرئيسية",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "الإعدادات",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "مخصص",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️ تغيير هذه الإعدادات يتطلب إعادة تشغيل اللعبة لتطبيق التغييرات.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "استبدال الأيقونات الحالية",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "عند التفعيل، سيقوم Asset Icon Library باستبدال الأيقونات الافتراضية للعبة والمودات الأخرى عند توفرها.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "نمط الأيقونات",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "تغيير النمط المستخدم لأيقونات الأصول عند الإمكان.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "استخدام أيقونات مخصصة للأصول بوضع ملفات الصور بأسماء الأصول داخل مجلد الصور المصغرة المخصصة.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "فتح مجلد الصور المصغرة المخصصة",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "يتيح إضافة صور مصغرة مخصصة لاستخدامها بدلاً من الأيقونات الافتراضية للعبة أو 'Asset Icon Library'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "ملون بدون عناصر",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "أبيض وبدون عناصر",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "ملون مع عناصر"
+}

@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[AllAboard.AllAboard.AllAboard]": "All Aboard!",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.TrainMaxDwellDelaySlider]": "Maximální zpoždění zastávky vlaků (herní minuty)",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.TrainMaxDwellDelaySlider]": "Maximální povolená doba (v herních minutách), po kterou může vlak (metro, lehké metro) zůstat stát nad rámec plánovaného času odjezdu.",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.BusMaxDwellDelaySlider]": "Maximální zpoždění zastávky autobusů (herní minuty)",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.BusMaxDwellDelaySlider]": "Maximální povolená doba (v herních minutách), po kterou může autobus zůstat stát nad rámec plánovaného času odjezdu.",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.ApplyButton]": "Použít",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.ApplyButton]": "Použít nastavení"
+}

@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+*.pdb
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Logs, backups and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+pdx_account.txt
+
+# Embedded archives generated for sharing/publishing
+*.zip
+*.7z
+*.rar

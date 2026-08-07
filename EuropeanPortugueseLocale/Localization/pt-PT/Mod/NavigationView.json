@@ -1,0 +1,10 @@
+{
+  "NavigationView.UI.Title": "Navigation View",
+  "Options.SECTION[NavigationView.NavigationView.Mod]": "Navigation View",
+  "Options.OPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "Frequência de atualização do Navigation View (Hz)",
+  "Options.OPTION_DESCRIPTION[NavigationView.NavigationView.Mod.Setting.RefreshFrequency]": "A frequência de atualização (por segundo) do Navigation View.",
+  "Assets.NAME[Invisible Pathway]": "Caminho invisível",
+  "Assets.NAME[Pathway]": "Caminho",
+  "Assets.NAME[Train Track]": "Linha de comboio",
+  "Assets.NAME[Subway Track]": "Linha de metro"
+}

@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[ZoneColorChanger.ZoneColorChanger.Mod]": "Zone Color Changer",
+  "Options.TAB[ZoneColorChanger.ZoneColorChanger.Mod.MainSection]": "Principal",
+  "Options.GROUP[ZoneColorChanger.ZoneColorChanger.Mod.OptionsGroup]": "Definições",
+  "Options.OPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.RecolorIcons]": "Alterar a cor dos ícones das zonas",
+  "Options.OPTION_DESCRIPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.RecolorIcons]": "Quando ativado, os ícones das zonas serão atualizados para corresponder à cor selecionada. As alterações entram em vigor ao reabrir a barra de ferramentas das zonas. Desativar esta opção requer reiniciar para aplicar.",
+  "Options.OPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.GroupThemes]": "Agrupar temas dos tipos de zonas",
+  "Options.OPTION_DESCRIPTION[ZoneColorChanger.ZoneColorChanger.Mod.Setting.GroupThemes]": "Quando ativado, zonas com múltiplos temas (Europeu, norte-americano, etc.) são agrupadas numa única opção."
+}

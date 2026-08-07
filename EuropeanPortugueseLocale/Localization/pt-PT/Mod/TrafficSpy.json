@@ -1,0 +1,16 @@
+﻿{
+  "Options.SECTION[TrafficSpy.TrafficSpy.Mod]": "Traffic Spy",
+  "Options.TAB[TrafficSpy.TrafficSpy.Mod.Main]": "Principal",
+  "Options.GROUP[TrafficSpy.TrafficSpy.Mod.KeyBinding]": "Controlos",
+  "Options.GROUP[TrafficSpy.TrafficSpy.Mod.Visuals]": "Visuais",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.RouteOpacity]": "Opacidade da linha de rota",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.RouteOpacity]": "Quão opaca ou transparente deve ser a linha de rota quando ativada. Por predefinição é 80%.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxVehicleTraffic]": "Limiar de tráfego de veículos",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxVehicleTraffic]": "Número de veículos a passar por um segmento necessário para atingir o vermelho ao desenhar as linhas de rota. Por predefinição é 50.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxPedestrianTraffic]": "Limiar de tráfego pedonal",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxPedestrianTraffic]": "Número de peões a passar por um segmento necessário para atingir o vermelho ao desenhar as linhas de rota. Por predefinição é 100.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.ToggleToolBinding]": "Ativar Traffic Spy",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.ToggleToolBinding]": "Prima esta tecla para ativar o Traffic Spy. Uma vez ativo, clique num segmento de estrada ou caminho.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod/TrafficSpy_Toggle/binding]": "Tecla de ativação",
+  "Options.INPUT_MAP[TrafficSpy.TrafficSpy.Mod]": "Traffic Spy"
+}

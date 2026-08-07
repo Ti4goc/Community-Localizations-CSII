@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[MastTyp1D-Median]": "ZIM Mast, Braço Mediano, Typ1",
+  "Assets.DESCRIPTION[MastTyp1D-Median]": "ZIM1 Mast, compatível com Typ1. Altura padrão do Braço: 3m",
+  "Assets.NAME[MastTyp1D-SingleArm]": "Mastro ZIM, Braço Único, Typ1",
+  "Assets.DESCRIPTION[MastTyp1D-SingleArm]": "Mastro ZIM1, compatível com Typ1. Altura padrão do braço: 3m",
+  "Assets.NAME[MastTyp5D-Median1]": "Mastro ZIM, Braço Mediano, Typ5",
+  "Assets.DESCRIPTION[MastTyp5D-Median1]": "Mastro ZIM1, compatível com Typ5. Altura do braço predefinida: 3m",
+  "Assets.NAME[MastTyp5D-SingleArm]": "Mastro ZIM, Braço Único, Tipo5",
+  "Assets.DESCRIPTION[MastTyp5D-SingleArm]": "Mastro ZIM1, compatível com Tipo5. Altura de braço predefinida: 3m"
+}

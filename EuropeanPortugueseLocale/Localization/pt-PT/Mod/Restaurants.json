@@ -1,0 +1,15 @@
+{
+  "Assets.NAME[KFCMAINBUILDING]": "Restaurante KFC",
+  "Assets.DESCRIPTION[KFCMAINBUILDING]": "Restaurante KFC — o sabor inconfundível da receita secreta de 11 ervas e especiarias.",
+
+  "Assets.NAME[Mcdonald's]": "McDonald's",
+  "Assets.DESCRIPTION[Mcdonald's]": "Inspirado no design europeu dos restaurantes McDonald's, este estabelecimento apresenta as icónicas cores verde e amarelo e inclui um serviço de drive-through completo. Uma adição perfeita para os cidadãos que procuram uma paragem rápida e familiar de fast-food na sua cidade.",
+
+  "Assets.NAME[StarbucksCorner]": "Starbucks Corner",
+  "Assets.DESCRIPTION[StarbucksCorner]": "Edifício misto de esquina projetado para acolher uma cafetaria Starbucks, com 38 apartamentos residenciais nos andares superiores.",
+
+  "Assets.NAME[StarbucksCornerBrand]": "Franquia Starbucks",
+  "Assets.DESCRIPTION[StarbucksCornerBrand]": "Franquia Starbucks com espaços de estar no piso térreo e uma esplanada no telhado com ampla capacidade para clientes e diversas mesas.",
+  "Assets.UPGRADE_NAME[StarbucksCornerBrand]": "Franquia Starbucks",
+  "Assets.UPGRADE_DESCRIPTION[StarbucksCornerBrand]": "Franquia Starbucks com espaços de estar no piso térreo e uma esplanada no telhado com ampla capacidade para clientes e diversas mesas."
+}

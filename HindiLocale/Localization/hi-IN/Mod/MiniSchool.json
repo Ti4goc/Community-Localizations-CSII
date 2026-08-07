@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[MiniElementarySchool]": "छोटा प्राथमिक विद्यालय",
+  "Assets.DESCRIPTION[MiniElementarySchool]": "340 छात्रों के लिए छोटा विद्यालय",
+  "Assets.UPGRADE_NAME[ext1]": "विद्यालय पार्किंग",
+  "Assets.UPGRADE_DESCRIPTION[ext1]": "केवल कर्मचारियों के लिए",
+  "Assets.UPGRADE_NAME[ext2]": "पिछवाड़ा",
+  "Assets.UPGRADE_DESCRIPTION[ext2]": "यह अपग्रेड लगाने पर इमारत के आर-पार एक मार्ग बन जाता है। खेल का मैदान, खेल का क्षेत्र और मंच"
+}

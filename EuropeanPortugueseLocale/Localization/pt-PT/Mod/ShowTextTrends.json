@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[Show Text Trends.Show_Text_Trends.Mod]": "Show Text Trends",
+  "Options.TAB[Show Text Trends.Show_Text_Trends.Mod.Main]": "Principal",
+  "Options.GROUP[Show Text Trends.Show_Text_Trends.Mod.Money Display]": "Apresentação de Dinheiro",
+  "Options.OPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Modo de Apresentação de Dinheiro",
+  "Options.OPTION_DESCRIPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Escolhe se as variações de dinheiro são apresentadas por hora ou por mês",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Hourly]": "Por hora (/h)",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Monthly]": "Por mês (/m)"
+}

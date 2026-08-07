@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[medclbyMrSandcrfat test]": "Místní nemocnice",
+  "Assets.DESCRIPTION[medclbyMrSandcrfat test]": "Malá nemocnice pro 150 pacientů",
+  "Assets.UPGRADE_NAME[scext1]": "Garáž s parkovištěm",
+  "Assets.UPGRADE_DESCRIPTION[scext1]": "Další garáž pro 5 sanitek",
+  "Assets.UPGRADE_NAME[scext2]": "Rozšiřující křídlo s parkem",
+  "Assets.UPGRADE_DESCRIPTION[scext2]": "Rozšiřující křídlo s parkem pro 150 pacientů"
+}

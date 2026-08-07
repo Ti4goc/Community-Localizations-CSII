@@ -1,0 +1,16 @@
+﻿{
+  "Assets.NAME[FreedomBusStation01]": "FreedomBusStation01",
+  "Assets.UPGRADE_NAME[FreedomBusStation01]": "FreedomBusStation01",
+  "Assets.NAME[FreedomBusStation02]": "FreedomBusStation02",
+  "Assets.UPGRADE_NAME[FreedomBusStation02]": "FreedomBusStation02",
+  "Assets.NAME[FreedomSmallTramDepot]": "Pequeno depósito de metro ligeiros",
+  "Assets.DESCRIPTION[FreedomSmallTramDepot]": "Depósito pequeno que pode despachar até oito veículos.",
+  "Assets.NAME[FreedomSubwayStation02]": "FreedomSubwayStation02",
+  "Assets.UPGRADE_NAME[FreedomSubwayStation02]": "FreedomSubwayStation02",
+  "Assets.NAME[FreedomSubwayStationElevated02]": "FreedomSubwayStationElevated02",
+  "Assets.UPGRADE_NAME[FreedomSubwayStationElevated02]": "FreedomSubwayStationElevated02",
+  "Assets.NAME[FreedomSubwayStationInvisibleEntranceUpgrade]": "Entrada invisível",
+  "Assets.DESCRIPTION[FreedomSubwayStationInvisibleEntranceUpgrade]": "Uma entrada que pode ser colocada dentro de um edifício e ligada com um caminho pedonal invisível",
+  "Assets.UPGRADE_NAME[FreedomSubwayStationInvisibleEntranceUpgrade]": "Entrada invisível",
+  "Assets.UPGRADE_DESCRIPTION[FreedomSubwayStationInvisibleEntranceUpgrade]": "Uma entrada que pode ser colocada dentro de um edifício e ligada com um caminho pedonal invisível"
+}

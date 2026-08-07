@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[NoWaterElectricity.NoWaterElectricity.Mod]": "No Water Electricity",
+  "Options.TAB[NoWaterElectricity.NoWaterElectricity.Mod.Main]": "Principal",
+  "Options.GROUP[NoWaterElectricity.NoWaterElectricity.Mod.Configuration]": "Definições",
+  "Options.OPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedElectricity]": "Os edifícios precisam de eletricidade",
+  "Options.OPTION_DESCRIPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedElectricity]": "Seleciona para desativar a necessidade de eletricidade nos edifícios.",
+  "Options.OPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedWater]": "Os edifícios precisam de água",
+  "Options.OPTION_DESCRIPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedWater]": "Seleciona para desativar a necessidade de água nos edifícios.",
+  "Options.OPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.version]": "Versão",
+  "Options.OPTION_DESCRIPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.version]": "Versão atual do mod."
+}

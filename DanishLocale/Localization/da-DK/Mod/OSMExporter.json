@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[OSMExport.OSMExport.Mod]": "OSM Export",
+  "Options.TAB[OSMExport.OSMExport.Mod.Main]": "Generelt",
+  "Options.GROUP[OSMExport.OSMExport.Mod.Common Export]": "Fælles eksportindstillinger",
+  "Options.GROUP[OSMExport.OSMExport.Mod.OSM Export]": "OSM Export",
+  "Options.OPTION[OSMExport.OSMExport.Mod.Setting.ExportPBF]": "Eksporter til PBF",
+  "Options.GROUP[OSMExport.OSMExport.Mod.Image Export]": "Eksporter til PDF",
+  "Options.OPTION[OSMExport.OSMExport.Mod.Setting.ZoomLevel]": "Zoomniveau",
+  "Options.OPTION[OSMExport.OSMExport.Mod.Setting.ExportPDF]": "Generer en PDF",
+  "Options.TAB[OSMExport.OSMExport.Mod.Advanced]": "Eksperimentel"
+}

@@ -1,0 +1,13 @@
+{
+  "Options.SECTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod]": "Advanced Road Tools",
+  "Options.TAB[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Main]": "Utama",
+  "Options.GROUP[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Zone Controller Tool]": "Opsi alat kontrol zona",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveZonedCells]": "Cegah penghapusan sel yang berzona",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveZonedCells]": "Mencegah sel yang berzona digantikan selama pratinjau dan tahap penetapan Alat Kontrol Zona.\nAktifkan opsi ini jika kamu mengalami masalah dengan hilangnya konfigurasi zona saat menggunakan alat ini.\nDefault: benar",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveOccupiedCells]": "Cegah penghapusan sel yang ditempati",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveOccupiedCells]": "Mencegah sel yang ditempati digantikan selama pratinjau dan tahap penetapan Alat Kontrol Zona.\nAktifkan opsi ini jika kamu mengalami masalah bangunan menjadi kosong dan/atau terbengkalai saat menggunakan alat ini.\nDefault: benar",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.InvertZoning]": "Balik tombol mouse untuk zona",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.InvertZoning]": "Membalik konfigurasi zona saat ini dengan sebuah aksi mouse.",
+  "Assets.NAME[Zone Controller Tool]": "Alat kontrol zona",
+  "Assets.DESCRIPTION[Zone Controller Tool]": "Alat kontrol zona di sepanjang jalan.\nPilih antara mengizinkan zona di kedua sisi, hanya kiri atau kanan, atau tanpa zona untuk jalan tersebut.\nSecara default, klik kanan membalik konfigurasi zona."
+}

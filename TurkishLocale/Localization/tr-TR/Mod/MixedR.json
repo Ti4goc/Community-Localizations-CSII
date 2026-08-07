@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod]": "Mixed Residential Office Zoning",
+  "Options.TAB[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Main]": "Ana",
+  "Options.GROUP[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Actions]": "Eylemler",
+  "Options.GROUP[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Info]": "Bilgiler",
+  "Options.OPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.RedoThumbnail]": "Küçük Resim Önbelleğini Sıfırla [Asset Icon Library tarafından desteklenir]",
+  "Options.OPTION_DESCRIPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.RedoThumbnail]": "Bu düğme, Asset Icon Library'nin küçük resimlerini bu modla çalışacak şekilde sıfırlayacaktır. Küçük resimleri almak için aboneliğin olduğundan emin ol.",
+  "Options.OPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.NameText]": "Mod Adı",
+  "Options.OPTION_DESCRIPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.NameText]": "",
+  "Options.OPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.VersionText]": "Mod Sürümü",
+  "Options.OPTION_DESCRIPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.VersionText]": "",
+  "Options.OPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.AuthorText]": "Yazar",
+  "Options.OPTION_DESCRIPTION[MixedResidentialOfficeZoning.MixedResidentialOfficeZoning.Mod.Setting.AuthorText]": "",
+  "Assets.NAME[CarProp]": "Dekoratif Araba",
+  "Assets.DESCRIPTION[CarProp]": "İşlevi olmayan dekoratif bir araba",
+  "Assets.NAME[EU Mixed Office Row]": "AB Sıra Ev ve Ofis Bölgesi",
+  "Assets.DESCRIPTION[EU Mixed Office Row]": "Ofis ve konutları bir araya getiren Avrupa tarzı sıra ev bölgesi",
+  "Assets.NAME[EU Mixed Medium Row]": "Avrupa Karma Sıra Ev Bölgesi",
+  "Assets.DESCRIPTION[EU Mixed Medium Row]": "Avrupa tarzı karma konut ve ticari sıra ev bölgesi",
+  "Assets.NAME[NA Mixed Medium Row]": "Kuzey Amerika Karma Sıra Ev Bölgesi",
+  "Assets.DESCRIPTION[NA Mixed Medium Row]": "Kuzey Amerika tarzı karma konut ve ticari sıra ev bölgesi"
+}

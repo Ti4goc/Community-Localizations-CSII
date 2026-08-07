@@ -1,0 +1,16 @@
+{
+	"Assets.NAME[CRA LaneGroups Car]": "CRA Şeritleri",
+	"Assets.DESCRIPTION[CRA LaneGroups Car]": "CRA araç trafik şeritleri.",
+	"Assets.NAME[CRA LaneGroups Car - 2-way]": "CRA Çift Yönlü Şeritler",
+	"Assets.DESCRIPTION[CRA LaneGroups Car - 2-way]": "İki yönlü trafik akışına sahip CRA araç trafik şeritleri.",
+	"Assets.NAME[CRA LaneGroups Medians]": "CRA Refüjleri",
+	"Assets.DESCRIPTION[CRA LaneGroups Medians]": "CRA trafik şeritleri arasındaki orta refüjler.",
+	"Assets.NAME[CRA LaneGroups Sidewalks]": "CRA Kaldırımları",
+	"Assets.DESCRIPTION[CRA LaneGroups Sidewalks]": "Yollar boyunca uzanan CRA yaya kaldırımları.",
+	"Assets.NAME[CRA LaneGroups Parking]": "CRA Otoparkı",
+	"Assets.DESCRIPTION[CRA LaneGroups Parking]": "Yolların kenarındaki CRA park alanları.",
+	"Assets.NAME[CRA LaneGroups Empty Surfaces]": "CRA Yüzeyleri",
+	"Assets.DESCRIPTION[CRA LaneGroups Empty Surfaces]": "Geliştirme veya diğer kullanımlar için boş CRA yüzeyleri.",
+	"Assets.NAME[CRA LaneGroups Empty]": "CRA Boş",
+	"Assets.DESCRIPTION[CRA LaneGroups Empty]": "Tanımlanmış işlevi olmayan tamamen boş CRA alanları."
+}

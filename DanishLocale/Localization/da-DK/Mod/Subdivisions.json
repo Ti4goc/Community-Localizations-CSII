@@ -1,0 +1,10 @@
+{
+  "Options.SECTION[Subdivisions.Subdivisions.Mod]": "Subdivisions",
+  "Options.TAB[Subdivisions.Subdivisions.Mod.Main]": "Hovedmenu",
+  "Options.GROUP[Subdivisions.Subdivisions.Mod.About]": "Om",
+  "Options.OPTION[Subdivisions.Subdivisions.Mod.Setting.Version]": "Version",
+  "Options.OPTION_DESCRIPTION[Subdivisions.Subdivisions.Mod.Setting.Version]": "Modets version.",
+  "Options.OPTION[Subdivisions.Subdivisions.Mod.Settings.Version]": "Version",
+  "Options.OPTION_DESCRIPTION[Subdivisions.Subdivisions.Mod.Settings.Version]": "Modets version.",
+  "Subdivisions.TOOLTIP_TOGGLE": "Subdivisions — tegner veje til at afgrænse et kvarter"
+}

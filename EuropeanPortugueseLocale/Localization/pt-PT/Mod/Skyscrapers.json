@@ -1,0 +1,110 @@
+{
+  "Assets.NAME[SkyscrapersPack]": "Pacote de criador: Skyscrapers",
+  "Assets.NAME[Skyscrapers]": "Pacote de criador: Skyscrapers",
+
+  "Assets.NAME[Pack10-CentralBank01]": "Banco Terminal City",
+  "Assets.DESCRIPTION[Pack10-CentralBank01]": "Este arranha-céus superalto e de última geração será a peça central do teu distrito financeiro, com um terminal de metro integrado. Com a sede localizada na tua cidade, o banco oferece melhores taxas de juro aos cidadãos e à indústria.\r\nAltura: {350:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-CentralBank01_Ext01]": "Terminal de metro",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-CentralBank01_Ext01]": "Integra um terminal de metro funcional no rés-do-chão do edifício, com capacidade para 4 plataformas.",
+
+  "Assets.NAME[Pack10-RHSignature02]": "Complexo Grandview Heights",
+  "Assets.DESCRIPTION[Pack10-RHSignature02]": "Um enorme complexo residencial que ocupa vários quarteirões e oferece habitação e zonas de lazer a milhares de residentes. Pode ser melhorado para incluir um hospital com parque público e um centro de controlo de doenças.\r\nTorre mais alta: {290:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-RHSignature02_Ext01]": "Hospital do centro",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-RHSignature02_Ext01]": "Com a sua estrutura elevada, o hospital oferece cobertura médica ampla. Inclui uma baía subterrânea para ambulâncias, parque público subterrâneo e dois heliportos médicos.",
+  "Assets.UPGRADE_NAME[Pack10-RHSignature02_Ext02]": "Centro de controlo de doenças",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-RHSignature02_Ext02]": "O centro oferece cuidados experimentais e monitoriza emergências de saúde pública. Inclui dois heliportos para intervenções médicas.\r\nAltura: {330:Height}.",
+
+  "Assets.NAME[Pack10-RHSignature03]": "Torre Dragão Prateado",
+  "Assets.DESCRIPTION[Pack10-RHSignature03]": "Um arranha-céus superalto que oferece habitação e serviços aos residentes. O topo em forma de escamas de dragão dá nome ao edifício e inclui um miradouro. Pode ser expandido com um instituto superior e um instituto de geotecnia.\r\nAltura: {600:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-RHSignature03_Sub01]": "Instituto de geotecnia",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-RHSignature03_Sub01]": "O instituto investiga geologia e recursos naturais, em colaboração com universidades e indústria.\r\nAltura: {194:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-RHSignature03_Sub02]": "Instituto superior da cidade e biblioteca",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-RHSignature03_Sub02]": "Combina instituto superior e biblioteca, oferecendo educação de elevada qualidade de forma eficiente.\r\nAltura: {78:Height}.",
+
+  "Assets.NAME[Pack10-PostOffice01]": "Torre Westmont",
+  "Assets.DESCRIPTION[Pack10-PostOffice01]": "Construída no estilo internacional, perfeita para centros urbanos movimentados, inclui uma estação de correios e estacionamento subterrâneo. Pode ser melhorada com a sede dos correios com centro de triagem e um restaurante na baixa.\r\nAltura: {116:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-PostOffice01_Ext01]": "Centro de serviços postais",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-PostOffice01_Ext01]": "A torre adicional acolhe a sede dos serviços postais e um centro de triagem subterrâneo.",
+  "Assets.UPGRADE_NAME[Pack10-PostOffice01_Ext02]": "Restaurante da baixa",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-PostOffice01_Ext02]": "O restaurante da baixa atrai visitantes e aumenta o bem-estar da população.",
+
+  "Assets.NAME[Pack10-RMSignature02]": "Torre Ponta do Farol",
+  "Assets.DESCRIPTION[Pack10-RMSignature02]": "Um complexo residencial contemporâneo com vistas impressionantes nas duas torres e lojas ao nível do rés-do-chão. Pode ser expandido com um centro de bem-estar.\r\nTorre mais alta: {205:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-RMSignature02_Ext01]": "Centro de bem-estar",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-RMSignature02_Ext01]": "Inclui ginásio, áreas de atividades e piscina ao ar livre no último piso.",
+
+  "Assets.NAME[Pack10-RMSignature03]": "Torre Ribeira Bell",
+  "Assets.DESCRIPTION[Pack10-RMSignature03]": "Arranha-céus residencial de estilo pós–meados do século. Inclui parque de estacionamento e pequeno parque urbano. Pode ser convertido em esquadra da polícia.\r\nAltura: {127:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-RMSignature03_Ext01]": "Esquadra da polícia",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-RMSignature03_Ext01]": "Adiciona uma segunda torre para operações policiais e parque dedicado para viaturas.\r\nAltura: {177:Height}.",
+
+  "Assets.NAME[Pack10-MSignature01]": "Hurston Yards",
+  "Assets.DESCRIPTION[Pack10-MSignature01]": "Hurston Yards redefine o horizonte da tua cidade com um enorme desenvolvimento urbano de uso misto. Pode ser ampliado com um arranha-céus adicional e um miradouro.\r\nAltura: {350:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-MSignature01_Ext01]": "Miradouro",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-MSignature01_Ext01]": "Miradouro exterior para os cidadãos visitarem.",
+  "Assets.UPGRADE_NAME[Pack10-MSignature01_Sub01]": "Hurston Tower C",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-MSignature01_Sub01]": "Terceira torre do complexo, aumentando capacidade comercial e logística.\r\nAltura: {237:Height}.",
+
+  "Assets.NAME[Pack10-MSignature02]": "Torre das Docas",
+  "Assets.DESCRIPTION[Pack10-MSignature02]": "Arranha-céus contemporâneo de uso misto com eficiência comercial e espaços verdes em terraços. Pode ser expandido para quartel-general dos bombeiros.\r\nAltura: {150:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-MSignature02_Ext01]": "Quartel-general dos bombeiros",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-MSignature02_Ext01]": "Transforma o estacionamento numa estação de bombeiros totalmente equipada, com 16 veículos, 4 unidades de emergência e 3 helicópteros.",
+
+  "Assets.NAME[Pack10-MSignature03]": "Torres Esmeralda",
+  "Assets.DESCRIPTION[Pack10-MSignature03]": "Complexo futurista com espaço comercial na base e duas torres residenciais. Pode ser expandido com uma escola básica.\r\nAltura: {130:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-MSignature03_Ext01]": "Escola básica",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-MSignature03_Ext01]": "Escola integrada sobre a zona comercial, aumentando a altura da torre mais baixa.",
+
+  "Assets.NAME[Pack10-OHSignature01]": "Edifício Seaworth",
+  "Assets.DESCRIPTION[Pack10-OHSignature01]": "Um exemplo clássico do estilo internacional. Pode servir como câmara municipal, tornando-se peça central do distrito urbano.\r\nAltura: {157:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature01_Ext01]": "Câmara municipal",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature01_Ext01]": "Coordena serviços municipais e gestão de orçamento, incluindo emergências.",
+
+  "Assets.NAME[Pack10-OHSignature02]": "Torre Cabos Longos",
+  "Assets.DESCRIPTION[Pack10-OHSignature02]": "Arranha-céus brutalista projetado para resistir a qualquer desastre. Pode ser melhorado com antena de comunicações, subestação e abrigo de emergência.\r\nAltura: {163:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature02_Ext01]": "Antena de comunicações",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature02_Ext01]": "Comunicações intercontinentais rápidas e fiáveis.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature02_Ext02]": "Subestação",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature02_Ext02]": "Transforma o edifício numa estação de transformação e bateria urbana.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature02_Ext03]": "Abrigo de emergência",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature02_Ext03]": "Abrigo urbano de grande capacidade, para milhares de pessoas.",
+
+  "Assets.NAME[Pack10-OHSignature03]": "Torre Financeira",
+  "Assets.DESCRIPTION[Pack10-OHSignature03]": "Arranha-céus de estilo europeu dos anos 80, acolhe empresas financeiras e aumenta a eficiência logística.\r\nAltura: {194:Height}.",
+
+  "Assets.NAME[Pack10-OHSignature04]": "Torre da Corunha",
+  "Assets.DESCRIPTION[Pack10-OHSignature04]": "Torre de escritórios de média altura ocupada por empresas de TI. Pode ser convertida em universidade com auditórios e polo de investigação.\r\nAltura: {160:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature04_Sub01]": "Auditório",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature04_Sub01]": "Expande a capacidade da universidade.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature04_Sub02]": "Polo de investigação",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature04_Sub02]": "Acolhe start-ups tecnológicas e melhora eficiência industrial.\r\nHeight: {190:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature04_Ext01]": "Conversão em universidade",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature04_Ext01]": "Transforma o interior do edifício numa universidade após renovação completa.",
+
+  "Assets.NAME[Pack10-OHSignature05]": "Edifício Arroyo Seco",
+  "Assets.DESCRIPTION[Pack10-OHSignature05]": "Arranha-céus moderno com grande espaço de escritórios e parque urbano. Pode ser melhorado para sede da polícia.\r\nAltura: {110:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-OHSignature05_Ext01]": "Sede da polícia",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-OHSignature05_Ext01]": "Adiciona pisos subterrâneos, celas, viaturas e apoio aéreo.",
+
+  "Assets.NAME[Pack10-OHSignature06]": "Torre Aurum",
+  "Assets.DESCRIPTION[Pack10-OHSignature06]": "Arranha-céus futurista que acolhe empresas de engenharia e reduz a poluição graças a tecnologia experimental.\r\nAltura: {343:Height}.",
+
+  "Assets.NAME[Pack10-CHSignature01]": "A grande torre do comércio",
+  "Assets.DESCRIPTION[Pack10-CHSignature01]": "Arranha-céus icónico em estilo internacional que distingue qualquer horizonte urbano. Acolhe sedes comerciais e melhora a eficiência industrial.\r\nAltura: {546:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-CHSignature01_Ext01]": "Centro comercial",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-CHSignature01_Ext01]": "Adiciona centro comercial, zonas exteriores e estacionamento subterrâneo.",
+
+  "Assets.NAME[Pack10-CHSignature02]": "Torre Kansai",
+  "Assets.DESCRIPTION[Pack10-CHSignature02]": "Torre impressionante com centros comerciais, restaurantes, espaços verdes e observatório. Pode ser melhorada com escola secundária.\r\nAltura: {290:Height}.",
+  "Assets.UPGRADE_NAME[Pack10-CHSignature02_Ext01]": "Escola secundária",
+  "Assets.UPGRADE_DESCRIPTION[Pack10-CHSignature02_Ext01]": "Adiciona uma escola secundária com espaços exteriores.",
+
+  "Assets.NAME[Pack10-BMU01]": "Unidade de manutenção de edifícios",
+
+  "Assets.NAME[Pack10-Bench01]": "Banco urbano 1",
+  "Assets.DESCRIPTION[Pack10-Bench01]": "Bancos de madeira simples para relaxar no meio da cidade. Têm ícones laterais a indicar o sentido de uso.",
+  "Assets.NAME[Pack10-Bench02]": "Banco urbano 2",
+  "Assets.DESCRIPTION[Pack10-Bench02]": "Bancos de madeira simples para relaxar no meio da cidade. Têm ícones laterais a indicar o sentido de uso.",
+  "Assets.NAME[Pack10-Bench03]": "Banco urbano 3",
+  "Assets.DESCRIPTION[Pack10-Bench03]": "Bancos de madeira simples para relaxar no meio da cidade. Têm ícones laterais a indicar o sentido de uso."
+}

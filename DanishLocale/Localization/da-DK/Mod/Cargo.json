@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[FedEx_TrainCargoCar_Prop]": "Intermodal Containervogn (FedEx) – Rekvisit",
+  "Assets.NAME[FedEx_TrainCargoCar]": "Intermodal Containervogn (FedEx)",
+
+  "Assets.NAME[DHL_TrainCargoCar_Prop]": "Jernbanegodsvogn (DHL) – Rekvisit",
+  "Assets.NAME[DHL_TrainCargoCar]": "Jernbanegodsvogn (DHL)",
+
+  "Assets.NAME[LKW Walter_TrainCargoCar_Prop]": "Jernbanegodsvogn (LKW Walter) – Rekvisit",
+  "Assets.NAME[LKW Walter_TrainCargoCar]": "Intermodal Containervogn (LKW Walter)"
+}

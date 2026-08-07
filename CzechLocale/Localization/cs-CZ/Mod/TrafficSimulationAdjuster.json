@@ -1,0 +1,5 @@
+{
+  "Options.SECTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod]": "Traffic Simulation Adjuster",
+  "Options.OPTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod.TrafficSimulationAdjusterOptions.TrafficReductionCoefficient]": "Hodnota snížení dopravy",
+  "Options.OPTION_DESCRIPTION[TrafficSimulationAdjuster.TrafficSimulationAdjuster.Mod.TrafficSimulationAdjusterOptions.TrafficReductionCoefficient]": "Míra snížení dopravy. Hodnota 4 je výchozí hodnota hry. Nižší hodnoty zvyšují dopravu ve větších městech, což má vliv na výkon. Vyšší hodnoty mají opačný účinek."
+}

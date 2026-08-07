@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[TextureUnifier.TextureUnifier.TextureUnifierMod]": "Texture Unifier",
+  "Options.TAB[TextureUnifier.TextureUnifier.TextureUnifierMod.General]": "Geral",
+  "Options.TAB[TextureUnifier.TextureUnifier.TextureUnifierMod.Terrain]": "Terreno",
+  "Options.TAB[TextureUnifier.TextureUnifier.TextureUnifierMod.Networks]": "Estradas e mais",
+  "Options.TAB[TextureUnifier.TextureUnifier.TextureUnifierMod.Foliage]": "Erva",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.Main]": "Principal",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.TexturePacks]": "Pasta de texturas",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.Actions]": "Ações",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.Timing]": "Temporização",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.TerrainScale]": "Escala",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.Normals]": "Intensidade",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.NetworkSlots]": "Ranhuras",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.NetworkTuning]": "Intensidade",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.FoliageVfx]": "Erva",
+  "Options.GROUP[TextureUnifier.TextureUnifier.TextureUnifierMod.RoadMask]": "Máscara de estrada"
+}

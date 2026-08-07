@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[NoWaterElectricity.NoWaterElectricity.Mod]": "No Water Electricity",
+  "Options.TAB[NoWaterElectricity.NoWaterElectricity.Mod.Main]": "Hlavní",
+  "Options.GROUP[NoWaterElectricity.NoWaterElectricity.Mod.Configuration]": "Nastavení",
+  "Options.OPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedElectricity]": "Budovy potřebují elektřinu",
+  "Options.OPTION_DESCRIPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedElectricity]": "Zvolte pro vypnutí potřeby elektřiny u budov.",
+  "Options.OPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedWater]": "Budovy potřebují vodu",
+  "Options.OPTION_DESCRIPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.buildingNeedWater]": "Zvolte pro vypnutí potřeby vody u budov.",
+  "Options.OPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.version]": "Verze",
+  "Options.OPTION_DESCRIPTION[NoWaterElectricity.NoWaterElectricity.Mod.Setting.version]": "Aktuální verze modu."
+}

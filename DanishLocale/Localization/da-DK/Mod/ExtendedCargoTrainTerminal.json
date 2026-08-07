@@ -1,0 +1,13 @@
+{
+  "Assets.NAME[ExtendedCargoTrainTerminal]": "Udvidet Godstogsterminal",
+  "Assets.DESCRIPTION[ExtendedCargoTrainTerminal]": "Stor godstogsterminal, der tillader vejlæsning. Kan opgraderes med et togudstillingsområde, et lasteområde samt lagerbygninger.",
+
+  "Assets.UPGRADE_NAME[ExtendedCTTWarehouse]": "Lagerbygning",
+  "Assets.UPGRADE_DESCRIPTION[ExtendedCTTWarehouse]": "Lagerbygning, der giver mulighed for at opbevare mere gods.",
+
+  "Assets.UPGRADE_NAME[ECTTLoading]": "Lasteområde",
+  "Assets.UPGRADE_DESCRIPTION[ECTTLoading]": "Et andet lasteområde, der kan håndtere større trafikmængder.",
+
+  "Assets.UPGRADE_NAME[YardExtension]": "Togudstillingsområde",
+  "Assets.UPGRADE_DESCRIPTION[YardExtension]": "Et integreret togudstillingsområde, der gør det muligt for terminalen at administrere sine egne tog."
+}

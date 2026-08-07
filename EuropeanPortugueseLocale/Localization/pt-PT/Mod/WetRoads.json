@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[WetRoads.WetRoads.Mod]": "Wet Roads",
+  "Options.TAB[WetRoads.WetRoads.Mod.Main]": "Principal",
+  "Options.GROUP[WetRoads.WetRoads.Mod.Toggle]": "Geral",
+  "Options.GROUP[WetRoads.WetRoads.Mod.Slider]": "Controlos deslizantes",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.Enabled]": "Ativado",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.Enabled]": "Ativa ou desativa o efeito de estrada molhada. Quando desativado, a substituição de suavidade é automaticamente desligada.",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.DisableInFreezing]": "Desativar em temperaturas de congelamento",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.DisableInFreezing]": "Quando ativado, o efeito de estrada molhada é automaticamente desativado enquanto as temperaturas estiverem iguais ou abaixo de zero. Quando desativado, o efeito permanece ativo independentemente da temperatura.",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.ToggleEnabledBinding]": "Atalho para ativar/desativar",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.ToggleEnabledBinding]": "Atalho para ativar ou desativar o efeito de estrada molhada. Sem atalho predefinido.",
+  "Options.OPTION[WetRoads.WetRoads.Mod/ToggleWetRoadsAction/binding]": "\"Alternar estradas molhadas\"",
+  "Options.INPUT_MAP[WetRoads.WetRoads.Mod]": "Wet Roads",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.RainThreshold]": "Limiar de chuva",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.RainThreshold]": "Nível de precipitação (0..1) a partir do qual o efeito de estrada molhada começa. Abaixo deste valor, não é aplicada nenhuma substituição de suavidade.",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.RainFullValue]": "Chuva a força máxima",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.RainFullValue]": "Nível de precipitação a partir do qual o efeito de molhado atinge o seu máximo. Valores mais baixos fazem o efeito aumentar mais rapidamente — na prática, a precipitação no jogo raramente excede ~0,5.",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.SmoothnessMin]": "Suavidade mínima",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.SmoothnessMin]": "Valor de suavidade aplicado com chuva ligeira (precipitação ligeiramente acima do limiar).",
+  "Options.OPTION[WetRoads.WetRoads.Mod.Setting.SmoothnessMax]": "Suavidade máxima",
+  "Options.OPTION_DESCRIPTION[WetRoads.WetRoads.Mod.Setting.SmoothnessMax]": "Valor de suavidade aplicado com chuva a força máxima (ver 'Chuva a força máxima')."
+}

@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[VehicleVariationPacks.VehicleVariationPacks.Mod]": "Vehicle Variation Packs",
+  "Options.TAB[VehicleVariationPacks.VehicleVariationPacks.Mod.Settings]": "Definições",
+  "Options.GROUP[VehicleVariationPacks.VehicleVariationPacks.Mod.General Settings]": "Definições gerais",
+  "Options.GROUP[VehicleVariationPacks.VehicleVariationPacks.Mod.Create Variation Pack]": "Criar pacotes de variações",
+  "Options.OPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.ImportPackText]": "Depois de criares o teu pacote na ferramenta online e descarregares o ficheiro, clica em 'Abrir pasta dos pacotes de variações' e mete lá o ficheiro JSON descarregado. Clica em 'Atualizar pacotes disponíveis' para atualizar a lista e escolhe o teu pacote no menu suspenso.",
+  "Options.OPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.OpenPacksFolder]": "Abrir pasta dos pacotes",
+  "Options.OPTION_DESCRIPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.OpenPacksFolder]": "Abre a pasta onde os pacotes estão guardados, permitindo-te adicionar os teus próprios.",
+  "Options.OPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.ShowDebugPacks]": "Mostrar pacotes de depuração",
+  "Options.OPTION_DESCRIPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.ShowDebugPacks]": "Mostra pacotes adicionais de depuração no menu suspenso dos pacotes.",
+  "Options.OPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.ReloadPacks]": "Atualizar pacotes disponíveis",
+  "Options.OPTION_DESCRIPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.ReloadPacks]": "Atualiza a lista de pacotes disponíveis na tua pasta de pacotes.",
+  "Options.OPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.PackDropdown]": "Pacote ativo",
+  "Options.OPTION_DESCRIPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.PackDropdown]": "Escolhe qual o pacote de variações a usar. Se tiveres instalado um pacote manualmente e ele não aparecer aqui, clica em 'Atualizar pacotes disponíveis' para refrescar a lista.",
+  "Options.OPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.OpenVariationPackCreator]": "Abrir criador de pacotes de variações",
+  "Options.OPTION_DESCRIPTION[VehicleVariationPacks.VehicleVariationPacks.Mod.Setting.OpenVariationPackCreator]": "Abre o criador de pacotes de variações no teu navegador. Esta ferramenta permite-te criar os teus próprios pacotes de variações."
+}

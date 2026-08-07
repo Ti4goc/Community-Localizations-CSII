@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[AllAboard.AllAboard.AllAboard]": "All Aboard!",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.TrainMaxDwellDelaySlider]": "Max väntetid vid stopp för tåg (spelminuter)",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.TrainMaxDwellDelaySlider]": "Maximal tid (i spelminuter) som ett tåg (tunnelbana, spårvagn) tillåts stå stilla utöver den planerade avgångstiden.",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.BusMaxDwellDelaySlider]": "Max väntetid vid stopp för bussar (spelminuter)",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.BusMaxDwellDelaySlider]": "Maximal tid (i spelminuter) som en buss tillåts stå stilla utöver den planerade avgångstiden.",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.ApplyButton]": "Tillämpa",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.ApplyButton]": "Tillämpa inställningar"
+}

@@ -1,0 +1,13 @@
+{
+  "Options.SECTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod]": "Advanced Road Tools",
+  "Options.TAB[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Main]": "Allmänt",
+  "Options.GROUP[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Zone Controller Tool]": "Inställningar för zonkontrollverktyget",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveZonedCells]": "Förhindra borttagning av zonindelade celler",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveZonedCells]": "Förhindrar att zonindelade celler ersätts under förhandsvisnings- och bekräftelsefasen för Zonkontrollverktyget.\nAktivera detta om du har problem med att din zonkonfiguration försvinner när du använder verktyget.\nStandard: sant",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveOccupiedCells]": "Förhindra borttagning av upptagna celler",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveOccupiedCells]": "Förhindrar att upptagna celler ersätts under förhandsvisnings- och bekräftelsefasen för Zonkontrollverktyget.\nAktivera detta om du har problem med byggnader som blir tomma och/eller övergivna när du använder verktyget.\nStandard: sant",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.InvertZoning]": "Invertera musknapp för zonering",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.InvertZoning]": "Inverterar den aktuella zonkonfigurationen med en musåtgärd.",
+  "Assets.NAME[Zone Controller Tool]": "Zonkontrollverktyg",
+  "Assets.DESCRIPTION[Zone Controller Tool]": "Verktyg för att kontrollera zonbeteendet längs en väg.\nVälj mellan att tillåta zoner på båda sidor, endast vänster eller höger, eller inga zoner för den vägen.\nSom standard inverterar högerklick zonkonfigurationen."
+}

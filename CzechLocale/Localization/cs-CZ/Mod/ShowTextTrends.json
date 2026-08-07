@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[Show Text Trends.Show_Text_Trends.Mod]": "Show Text Trends",
+  "Options.TAB[Show Text Trends.Show_Text_Trends.Mod.Main]": "Hlavní",
+  "Options.GROUP[Show Text Trends.Show_Text_Trends.Mod.Money Display]": "Zobrazení peněz",
+  "Options.OPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Režim zobrazení peněz",
+  "Options.OPTION_DESCRIPTION[Show Text Trends.Show_Text_Trends.Mod.Setting.MoneyDisplayMode]": "Vyberte, zda se změny peněz zobrazují za hodinu nebo za měsíc",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Hourly]": "Za hodinu (/h)",
+  "Options.Show Text Trends.Show_Text_Trends.Mod.EMONEYDISPLAYMODE[Monthly]": "Za měsíc (/m)"
+}

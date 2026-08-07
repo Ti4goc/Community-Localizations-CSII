@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[TrafficSpy.TrafficSpy.Mod]": "Traffic Spy",
+  "Options.TAB[TrafficSpy.TrafficSpy.Mod.Main]": "الرئيسية",
+  "Options.GROUP[TrafficSpy.TrafficSpy.Mod.KeyBinding]": "عناصر التحكم",
+  "Options.GROUP[TrafficSpy.TrafficSpy.Mod.Visuals]": "العناصر المرئية",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.RouteOpacity]": "شفافية خط المسار",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.RouteOpacity]": "مدى عتامة أو شفافية خط المسار عند تفعيله. القيمة الافتراضية هي 80%.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxVehicleTraffic]": "عتبة حركة المركبات",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxVehicleTraffic]": "عدد المركبات التي تمر عبر مقطع معين اللازم للوصول إلى اللون الأحمر عند رسم خطوط المسار. القيمة الافتراضية هي 50.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxPedestrianTraffic]": "عتبة حركة المشاة",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.MaxPedestrianTraffic]": "عدد المشاة الذين يمرون عبر مقطع معين اللازم للوصول إلى اللون الأحمر عند رسم خطوط المسار. القيمة الافتراضية هي 100.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.ToggleToolBinding]": "تفعيل Traffic Spy",
+  "Options.OPTION_DESCRIPTION[TrafficSpy.TrafficSpy.Mod.ModSettings.ToggleToolBinding]": "اضغط هذا المفتاح لتفعيل Traffic Spy. بمجرد التفعيل، انقر على مقطع طريق أو ممر.",
+  "Options.OPTION[TrafficSpy.TrafficSpy.Mod/TrafficSpy_Toggle/binding]": "مفتاح التفعيل",
+  "Options.INPUT_MAP[TrafficSpy.TrafficSpy.Mod]": "Traffic Spy"
+}

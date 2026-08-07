@@ -1,0 +1,173 @@
+﻿{
+  "Assets.NAME[EE_FireStation02_Ext01]": "Expansão da garagem",
+  "Assets.DESCRIPTION[EE_FireStation02_Ext01]": "Mais espaço para os camiões de bombeiros.",
+  "Assets.UPGRADE_NAME[EE_FireStation02_Ext01]": "Expansão da garagem",
+  "Assets.UPGRADE_DESCRIPTION[EE_FireStation02_Ext01]": "Mais espaço para os camiões de bombeiros.",
+
+  "Assets.NAME[EE Residential High]": "Habitações de alta densidade da Europa de Leste",
+  "Assets.DESCRIPTION[EE Residential High]": "Grandes edifícios de apartamentos no estilo da Europa de Leste.",
+
+  "Assets.NAME[EE_PostOffice02_Ext01]": "Melhoria",
+  "Assets.DESCRIPTION[EE_PostOffice02_Ext01]": "Ala adicional para lidar com mais envios. Na verdade, a estação de correios em Gdynia foi expandida de forma semelhante.",
+  "Assets.UPGRADE_NAME[EE_PostOffice02_Ext01]": "Melhoria",
+  "Assets.UPGRADE_DESCRIPTION[EE_PostOffice02_Ext01]": "Ala adicional para lidar com mais envios. Na verdade, a estação de correios em Gdynia foi expandida de forma semelhante.",
+
+  "Assets.NAME[EE_HotelSignature01_5x5]": "Hotel Polonez",
+  "Assets.DESCRIPTION[EE_HotelSignature01_5x5]": "Um hotel modernista clássico inspirado no Gromada (antigamente Polonez) da cidade de Łomża.",
+
+  "Assets.NAME[EE_HighSchool02_Ext01]": "Melhoria",
+  "Assets.DESCRIPTION[EE_HighSchool02_Ext01]": "Espaço adicional para mais estudantes.",
+  "Assets.UPGRADE_NAME[EE_HighSchool02_Ext01]": "Melhoria",
+  "Assets.UPGRADE_DESCRIPTION[EE_HighSchool02_Ext01]": "Espaço adicional para mais estudantes.",
+  "Assets.NAME[EE_Firestation]": "Quartel de Bombeiros da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Firestation]": "Um grande quartel de bombeiros baseado numa unidade de emergência na cidade de Bryansk, Rússia. Pode ser expandido com uma garagem adicional e um heliponto.",
+
+  "Assets.NAME[EE_DiseaseControl01]": "Centro de Controlo de Doenças da Europa de Leste",
+  "Assets.DESCRIPTION[EE_DiseaseControl01]": "Este edifício de Controlo de Doenças é baseado num dos maiores edifícios de Moscovo. Construído no estilo de arquitetura brutalista, na vida real este edifício alberga o Centro de Pesquisa Oncológica.",
+
+  "Assets.NAME[EE_CommercialSignature03]": "Hotel da Europa de Leste",
+  "Assets.DESCRIPTION[EE_CommercialSignature03]": "Um pequeno hotel da Europa de Leste.",
+
+  "Assets.NAME[EE_PoliceStation]": "Esquadra da polícia da Europa de Leste",
+  "Assets.DESCRIPTION[EE_PoliceStation]": "Esquadra da polícia local. Este é um edifício padrão em grande painel pré-fabricado. Muitos outros tipos de edifícios - escolas, estações de correios, edifícios sociais, etc. - foram construídos com os mesmos pré-fabricados de betão.",
+
+  "Assets.NAME[EE Residential LowRent]": "Habitações de Renda Baixa da Europa de Leste",
+  "Assets.DESCRIPTION[EE Residential LowRent]": "Edifícios de apartamentos no estilo da Europa de Leste, com apartamentos pequenos e acessíveis. As rendas mais baixas resultam em menores receitas fiscais.",
+
+  "Assets.NAME[EE_HighSchool02]": "Escola secundária da Europa de Leste",
+  "Assets.DESCRIPTION[EE_HighSchool02]": "Pequena escola secundária para áreas suburbanas. Inspirada nas escolas construídas na Polónia em 1966 como parte do projeto \"Escolas do Milénio\".",
+
+  "Assets.NAME[EE_PostOffice02_Ext02]": "Melhoria",
+  "Assets.DESCRIPTION[EE_PostOffice02_Ext02]": "Ala adicional para lidar com mais envios. Na verdade, a estação de correios em Gdynia foi expandida de forma semelhante.",
+  "Assets.UPGRADE_NAME[EE_PostOffice02_Ext02]": "Melhoria",
+  "Assets.UPGRADE_DESCRIPTION[EE_PostOffice02_Ext02]": "Ala adicional para lidar com mais envios. Na verdade, a estação de correios em Gdynia foi expandida de forma semelhante.",
+
+  "Assets.NAME[EE_Research]": "Centro de Pesquisa em Saúde da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Research]": "Este edifício de pesquisa em saúde é baseado no Instituto de Pesquisa de Transplantologia e Órgãos Artificiais real (Moscovo, Rússia).",
+
+  "Assets.NAME[EE_Cityhall]": "Câmara municipal da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Cityhall]": "Este edifício é inspirado num dos projetos padrão da Casa dos Sovietes. Os primeiros edifícios deste tipo foram construídos na cidade de Penza.",
+
+  "Assets.NAME[EE_MedicalCenter]": "Centro de saúde da Europa de Leste",
+  "Assets.DESCRIPTION[EE_MedicalCenter]": "Um centro de saúde local para consultas externas. Estes edifícios estão amplamente distribuídos em Moscovo.",
+
+  "Assets.NAME[EE_Hospital01_Ext01]": "Melhoria",
+  "Assets.DESCRIPTION[EE_Hospital01_Ext01]": "Espaço adicional para mais pacientes.",
+  "Assets.UPGRADE_NAME[EE_Hospital01_Ext01]": "Melhoria",
+  "Assets.UPGRADE_DESCRIPTION[EE_Hospital01_Ext01]": "Espaço adicional para mais pacientes.",
+
+  "Assets.NAME[EE_MixedSignature01]": "Olimp Gdańsk",
+  "Assets.DESCRIPTION[EE_MixedSignature01]": "Um edifício modernista de 17 andares, baseado no Olimp em Gdańsk (também conhecido como Dolarowiec).",
+
+  "Assets.NAME[EE_CommercialSignature02]": "Teatro da Europa de Leste",
+  "Assets.DESCRIPTION[EE_CommercialSignature02]": "Um teatro inspirado na arquitetura da Europa de Leste.",
+
+  "Assets.NAME[EE_HighSchool02_Ext02]": "Pavilhão desportivo",
+  "Assets.DESCRIPTION[EE_HighSchool02_Ext02]": "Área desportiva para os estudantes.",
+  "Assets.UPGRADE_NAME[EE_HighSchool02_Ext02]": "Pavilhão desportivo",
+  "Assets.UPGRADE_DESCRIPTION[EE_HighSchool02_Ext02]": "Área desportiva para os estudantes.",
+
+  "Assets.NAME[EE_OfficeSignature02]": "Escritório da Europa de Leste",
+  "Assets.DESCRIPTION[EE_OfficeSignature02]": "Um edifício de escritórios inspirado na arquitetura da Europa de Leste.",
+
+  "Assets.NAME[EE_FireStation02]": "Pequeno Quartel de Bombeiros da Europa de Leste",
+  "Assets.DESCRIPTION[EE_FireStation02]": "Pequeno quartel que abriga quatro camiões de bombeiros. Pode ser melhorado com uma garagem ampliada.",
+
+  "Assets.NAME[EE_Hospital01_Ext02]": "Melhoria",
+  "Assets.DESCRIPTION[EE_Hospital01_Ext02]": "Espaço adicional para mais pacientes.",
+  "Assets.UPGRADE_NAME[EE_Hospital01_Ext02]": "Melhoria",
+  "Assets.UPGRADE_DESCRIPTION[EE_Hospital01_Ext02]": "Espaço adicional para mais pacientes.",
+
+  "Assets.NAME[EE_TrainStation2]": "Estação de Comboios da Europa de Leste",
+  "Assets.DESCRIPTION[EE_TrainStation2]": "Uma pequena plataforma de comboios com 2 linhas, baseada na estação Lyublino em Moscovo.",
+
+  "Assets.NAME[EE_Hospital01_Ext03]": "Centro de pesquisa",
+  "Assets.DESCRIPTION[EE_Hospital01_Ext03]": "Uma instalação de pesquisa de patógenos e toxinas.",
+  "Assets.UPGRADE_NAME[EE_Hospital01_Ext03]": "Centro de pesquisa",
+  "Assets.UPGRADE_DESCRIPTION[EE_Hospital01_Ext03]": "Uma instalação de pesquisa de patógenos e toxinas.",
+
+  "Assets.NAME[EE_Hospital01]": "Hospital da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Hospital01]": "Este é um grande hospital inspirado na arquitetura da Europa de Leste.",
+
+  "Assets.NAME[EE_Watertower]": "Torre de Água da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Watertower]": "Fornece água potável à cidade através de tubagens de água. Pode ser colocada em qualquer lugar.",
+
+  "Assets.NAME[EE_PostOffice02]": "Estação de Correios Modernista da Europa de Leste",
+  "Assets.DESCRIPTION[EE_PostOffice02]": "Este grande edifício, baseado na estação de correios principal em Gdynia, é uma escolha perfeita para quase qualquer centro de cidade europeia. Foi projetado para ser colocado com estradas nos lados!",
+
+  "Assets.NAME[EE_OfficeSignature01]": "Escritório Redondo",
+  "Assets.DESCRIPTION[EE_OfficeSignature01]": "Um edifício de escritórios redondo inspirado no \"Okrąglak\" de Poznań. Construído entre 1948 e 1954, desenhado por Marek Leykam.",
+
+  "Assets.NAME[EE_ElementarySchool]": "Escola básica da Europa de Leste",
+  "Assets.DESCRIPTION[EE_ElementarySchool]": "Uma escola soviética padrão. Normalmente, nos países da ex-União Soviética, este tipo de edifício alberga tanto escolas básicas como secundárias. Este é um edifício padrão em grande painel pré-fabricado. Muitos outros tipos de edifícios - esquadras de polícia, estações de correios, edifícios sociais, etc. - foram construídos com os mesmos pré-fabricados de betão.",
+
+  "Assets.NAME[EE Residential Medium]": "Habitações de média densidade da Europa de Leste",
+  "Assets.DESCRIPTION[EE Residential Medium]": "Pequenos edifícios de apartamentos no estilo da Europa de Leste.",
+
+  "Assets.NAME[EE_WelfareOffice]": "Instituto de Assistência Social da Europa de Leste",
+  "Assets.DESCRIPTION[EE_WelfareOffice]": "Instituto de assistência social local. Este é um edifício padrão em grande painel pré-fabricado. Muitos outros tipos de edifícios - escolas, estações de correios, edifícios sociais, etc. - foram construídos com os mesmos pré-fabricados de betão.",
+
+  "Assets.NAME[EE_FirestationGarage]": "Módulo de garagem adicional",
+  "Assets.DESCRIPTION[EE_FirestationGarage]": "Expansão com módulo de garagem adicional para a tua estação de bombeiros.",
+  "Assets.UPGRADE_NAME[EE_FirestationGarage]": "Módulo de garagem adicional",
+  "Assets.UPGRADE_DESCRIPTION[EE_FirestationGarage]": "Expansão com módulo de garagem adicional para a tua estação de bombeiros.",
+
+  "Assets.NAME[EE_FirestationHelipad]": "Módulo de heliponto adicional",
+  "Assets.DESCRIPTION[EE_FirestationHelipad]": "Expansão com módulo de heliponto adicional para o teu quartel de bombeiros. Inclui helicóptero.",
+  "Assets.UPGRADE_NAME[EE_FirestationHelipad]": "Módulo de heliponto adicional",
+  "Assets.UPGRADE_DESCRIPTION[EE_FirestationHelipad]": "Expansão com módulo de heliponto adicional para o teu quartel de bombeiros. Inclui helicóptero.",
+
+  "Assets.NAME[EE_TrainStation1]": "Estação de comboios central da Europa de Leste",
+  "Assets.DESCRIPTION[EE_TrainStation1]": "Grande terminal ferroviário com 4 linhas de comboio utilizáveis. O edifício é baseado na estação Yaroslavl’ Glavny, na cidade de Yaroslavl, Rússia.",
+
+  "Assets.NAME[EE_Firehouse]": "Corpo de bombeiros da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Firehouse]": "Um pequeno quartel de bombeiros da Europa de Leste, baseado num edifício histórico real na cidade de Uglich, Oblast de Yaroslavl, Rússia. As características são idênticas às do quartel de bombeiros europeu. Pode ser expandido com uma garagem adicional para veículos.",
+
+  "Assets.NAME[EE_HighSchool]": "Escola secundária da Europa de Leste",
+  "Assets.DESCRIPTION[EE_HighSchool]": "Este é um edifício escolar padrão da era de Estaline. Estes edifícios estão amplamente distribuídos nos países do antigo bloco soviético e são usados como escolas básicas e secundárias, liceus, e até como faculdades, clínicas e outros edifícios sociais.",
+
+  "Assets.NAME[EE_FirehouseGarage]": "Módulo de garagem adicional",
+  "Assets.DESCRIPTION[EE_FirehouseGarage]": "Expansão com módulo de garagem adicional para o teu quartel de bombeiros.",
+  "Assets.UPGRADE_NAME[EE_FirehouseGarage]": "Módulo de garagem adicional",
+  "Assets.UPGRADE_DESCRIPTION[EE_FirehouseGarage]": "Expansão com módulo de garagem adicional para o teu quartel de bombeiros.",
+
+  "Assets.NAME[EE_PoliceHQ]": "Sede da Polícia da Europa de Leste",
+  "Assets.DESCRIPTION[EE_PoliceHQ]": "Esquadra principal de polícia do bairro. Este é um edifício padrão em grande painel pré-fabricado. Muitos outros tipos de edifícios - escolas, estações de correios, edifícios sociais, etc. - foram construídos com os mesmos pré-fabricados de betão.",
+
+  "Assets.NAME[EE Residential Low]": "Habitações de baixa densidade da Europa de Leste",
+  "Assets.DESCRIPTION[EE Residential Low]": "Casas individuais e em banda no estilo da Europa de Leste.",
+
+  "Assets.NAME[EE Residential Mixed]": "Habitações mista da Europa de Leste",
+  "Assets.DESCRIPTION[EE Residential Mixed]": "Edifícios de apartamentos no estilo da Europa de Leste, com espaço comercial no rés-do-chão e apartamentos nos pisos superiores.",
+
+  "Assets.NAME[EE Commercial Low]": "Zonas comerciais de baixa densidade da Europa de Leste",
+  "Assets.DESCRIPTION[EE Commercial Low]": "Lojas, boutiques, postos de combustível, supermercados, restaurantes, motéis, bares e agências de viagens no estilo da Europa de Leste. Estes edifícios, outrora residenciais, foram adaptados para se tornarem totalmente comerciais.",
+
+  "Assets.NAME[EE_CommercialSignature01]": "Centro Comercial da Europa de Leste",
+  "Assets.DESCRIPTION[EE_CommercialSignature01]": "Um centro comercial da Europa de Leste.",
+
+  "Assets.NAME[EE Pack Filter]": "Pacote da Europa de Leste",
+  "Assets.DESCRIPTION[EE Pack Filter]": "Pacote da Europa de Leste",
+
+  "Assets.NAME[EE_PostOffice]": "Correios da Europa de Leste",
+  "Assets.DESCRIPTION[EE_PostOffice]": "Estação de correios local. Este é um edifício padrão em grande painel pré-fabricado. Muitos outros tipos de edifícios - escolas, esquadras de polícia, edifícios sociais, etc. - foram construídos com os mesmos pré-fabricados de betão.",
+
+  "Assets.NAME[EE_Hospital01_Ext04]": "Plataforma de helicópteros",
+  "Assets.DESCRIPTION[EE_Hospital01_Ext04]": "Os helicópteros médicos que operam a partir daqui transportam pacientes por via aérea.",
+  "Assets.UPGRADE_NAME[EE_Hospital01_Ext04]": "Plataforma de helicópteros",
+  "Assets.UPGRADE_DESCRIPTION[EE_Hospital01_Ext04]": "Os helicópteros médicos que operam a partir daqui transportam pacientes por via aérea.",
+
+  "Assets.NAME[EE_Hospital]": "Hospital da Europa de Leste",
+  "Assets.DESCRIPTION[EE_Hospital]": "Um grande hospital clínico da cidade. Edifício baseado num hospital real em Minsk, Bielorrússia.",
+
+  "Assets.NAME[EE_ElementarySchool02]": "Escola básica da Europa de Leste",
+  "Assets.DESCRIPTION[EE_ElementarySchool02]": "Pequena escola básica para áreas suburbanas. Baseada numa escola em Lubsza.",
+
+  "Assets.NAME[EE_College]": "Instituto superior da Europa de Leste",
+  "Assets.DESCRIPTION[EE_College]": "Edifício padrão de uma instituição de ensino superior. Amplamente difundido nos países do antigo bloco soviético.",
+
+  "Assets.NAME[EE_ElementarySchool02_Ext01]": "Ala de extensão",
+  "Assets.DESCRIPTION[EE_ElementarySchool02_Ext01]": "Espaço adicional para mais alunos.",
+  "Assets.UPGRADE_NAME[EE_ElementarySchool02_Ext01]": "Ala de extensão",
+  "Assets.UPGRADE_DESCRIPTION[EE_ElementarySchool02_Ext01]": "Espaço adicional para mais alunos."
+}

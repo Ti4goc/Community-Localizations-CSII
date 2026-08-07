@@ -1,0 +1,66 @@
+{
+  "Options.SECTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod]": "Auto District Name Stations",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.mainSection]": "Auto District Name Stations - Ayarlar",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.transportSection]": "Ulaşım istasyonu ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.deathscareSection]": "Cenaze hizmetleri ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.hospitalSection]": "Hastane ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.parkSection]": "Park ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.policeSection]": "Polis karakolu ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.schoolSection]": "Okul ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.shelterSection]": "Sığınak ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.firestationSection]": "İtfaiye ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.garbageSection]": "Atık yönetimi tesisi ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.postSection]": "Posta hizmetleri ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.parkingSection]": "Otopark tesisi ayarları",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.applyToAll]": "Mod eylemleri",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationFormat]": "Bina adı biçimi",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationFormat]": "Biçimi %AppData%\\..\\LocalLow\\Colossal Order\\Cities Skylines II\\AutoDistrictNameStations.coc yapılandırma dosyasından da değiştirebilirsin, {bairro} her zaman gereklidir",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowUnique]": "İkonik binalara izin ver",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowUnique]": "İkonik binaların adını semte veya sokağa göre değiştirmeye izin verme seçeneği",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowStreetnaming]": "Semt olmadan sokak adlandırmasına izin ver",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowStreetnaming]": "Semt bulunmadığında binaların adını sokak adına göre değiştirmeye izin verme seçeneği",
+
+  "Options.OPTION[Enable]": "Etkinleştir",
+  "Options.OPTION[ApplyLabel]": "Semt veya sokak",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeStations]": "İstasyonların adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationsApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeDeathsCare]": "Cenaze hizmetleri tesislerinin adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.deathsCareApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeHospital]": "Hastanelerin adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.hospitalApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePark]": "Parkların adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.parkApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePolice]": "Polis karakollarının adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.policeApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeSchool]": "Okulların adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.schoolApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeShelter]": "Sığınakların adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.shelterApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeFirestation]": "İtfaiyelerin adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.firestationApplayTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeGarbage]": "Atık yönetimi tesislerinin adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.garbageApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePost]": "Posta tesislerinin adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.postApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeParking]": "Otopark tesislerinin adını değiştirmeyi etkinleştir",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.parkingApplyTo]": "İsimlendirme davranışını seç",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "Etiketleri önceki binalara uygula",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "Bu işlem, mevcut tüm binaların adını değiştirecektir.",
+
+  "Options.WARNING[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "UYARI: Bu eylem, zaten yerleştirilmiş istasyon ve binaların isim değiştirme sürecini başlatacaktır. Bu modu daha önce kullandıysan, bazı istasyonların adında bir sorun olabilir. Devam etmeden önce şehrinin yedeğini almanı ve oyunu yeniden başlattıktan sonra düğmeye tıklamanı öneririz. \n\n\nDikkat, bu düğme oyun içinde tetiklenmelidir ve tekrar kullanmak için muhtemelen oyunu yeniden başlatman gerekecektir. Büyük şehirlerde, tüm binaların işlenmesi birkaç saniye sürebilir."
+}

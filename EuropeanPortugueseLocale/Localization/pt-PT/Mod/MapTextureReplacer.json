@@ -1,0 +1,19 @@
+﻿{
+  "Options.SECTION[MapTextureReplacer.MapTextureReplacer.Mod]": "Map Texture Replacer",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ModVersion]": "Versão do mod",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ModVersion]": "Versão instalada do mod",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "Repor todas as definições",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "Repor as definições do mod para os valores padrão",
+  "Options.WARNING[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ResetModSettings]": "Tens a certeza de que queres repor todas as definições do mod?",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.InUniversalModMenu]": "Mostrar botão no Menu Universal de Mods",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.InUniversalModMenu]": "Quando ativado, o botão do mod é colocado na bandeja do Menu Universal de Mods em vez do canto superior esquerdo.",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.DisplayGroup]": "Visualização",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.CreatorToolsGroup]": "Ferramentas de criador",
+  "Options.GROUP[MapTextureReplacer.MapTextureReplacer.Mod.OtherGroup]": "Outros",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "Mostrar pacotes descarregados",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowDownloadedPacks]": "Quando ativado, os pacotes da pasta do Paradox Mods aparecem na lista pendente.",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "Mostrar pacotes locais",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowLocalPacks]": "Quando ativado, os pacotes da pasta local de Mods aparecem na lista pendente.",
+  "Options.OPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowCameraHeight]": "Mostrar altura atual da câmara",
+  "Options.OPTION_DESCRIPTION[MapTextureReplacer.MapTextureReplacer.Mod.MapTextureReplacerOptions.ShowCameraHeight]": "Quando ativado, apresenta uma pequena janela no canto superior direito com a altura atual da câmara acima do solo."
+}

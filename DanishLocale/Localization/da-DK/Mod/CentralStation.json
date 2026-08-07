@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[CentralStation]": "Centralstation",
+  "Assets.DESCRIPTION[CentralStation]": "En stor central jernbanestation med perroner til flere tog.",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Lounge]": "Udvidelse af venteområde",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Lounge]": "Et ekstra venteområde, der forbedrer passagerernes komfort.",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Platforms]": "Ekstra perroner",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Platforms]": "Ekstra perroner, der øger stationens kapacitet til flere tog."
+}

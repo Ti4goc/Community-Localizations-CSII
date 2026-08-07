@@ -1,0 +1,6 @@
+{
+  "Assets.DESCRIPTION[ExtendedCargoHarbor]": "3 रेल कनेक्शन वाला बड़ा कार्गो बंदरगाह। इसे गोदामों के साथ अपग्रेड किया जा सकता है।",
+  "Assets.DESCRIPTION[ExtendedCargoharborWarehouses]": "गोदाम जो अधिक माल संग्रहीत करने की अनुमति देता है।",
+  "Assets.NAME[ExtendedCargoHarbor]": "विस्तारित कार्गो बंदरगाह",
+  "Assets.NAME[ExtendedCargoharborWarehouses]": "गोदाम विस्तार"
+}

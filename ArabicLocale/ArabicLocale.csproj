@@ -1,0 +1,279 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Library</OutputType>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<Configurations>Debug;Release</Configurations>
+		<LangVersion>12.0</LangVersion>
+
+		<!-- Pasta onde se encontram as DLL do jogo -->
+		<CustomManagedPath>$(ProgramFiles(x86))\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed</CustomManagedPath>
+
+		<!-- Configuração do Paradox Mods -->
+		<PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
+
+		<!--
+			NewVersion:
+			- sem ModId: cria um mod novo;
+			- com ModId: cria uma nova versão do mod existente.
+		-->
+		<ModPublisherCommand>NewVersion</ModPublisherCommand>
+
+		<PDXAccountDataPath>$(USERPROFILE)\Documents\Paradox Interactive\pdx_account.txt</PDXAccountDataPath>
+
+		<!-- Pasta local para testar o mod -->
+		<CSIIUserDataPath>$(USERPROFILE)\AppData\LocalLow\Colossal Order\Cities Skylines II</CSIIUserDataPath>
+		<LocalModPath>$(CSIIUserDataPath)\Mods\ArabicLocale</LocalModPath>
+	</PropertyGroup>
+
+	<!-- Imports da toolchain -->
+	<Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.props" />
+	<Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.targets" />
+
+	<ItemGroup>
+
+		<Reference Include="Colossal.AssetPipeline">
+			<HintPath>$(CustomManagedPath)\Colossal.AssetPipeline.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Colossal.Localization">
+			<HintPath>$(CustomManagedPath)\Colossal.Localization.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Newtonsoft.Json">
+			<HintPath>$(CustomManagedPath)\Newtonsoft.Json.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Game">
+			<HintPath>$(CustomManagedPath)\Game.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Colossal.Core">
+			<HintPath>$(CustomManagedPath)\Colossal.Core.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Colossal.PSI.Common">
+			<HintPath>$(CustomManagedPath)\Colossal.PSI.Common.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Colossal.Logging">
+			<HintPath>$(CustomManagedPath)\Colossal.Logging.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Colossal.IO.AssetDatabase">
+			<HintPath>$(CustomManagedPath)\Colossal.IO.AssetDatabase.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="UnityEngine.CoreModule">
+			<HintPath>$(CustomManagedPath)\UnityEngine.CoreModule.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Unity.Burst">
+			<HintPath>$(CustomManagedPath)\Unity.Burst.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Unity.Collections">
+			<HintPath>$(CustomManagedPath)\Unity.Collections.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Unity.Entities">
+			<HintPath>$(CustomManagedPath)\Unity.Entities.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Include="Unity.Mathematics">
+			<HintPath>$(CustomManagedPath)\Unity.Mathematics.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+
+	</ItemGroup>
+
+	<ItemGroup>
+
+		<Reference Update="System">
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Update="System.Core">
+			<Private>false</Private>
+		</Reference>
+
+		<Reference Update="System.Data">
+			<Private>false</Private>
+		</Reference>
+
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="$(ModPropsFile)" Link="Properties\Mod.props" />
+		<None Include="$(ModTargetsFile)" Link="Properties\Mod.targets" />
+	</ItemGroup>
+
+	<!--
+		Atualiza a descrição e o changelog no XML de publicação.
+		Igual ao funcionamento dos teus outros mods.
+	-->
+	<Target
+		Name="SetupPublishAttributes"
+		BeforeTargets="BeforeBuild"
+		Condition="'$(DesignTimeBuild)' != 'true'">
+
+		<XmlPoke
+			XmlInputPath="$(MSBuildProjectDirectory)\$(PublishConfigurationPath)"
+			Value="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\LongDescription.md'))"
+			Query="/Publish/LongDescription" />
+
+		<XmlPoke
+			XmlInputPath="$(MSBuildProjectDirectory)\$(PublishConfigurationPath)"
+			Value="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\ChangeLog.md'))"
+			Query="/Publish/ChangeLog" />
+
+		<Message
+			Text="PublishConfiguration.xml atualizado."
+			Importance="high" />
+
+	</Target>
+
+	<!--
+		Ficheiros que entram sempre no output Debug/Release
+		e, consequentemente, no pacote publicado.
+	-->
+	<ItemGroup>
+
+		<None
+			Include="Localization\**\*.json"
+			Exclude="Localization\**\*.backup.json">
+
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+
+		<None Update="i18n.json">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+
+		<None Update="ar-SA.loc">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+
+		<None Update="ar-SA.loc.cid">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+
+		<None Update="ar.jpg">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+
+	</ItemGroup>
+
+	<!--
+		Remove apenas os conteúdos que podem ficar obsoletos.
+		Não apaga DLL, bin, obj nem a pasta inteira.
+	-->
+	<Target
+		Name="RemoveStaleGeneratedContent"
+		BeforeTargets="BeforeBuild"
+		Condition="'$(DesignTimeBuild)' != 'true'">
+
+		<Delete
+			Files="$(TargetDir)ArabicLocale.mjs"
+			Condition="Exists('$(TargetDir)ArabicLocale.mjs')" />
+
+		<RemoveDir
+			Directories="$(TargetDir)Localization"
+			Condition="Exists('$(TargetDir)Localization')" />
+
+	</Target>
+
+	<!--
+		Compila a UI diretamente para a mesma pasta
+		que será enviada pelo publisher.
+	-->
+	<Target
+		Name="BuildUiModule"
+		AfterTargets="Build"
+		Condition="'$(DesignTimeBuild)' != 'true'">
+
+		<Message
+			Text="A compilar ArabicLocale.mjs para $(TargetDir)..."
+			Importance="high" />
+
+		<Exec
+			Command="npm run build"
+			WorkingDirectory="$(MSBuildProjectDirectory)\UI"
+			EnvironmentVariables="CSII_UI_OUTPUT=$(TargetDir)" />
+
+		<Error
+			Condition="!Exists('$(TargetDir)ArabicLocale.dll')"
+			Text="ArabicLocale.dll não foi encontrado em $(TargetDir)." />
+
+		<Error
+			Condition="!Exists('$(TargetDir)ArabicLocale.mjs')"
+			Text="ArabicLocale.mjs não foi gerado em $(TargetDir)." />
+
+		<Message
+			Text="UI compilada: $(TargetDir)ArabicLocale.mjs"
+			Importance="high" />
+
+	</Target>
+
+	<!--
+		Copia o pacote completo para Mods\ArabicLocale,
+		permitindo testar exatamente os ficheiros compilados.
+	-->
+	<Target
+		Name="InstallLocalMod"
+		AfterTargets="BuildUiModule"
+		Condition="'$(DesignTimeBuild)' != 'true'">
+
+		<MakeDir Directories="$(LocalModPath)" />
+
+		<ItemGroup>
+
+			<!-- Binários, MJS e ficheiros colocados no output -->
+			<OutputModFiles Include="$(TargetDir)**\*" />
+
+			<!-- Garante as traduções atuais diretamente da fonte -->
+			<CurrentLocalizationFiles
+				Include="$(MSBuildProjectDirectory)\Localization\**\*.json"
+				Exclude="$(MSBuildProjectDirectory)\Localization\**\*.backup.json" />
+
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\i18n.json" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\ar-SA.loc" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\ar-SA.loc.cid" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\ar.jpg" />
+
+		</ItemGroup>
+
+		<Copy
+			SourceFiles="@(OutputModFiles)"
+			DestinationFiles="@(OutputModFiles->'$(LocalModPath)\%(RecursiveDir)%(Filename)%(Extension)')"
+			SkipUnchangedFiles="false" />
+
+		<Copy
+			SourceFiles="@(CurrentLocalizationFiles)"
+			DestinationFiles="@(CurrentLocalizationFiles->'$(LocalModPath)\Localization\%(RecursiveDir)%(Filename)%(Extension)')"
+			SkipUnchangedFiles="false" />
+
+		<Copy
+			SourceFiles="@(CurrentRootFiles)"
+			DestinationFiles="@(CurrentRootFiles->'$(LocalModPath)\%(Filename)%(Extension)')"
+			SkipUnchangedFiles="false" />
+
+		<Message
+			Text="Mod instalado localmente em: $(LocalModPath)"
+			Importance="high" />
+
+	</Target>
+
+</Project>

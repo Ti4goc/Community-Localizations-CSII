@@ -1,0 +1,23 @@
+{
+  "Options.SECTION[CustomizeIt.CustomizeIt.Mod]": "Custom Tourism",
+  "Options.TAB[CustomizeIt.CustomizeIt.Mod.Tourism]": "Turismo",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Tourism Settings]": "Definições de turismo",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Arrival Distribution]": "Distribuição de chegadas",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Reset]": "Repor",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Objetivo de turistas",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Define o objetivo de número de turistas para a tua cidade.\n**0 = desativado** (usa a fórmula original do jogo).\nValores mais altos permitem mais turistas. O limite original é cerca de 2100. Intervalo: 0-60.000.\n\n**Nota:** Objetivos acima de 20.000 podem afetar o desempenho do jogo dependendo do teu computador.\nOs turistas também precisam de bom acesso à tua cidade — certifica-te de que tens ligações externas por estrada, comboio, avião ou barco, caso contrário os turistas não conseguirão chegar.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Velocidade de geração",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Quão rapidamente o mod adiciona ou remove turistas em cada ciclo para atingir o objetivo.\nValores mais baixos são mais suaves; valores mais altos fecham grandes diferenças mais depressa, mas podem causar pequenos engasgamentos.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Chegadas por estrada",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Quota relativa de turistas que chegam por estrada. Os valores são relativos — apenas a proporção entre modos importa.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Chegadas por comboio",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Quota relativa de turistas que chegam de comboio. Requer uma linha de comboio de passageiros que toque numa ligação exterior ferroviária.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Chegadas por avião",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Quota relativa de turistas que chegam por avião. Requer uma rota aérea de passageiros entre o teu aeroporto e uma ligação exterior aérea.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Chegadas por navio",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Quota relativa de turistas que chegam por navio. Requer uma linha de ferry de passageiros que toque numa ligação exterior marítima.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Repor predefinições",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Repõe o objetivo de turistas para 0 (desativado). Reativa a geração de turistas original do jogo.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Enviar todos os turistas para casa",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Marca todos os turistas na cidade como em saída. Usa isto se tiveres turistas sobrantes de uma versão anterior do mod que não saem por si mesmos.\n\n**Atenção:** se tiveres muitos turistas, espera alguma lentidão enquanto todos saem. Guarda o jogo primeiro, por precaução.\n\nAfeta todos, não apenas os turistas gerados pelo mod. O jogo original voltará a gerar os seus próprios turistas depois se o objetivo for 0."
+}

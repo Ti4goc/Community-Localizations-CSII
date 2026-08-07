@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[AllAboard.AllAboard.AllAboard]": "All Aboard!",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.TrainMaxDwellDelaySlider]": "Penundaan berhenti maksimum kereta (menit dalam game)",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.TrainMaxDwellDelaySlider]": "Waktu maksimum yang diizinkan (dalam menit game) bagi sebuah kereta (metro, trem ringan) untuk tetap berhenti melebihi jadwal keberangkatan yang direncanakan.",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.BusMaxDwellDelaySlider]": "Penundaan berhenti maksimum bus (menit dalam game)",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.BusMaxDwellDelaySlider]": "Waktu maksimum yang diizinkan (dalam menit game) bagi sebuah bus untuk tetap berhenti melebihi jadwal keberangkatan yang direncanakan.",
+  "Options.OPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.ApplyButton]": "Terapkan",
+  "Options.OPTION_DESCRIPTION[AllAboard.AllAboard.AllAboard.AllAboardSettings.ApplyButton]": "Terapkan pengaturan"
+}

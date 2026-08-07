@@ -1,0 +1,29 @@
+﻿{
+  "Assets.NAME[RuralFireStation]": "Quartel dos Bombeiros Rural",
+  "Assets.DESCRIPTION[RuralFireStation]": "Quartel dos bombeiros rural com uma torre de vigia integrada, ideal para uma pequena vila!",
+
+  "Assets.NAME[RuralWelfareOffice]": "Centro de Assistência Social Rural",
+  "Assets.DESCRIPTION[RuralWelfareOffice]": "Um centro de assistência social para pequenas vilas subdesenvolvidas.",
+
+  "Assets.NAME[RuralRecyclingCentre]": "Centro de Reciclagem Rural",
+  "Assets.DESCRIPTION[RuralRecyclingCentre]": "Um centro de reciclagem de tamanho pequeno-médio.",
+
+  "Assets.NAME[RuralPostOffice]": "Correios Rurais",
+  "Assets.DESCRIPTION[RuralPostOffice]": "Pequen correios rurais, ideal para aldeias afastadas.",
+
+  "Assets.NAME[RuralPoliceStation]": "Esquadra da polícia rural",
+  "Assets.DESCRIPTION[RuralPoliceStation]": "Pequena esquadra da polícia rural, perfeita para uma vila pequena.",
+
+  "Assets.NAME[RuralMedicalCentre]": "Centro de Saúde Rural",
+  "Assets.DESCRIPTION[RuralMedicalCentre]": "Um centro de saúde rural, adequado para aldeias afastadas.",
+
+  "Assets.NAME[RuralFireStation_WatchTowerUpgrade]": "Melhoria da torre de vigia",
+  "Assets.DESCRIPTION[RuralFireStation_WatchTowerUpgrade]": "Adiciona uma torre de vigia ao teu quartel dos bombeiros.",
+  "Assets.UPGRADE_NAME[RuralFireStation_WatchTowerUpgrade]": "Melhoria da torre de vigia",
+  "Assets.UPGRADE_DESCRIPTION[RuralFireStation_WatchTowerUpgrade]": "Adiciona uma torre de vigia ao teu quartel dos bombeiros.",
+
+  "Assets.NAME[RuralFireStationHPUpgrade]": "Melhoria do heliporto",
+  "Assets.DESCRIPTION[RuralFireStationHPUpgrade]": "Adiciona um heliporto com um helicóptero.",
+  "Assets.UPGRADE_NAME[RuralFireStationHPUpgrade]": "Melhoria do heliporto",
+  "Assets.UPGRADE_DESCRIPTION[RuralFireStationHPUpgrade]": "Adiciona um heliporto com um helicóptero."
+}

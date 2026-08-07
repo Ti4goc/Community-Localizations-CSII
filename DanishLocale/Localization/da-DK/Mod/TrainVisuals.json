@@ -1,0 +1,9 @@
+{
+  "Options.SECTION[TrainVisuals.TrainVisuals.Mod]": "Train Visuals",
+  "Options.TAB[TrainVisuals.TrainVisuals.Mod.Main]": "Indstillinger",
+  "Options.OPTION[TrainVisuals.TrainVisuals.Mod.Settings.DestinationTypeDropdown]": "Destinationstype",
+  "Options.OPTION_DESCRIPTION[TrainVisuals.TrainVisuals.Mod.Settings.DestinationTypeDropdown]": "Vælg, hvad der skal vises som destination foran togene",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[FinalDestination]": "Slutdestination",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[NextStation]": "Næste station",
+  "Options.TrainVisuals.TrainVisuals.Mod.DESTINATIONTYPE[LineName]": "Linjenavn"
+}

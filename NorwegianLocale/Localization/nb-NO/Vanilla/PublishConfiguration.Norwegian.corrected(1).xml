@@ -1,0 +1,29 @@
+<Publish>
+  <!-- Leave empty for the first publication. After Paradox assigns an ID,
+       insert it here and change ModPublisherCommand to Update in the csproj. -->
+  <ModId Value="" />
+
+  <DisplayName Value="Norwegian Localization" />
+  <ShortDescription Value="Norwegian Bokmål translation for Cities: Skylines II" />
+
+  <!-- Updated automatically from LongDescription.md before every build. -->
+  <LongDescription>Norwegian Bokmål translation for Cities: Skylines II.</LongDescription>
+
+  <!-- Adapt the path only if the project is not stored in C:\Dev\NorwegianLocale. -->
+  <Thumbnail Value="C:\Dev\NorwegianLocale\Properties\Thumbnail.jpg" />
+
+  <Tag Value="Code Mod" />
+  <Tag Value="European" />
+
+  <ModVersion Value="1.0.0" />
+  <GameVersion Value="1.6.*" />
+
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+
+  <!-- Updated automatically from ChangeLog.md before every build. -->
+  <ChangeLog>Initial public release.</ChangeLog>
+
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>

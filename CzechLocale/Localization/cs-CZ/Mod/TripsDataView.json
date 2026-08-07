@@ -1,0 +1,12 @@
+{
+  "Options.SECTION[TripsDataView.TripsDataView.Mod]": "Trips Data View",
+  "Options.TAB[TripsDataView.TripsDataView.Mod.Settings]": "Nastavení",
+  "Options.GROUP[TripsDataView.TripsDataView.Mod.Settings]": "Nastavení",
+  "Options.OPTION[TripsDataView.TripsDataView.Mod.Setting.MultilineText]": "Výstupní složka:\nC:/Users/ti4go/AppData/LocalLow/Colossal Order/Cities Skylines II\\ModsData\\TripsDataView",
+  "Options.OPTION[TripsDataView.TripsDataView.Mod.Setting.numOutputs]": "Počet výstupních souborů, které se mají uchovat",
+  "Options.OPTION[TripsDataView.TripsDataView.Mod.Setting.saveDuringAutoSaves]": "Uložit soubor Trips Data během automatického ukládání",
+  "Options.OPTION_DESCRIPTION[TripsDataView.TripsDataView.Mod.Setting.numOutputs]": "Počet výstupních souborů, které budou uchovány.",
+  "Options.OPTION_DESCRIPTION[TripsDataView.TripsDataView.Mod.Setting.saveDuringAutoSaves]": "Je-li povoleno, dočasný soubor účelu cest bude uložen během automatického ukládání. Tento soubor je nutný pro správné zobrazení grafu účelu cest po restartování hry, ale může zpomalit automatické ukládání ve velkých městech."
+
+
+}

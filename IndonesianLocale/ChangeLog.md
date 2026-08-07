@@ -1,0 +1,1 @@
+Completed Tutorials, Editor, PhotoMode, and the full Glossary, plus asset descriptions and upgrade texts. Localization grew from 13,639 to 16,093 entries.

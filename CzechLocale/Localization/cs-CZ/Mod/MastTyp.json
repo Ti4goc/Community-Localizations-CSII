@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[MastTyp1D-Median]": "Stožár ZIM, střední rameno, Typ1",
+  "Assets.DESCRIPTION[MastTyp1D-Median]": "Stožár ZIM1, kompatibilní s Typ1. Standardní výška ramene: 3 m",
+  "Assets.NAME[MastTyp1D-SingleArm]": "Stožár ZIM, jedno rameno, Typ1",
+  "Assets.DESCRIPTION[MastTyp1D-SingleArm]": "Stožár ZIM1, kompatibilní s Typ1. Standardní výška ramene: 3 m",
+  "Assets.NAME[MastTyp5D-Median1]": "Stožár ZIM, střední rameno, Typ5",
+  "Assets.DESCRIPTION[MastTyp5D-Median1]": "Stožár ZIM1, kompatibilní s Typ5. Výchozí výška ramene: 3 m",
+  "Assets.NAME[MastTyp5D-SingleArm]": "Stožár ZIM, jedno rameno, Typ5",
+  "Assets.DESCRIPTION[MastTyp5D-SingleArm]": "Stožár ZIM1, kompatibilní s Typ5. Výchozí výška ramene: 3 m"
+}

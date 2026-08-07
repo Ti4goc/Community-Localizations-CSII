@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[CentralStation]": "Hlavní nádraží",
+  "Assets.DESCRIPTION[CentralStation]": "Velké centrální železniční nádraží s nástupišti pro více vlaků.",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Lounge]": "Rozšíření čekárny",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Lounge]": "Další čekárna, která zvyšuje pohodlí cestujících.",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Platforms]": "Další nástupiště",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Platforms]": "Další nástupiště, která zvyšují kapacitu stanice pro více vlaků."
+}

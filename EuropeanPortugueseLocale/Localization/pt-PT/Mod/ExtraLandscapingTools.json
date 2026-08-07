@@ -1,0 +1,16 @@
+{
+  "Toolbar.BRUSH_ROTATION": "Rotação do pincel",
+  "Assets.DESCRIPTION[Ore Resource Tool]": "Ferramenta de recurso de minério",
+  "Assets.DESCRIPTION[Oil Resource Tool]": "Ferramenta de recurso de petróleo",
+  "Assets.DESCRIPTION[FertileLand Resource Tool]": "Ferramenta de recurso de terra fértil",
+  "Assets.DESCRIPTION[GroundWater Resource Tool]": "Ferramenta de recurso de água subterrânea",
+  "Options.SECTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT]": "Extra Landscaping Tools",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Repor recursos férteis esgotados",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Repõe os recursos de terreno fértil esgotados em todo o mapa.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Repor recursos de minério esgotados",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Repõe os recursos de minério esgotados em todo o mapa.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Repor recursos de petróleo esgotados",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Repõe os recursos de petróleo esgotados em todo o mapa.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Repor recursos de peixe esgotados",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Repõe os recursos de peixe esgotados em todo o mapa."
+}

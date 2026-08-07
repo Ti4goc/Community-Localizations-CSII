@@ -1,0 +1,10 @@
+{
+  "Options.SECTION[Subdivisions.Subdivisions.Mod]": "Subdivisions",
+  "Options.TAB[Subdivisions.Subdivisions.Mod.Main]": "Principal",
+  "Options.GROUP[Subdivisions.Subdivisions.Mod.About]": "Acerca de",
+  "Options.OPTION[Subdivisions.Subdivisions.Mod.Setting.Version]": "Versão",
+  "Options.OPTION_DESCRIPTION[Subdivisions.Subdivisions.Mod.Setting.Version]": "Versão do mod.",
+  "Options.OPTION[Subdivisions.Subdivisions.Mod.Settings.Version]": "Versão",
+  "Options.OPTION_DESCRIPTION[Subdivisions.Subdivisions.Mod.Settings.Version]": "Versão do mod.",
+  "Subdivisions.TOOLTIP_TOGGLE": "Subdivisions — desenha estradas para delimitar um bairro"
+}

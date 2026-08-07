@@ -1,0 +1,11 @@
+{
+  "Options.SECTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod]": "Ledbussar",
+  "Options.TAB[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.Main]": "Allmänt",
+  "Options.GROUP[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.Diagnostics]": "Diagnostik",
+  "Options.GROUP[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.PreRemoval]": "Städning innan modden tas bort",
+  "Options.OPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.DiagnosticLogging]": "Diagnostikloggning",
+  "Options.OPTION_DESCRIPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.DiagnosticLogging]": "Skriver detaljerade diagnostikloggar till utvecklarloggen (TINB.ArticulatedBuses.log). Inaktiverat som standard; aktivera för att hjälpa till att diagnostisera ett problem eller rapportera ett fel.",
+  "Options.OPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Ta bort alla ledbussar",
+  "Options.OPTION_DESCRIPTION[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Använd detta alternativ om du tänker ta bort modden: tar bort alla ledbussar (drag och släp) från staden, så att du kan spara ett rent tillstånd först. Sparade filer fungerar bra utan modden ändå — detta är bara en säkerhetsåtgärd för att vara 100 % säker. Transportlinjer och depåer behålls och kommer att skicka ut vanliga bussar igen. Kan även användas för att städa upp en befintlig sparad fil när som helst.",
+  "Options.WARNING[TINB.ArticulatedBuses.TINB.ArticulatedBuses.Mod.ArticulatedBusSettings.RemoveAllArticulatedBuses]": "Ta bort ALLA ledbussar från staden? Transportlinjer och depåer behålls."
+}

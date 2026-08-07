@@ -1,0 +1,66 @@
+{
+  "Options.SECTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod]": "Auto District Name Stations",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.mainSection]": "Auto District Name Stations – Beállítások",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.transportSection]": "Közlekedési állomások beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.deathscareSection]": "Temetkezési szolgáltatások beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.hospitalSection]": "Kórházak beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.parkSection]": "Parkok beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.policeSection]": "Rendőrőrsök beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.schoolSection]": "Iskolák beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.shelterSection]": "Menedékek beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.firestationSection]": "Tűzoltóságok beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.garbageSection]": "Hulladékgazdálkodási létesítmények beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.postSection]": "Postai szolgáltatások beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.parkingSection]": "Parkolólétesítmények beállításai",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.applyToAll]": "Mod műveletei",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationFormat]": "Épületnevek formátuma",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationFormat]": "A formátumot a %AppData%\\..\\LocalLow\\Colossal Order\\Cities Skylines II\\AutoDistrictNameStations.coc konfigurációs fájlban is módosíthatja, a {bairro} (kerület) mindig szükséges",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowUnique]": "Emblematikus épületek engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowUnique]": "Lehetőség az emblematikus épületek nevének módosítására a kerület vagy az utca alapján",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowStreetnaming]": "Utcanév alapú elnevezés engedélyezése kerület nélkül",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowStreetnaming]": "Lehetőség az épületek nevének módosítására az utcanév alapján, amikor nincs kerület",
+
+  "Options.OPTION[Enable]": "Engedélyezés",
+  "Options.OPTION[ApplyLabel]": "Kerület vagy utca",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeStations]": "Állomások nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationsApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeDeathsCare]": "Temetkezési szolgáltatási létesítmények nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.deathsCareApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeHospital]": "Kórházak nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.hospitalApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePark]": "Parkok nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.parkApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePolice]": "Rendőrőrsök nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.policeApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeSchool]": "Iskolák nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.schoolApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeShelter]": "Menedékek nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.shelterApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeFirestation]": "Tűzoltóságok nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.firestationApplayTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeGarbage]": "Hulladékgazdálkodási létesítmények nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.garbageApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePost]": "Postai létesítmények nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.postApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeParking]": "Parkolólétesítmények nevének módosításának engedélyezése",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.parkingApplyTo]": "Válassza ki a névadás viselkedését",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "Címkék alkalmazása a korábbi épületekre",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "Ez a folyamat átnevezi az összes meglévő épületet.",
+
+  "Options.WARNING[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "FIGYELMEZTETÉS: Ez a művelet elindítja a már elhelyezett állomások és épületek átnevezési folyamatát. Ha korábban már használta ezt a modot, előfordulhat, hogy problémák lesznek egyes állomások nevével. A folytatás előtt ajánlott biztonsági másolatot készíteni a városáról, és a gombra a játék újraindítása után kattintani. \n\n\nFigyelem, ezt a gombot a játékban kell aktiválni, és lehetséges, hogy újra kell indítania a játékot az újbóli használatához. Nagy városok esetén az összes épület feldolgozása néhány másodpercig eltarthat."
+}

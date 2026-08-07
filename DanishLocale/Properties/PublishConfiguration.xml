@@ -1,0 +1,22 @@
+<Publish>
+  <ModId Value="" />
+  <DisplayName Value="Danish Localization" />
+  <ShortDescription Value="Danish (Denmark) community translation" />
+  <LongDescription># Danish Localization for Cities: Skylines II
+
+Community translation for **Danish (Denmark)**. Translation files are managed through the Community Localizations CSII project on Crowdin.
+
+## Status
+
+Initial project scaffold. Translation is not yet complete.
+
+## Requirement
+
+Requires **I18NEverywhere**.</LongDescription>
+  <Tag Value="Code Mod" />
+  <ModVersion Value="0.1.0" />
+  <GameVersion Value="1.6.*" />
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>
