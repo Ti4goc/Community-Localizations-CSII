@@ -1,0 +1,66 @@
+{
+  "Options.SECTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod]": "Auto District Name Stations",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.mainSection]": "Auto District Name Stations - Instellingen",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.transportSection]": "Instellingen voor vervoersstations",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.deathscareSection]": "Instellingen voor uitvaartdiensten",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.hospitalSection]": "Instellingen voor ziekenhuizen",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.parkSection]": "Instellingen voor parken",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.policeSection]": "Instellingen voor politiebureaus",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.schoolSection]": "Instellingen voor scholen",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.shelterSection]": "Instellingen voor schuilplaatsen",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.firestationSection]": "Instellingen voor brandweerkazernes",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.garbageSection]": "Instellingen voor afvalbeheerfaciliteiten",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.postSection]": "Instellingen voor postdiensten",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.parkingSection]": "Instellingen voor parkeervoorzieningen",
+  "Options.GROUP[AutoDistrictNameStations.AutoDistrictNameStations.Mod.applyToAll]": "Mod-acties",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationFormat]": "Naamformaat van gebouwen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationFormat]": "Je kunt het formaat ook wijzigen in het configuratiebestand %AppData%\\..\\LocalLow\\Colossal Order\\Cities Skylines II\\AutoDistrictNameStations.coc, {bairro} is altijd verplicht",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowUnique]": "Iconische gebouwen toestaan",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowUnique]": "Optie om de naam van iconische gebouwen te wijzigen op basis van de wijk of de straat",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowStreetnaming]": "Straatnaamgeving zonder wijk toestaan",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.allowStreetnaming]": "Optie om de naam van gebouwen te wijzigen op basis van de straatnaam wanneer er geen wijk bestaat",
+
+  "Options.OPTION[Enable]": "Inschakelen",
+  "Options.OPTION[ApplyLabel]": "Wijk of straat",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeStations]": "Naamwijziging van stations inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.stationsApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeDeathsCare]": "Naamwijziging van uitvaartfaciliteiten inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.deathsCareApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeHospital]": "Naamwijziging van ziekenhuizen inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.hospitalApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePark]": "Naamwijziging van parken inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.parkApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePolice]": "Naamwijziging van politiebureaus inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.policeApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeSchool]": "Naamwijziging van scholen inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.schoolApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeShelter]": "Naamwijziging van schuilplaatsen inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.shelterApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeFirestation]": "Naamwijziging van brandweerkazernes inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.firestationApplayTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeGarbage]": "Naamwijziging van afvalbeheerfaciliteiten inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.garbageApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changePost]": "Naamwijziging van postfaciliteiten inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.postApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.changeParking]": "Naamwijziging van parkeervoorzieningen inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.parkingApplyTo]": "Kies het gedrag voor het toewijzen van namen",
+
+  "Options.OPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "Labels toepassen op bestaande gebouwen",
+  "Options.OPTION_DESCRIPTION[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "Dit proces zal de naam van alle bestaande gebouwen wijzigen.",
+
+  "Options.WARNING[AutoDistrictNameStations.AutoDistrictNameStations.Mod.ModOptions.dummyBool]": "WAARSCHUWING: Deze actie start het proces om de namen van reeds geplaatste stations en gebouwen te wijzigen. Als je deze mod al eerder hebt gebruikt, kan er een probleem zijn met de naam van sommige stations. Voordat je doorgaat, wordt aangeraden een back-up van je stad te maken en na het herstarten van het spel op de knop te klikken. \n\n\nLet op: deze knop moet in het spel worden geactiveerd en het is mogelijk dat je het spel opnieuw moet starten om hem opnieuw te gebruiken. Bij grote steden kan het enkele seconden duren om alle gebouwen te verwerken."
+}

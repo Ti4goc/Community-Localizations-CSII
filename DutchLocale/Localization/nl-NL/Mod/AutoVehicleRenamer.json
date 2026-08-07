@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod]": "Auto Vehicle Renamer",
+  "Options.TAB[AutoVehicleRenamer.AutoVehicleRenamer.Mod.Main]": "Algemeen",
+  "Options.GROUP[AutoVehicleRenamer.AutoVehicleRenamer.Mod.General]": "Algemeen",
+  "Options.GROUP[AutoVehicleRenamer.AutoVehicleRenamer.Mod.Actions]": "Acties",
+  "Options.OPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.enableDefault]": "Naam van voertuigen van gebouwen met standaardnamen wijzigen?",
+  "Options.OPTION_DESCRIPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.enableDefault]": "Standaard krijgen voertuigen van gebouwen met standaardnamen zoals \"Bushalte\" of \"Spoorwegdepot\" geen aangepaste naam. Schakel deze optie in om de naam van voertuigen van gebouwen met standaardnamen te kunnen wijzigen.",
+  "Options.OPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.separator]": "Kies een scheidingsteken",
+  "Options.OPTION_DESCRIPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.separator]": "Voer de tekens in die je wilt gebruiken als scheidingsteken tussen de naam van het voertuig en de naam van herkomst. Het gebruik van emoji's of andere niet-ondersteunde tekens kan storingen in het spel veroorzaken. Sla voor de zekerheid eerst op, wijzig handmatig de naam van een voertuig, laat de simulatie enkele seconden lopen, sla opnieuw op in een apart bestand, sluit het spel af, herstart het spel, laad het opgeslagen bestand, hervat de simulatie, en als dit geen storingen veroorzaakt, is alles in orde.",
+  "Options.OPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.textFormat]": "Kies een tekstformaat",
+  "Options.OPTION_DESCRIPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.textFormat]": "Selecteer een van de tekstformaten om te gebruiken in het naamwijzigingsscript.",
+  "Options.AutoVehicleRenamer.AutoVehicleRenamer.Mod.TEXTFORMATENUM[Value1]": "{vehicle} {separator} {building}",
+  "Options.AutoVehicleRenamer.AutoVehicleRenamer.Mod.TEXTFORMATENUM[Value2]": "{building} {separator} {vehicle}",
+  "Options.OPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.restoreDefaults]": "Standaardwaarden herstellen",
+  "Options.OPTION_DESCRIPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.restoreDefaults]": "Schakelt het wijzigen van namen van voertuigen van gebouwen met standaardnamen uit, stelt het scheidingsteken in op \"•\" en stelt het formaat in op \"{vehicle} {separator} {building}\".",
+  "Options.WARNING[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.restoreDefaults]": "Weet je zeker dat je de standaardwaarden voor 'Auto Vehicle Renamer' wilt herstellen?",
+  "Options.OPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.enableVerbose]": "Uitgebreide logboekregistratie inschakelen",
+  "Options.OPTION_DESCRIPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.enableVerbose]": "Alleen inschakelen voor probleemoplossing. Niet aanbevolen tijdens het spelen.",
+  "Options.OPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.openLogFile]": "Logbestand openen",
+  "Options.OPTION_DESCRIPTION[AutoVehicleRenamer.AutoVehicleRenamer.Mod.AutoVehicleRenamerSetting.openLogFile]": "Opent het logbestand in de standaard tekst-/logboekviewer van je apparaat. Niet aanbevolen tijdens cloudstreaming."
+}

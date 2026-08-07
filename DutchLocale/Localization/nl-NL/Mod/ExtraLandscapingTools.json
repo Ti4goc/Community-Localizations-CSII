@@ -1,0 +1,16 @@
+{
+  "Toolbar.BRUSH_ROTATION": "Rotatie van kwast",
+  "Assets.DESCRIPTION[Ore Resource Tool]": "Ertsbron-tool",
+  "Assets.DESCRIPTION[Oil Resource Tool]": "Oliebron-tool",
+  "Assets.DESCRIPTION[FertileLand Resource Tool]": "Vruchtbare-grondbron-tool",
+  "Assets.DESCRIPTION[GroundWater Resource Tool]": "Grondwaterbron-tool",
+  "Options.SECTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT]": "Extra Landscaping Tools",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Uitgeputte vruchtbare bronnen herstellen",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Herstelt de uitgeputte vruchtbare-grondbronnen op de hele kaart.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Uitgeputte ertsbronnen herstellen",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Herstelt de uitgeputte ertsbronnen op de hele kaart.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Uitgeputte oliebronnen herstellen",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Herstelt de uitgeputte oliebronnen op de hele kaart.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Uitgeputte visbronnen herstellen",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Herstelt de uitgeputte visbronnen op de hele kaart."
+}

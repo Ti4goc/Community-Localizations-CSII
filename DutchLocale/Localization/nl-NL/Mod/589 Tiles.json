@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Geen extra gebieden",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Behoudt het standaardgedrag van het spel en voegt geen extra gebiedsontgrendelingen toe.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Alle gebieden ontgrendelen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Ontgrendelt automatisch en meteen alle gebieden van de kaart wanneer je een nieuwe stad begint (of een bestaande laadt).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Extra gebieden bij de start geven",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Voegt extra gebieden toe die meteen beschikbaar zijn wanneer je een nieuwe stad begint (de mijlpalen blijven daarbovenop hun normale gebieden geven).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Extra gebieden bij de laatste mijlpaal geven",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Voegt de extra gebieden toe aan de laatste mijlpaal van het spel.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Extra gebieden verdelen over de mijlpalen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Verdeelt de extra gebieden over alle normale mijlpalen van het spel, in verhouding tot de gebruikelijke hoeveelheid van elke mijlpaal.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Startgebieden handmatig kiezen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Als je dit inschakelt, wordt er geen enkel startgebied automatisch ontgrendeld wanneer je een nieuwe stad begint. In plaats daarvan kun je je eigen startgebieden kiezen (de eerste negen zijn gratis).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Vermenigvuldiger voor onderhoud van gebieden",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "De standaard onderhoudskosten van de gebieden worden met dit percentage vermenigvuldigd. Stel in op nul om onderhoud volledig uit te schakelen.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Instellingen herstellen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Herstelt alle instellingen van de mod 529 Tiles naar de standaardwaarden.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Alle instellingen van 529 Tiles terugzetten naar standaard? Deze actie kan niet ongedaan worden gemaakt.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Alle gebieden opnieuw vergrendelen",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Vergrendelt alle ontgrendelde gebieden opnieuw; je kunt ze meteen weer kopen tot aan de limiet die je al had bereikt."
+}

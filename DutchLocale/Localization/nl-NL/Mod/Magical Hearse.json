@@ -1,0 +1,5 @@
+{
+  "Options.SECTION[MagicalHearse.MagicalHearse.Mod]": "Magical Hearse",
+  "Options.OPTION[MagicalHearse.MagicalHearse.Mod.Setting.EnableMagicalHearse]": "Magical Hearse inschakelen",
+  "Options.OPTION_DESCRIPTION[MagicalHearse.MagicalHearse.Mod.Setting.EnableMagicalHearse]": "Schakelt Magical Hearse in. Overleden inwoners verdwijnen automatisch."
+}

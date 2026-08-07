@@ -1,0 +1,13 @@
+{
+  "Options.SECTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod]": "Advanced Road Tools",
+  "Options.TAB[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Main]": "Algemeen",
+  "Options.GROUP[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Zone Controller Tool]": "Opties voor zonecontrolegereedschap",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveZonedCells]": "Verwijderen van gezoneerde cellen voorkomen",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveZonedCells]": "Voorkomt dat gezoneerde cellen worden vervangen tijdens de voorvertoning en instelfase van het zonecontrolegereedschap.\nSchakel deze optie in als je last hebt van het verlies van je zoneconfiguratie bij het gebruik van het gereedschap.\nStandaard: waar",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveOccupiedCells]": "Verwijderen van bezette cellen voorkomen",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.RemoveOccupiedCells]": "Voorkomt dat bezette cellen worden vervangen tijdens de voorvertoning en instelfase van het zonecontrolegereedschap.\nSchakel deze optie in als je merkt dat gebouwen leeg komen te staan en/of worden verlaten bij het gebruik van het gereedschap.\nStandaard: waar",
+  "Options.OPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.InvertZoning]": "Muisknop voor zones omkeren",
+  "Options.OPTION_DESCRIPTION[AdvancedRoadTools.AdvancedRoadTools.Core.AdvancedRoadToolsMod.Setting.InvertZoning]": "Keert de huidige zoneconfiguratie om met een muisactie.",
+  "Assets.NAME[Zone Controller Tool]": "Zonecontrolegereedschap",
+  "Assets.DESCRIPTION[Zone Controller Tool]": "Gereedschap voor zonecontrole langs een weg.\nKies of zones aan beide kanten, alleen links of rechts, of helemaal niet zijn toegestaan voor die weg.\nStandaard keert een rechtermuisklik de zoneconfiguratie om."
+}

@@ -1,0 +1,67 @@
+<Publish>
+  <!-- Id must be set in order to update existed mod. it is not required for publishing mod for the first time -->
+  <ModId Value="153039" />
+  <!-- Name of the mod to display to players -->
+  <DisplayName Value="Dutch Localization" />
+  <!-- Short description of the mod -->
+  <ShortDescription Value="Dutch (Netherlands) translation" />
+  <!-- Long description of the mod. Single line or multi line. Supports minimal markdown subset -->
+  <LongDescription># Dutch Localization Mod for Cities: Skylines II
+A Dutch (nl-NL) translation for Cities: Skylines II, adapted with clear terminology for Dutch players.
+
+## Translation Progress
+This is the first release. The main elements of the base game are already translated, and the overall translation is currently at **99%**. DLC region packs and other content packs are not yet translated, but support for them is planned for an upcoming update.
+
+## A Note from the Creator
+I am not a native Dutch speaker, and I don't even speak Dutch myself. This mod comes from a wish to see Cities: Skylines II translated for as many players as possible, in as many languages as possible. Translations are contributed and reviewed by the community on [Crowdin](https://crowdin.com/project/community-localizations-csii) for free. You can also contact me directly on Discord at **Ti4goc#0001**.
+
+## Requirements
+You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
+
+## Compatibility Warning
+Do not enable this mod together with another custom language localization mod (for example, a Portuguese, Thai, or other non-built-in language locale mod) at the same time. The game crashes on startup when two such locale mods are active together, because they conflict internally. Only one custom language locale mod can be active at a time.
+
+## Features
+* Dutch translation without changing the game's visuals or gameplay
+* Mods translated automatically via I18NEverywhere
+* Consistent glossary throughout — from base game to mods
+* Additional translations maintained on [Crowdin](https://crowdin.com/project/community-localizations-csii)
+* Frequent updates
+
+## DLC Support
+DLC region packs and content packs (Leisure Venues, Mediterranean Heritage, Urban Promenades, Bridges and Ports, and more) are not yet translated, but support is planned for a future update.
+
+## Source
+Source code available on [GitHub](https://github.com/Ti4goc/DutchLocalization).</LongDescription>
+  <!-- Thumbnail -->
+  <Thumbnail Value="C:\Dev\DutchLocale\Properties\Thumbnail.jpg" />
+  <!-- Screenshot, can be set multiple times -->
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\1.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\2.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\3.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\4.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\5.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\6.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\7.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\8.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\9.jpg" />
+  <Screenshot Value="C:\Dev\DutchLocale\Properties\10.jpg" />
+  <!-- Tag, can be set multiple times -->
+  <Tag Value="Code Mod" />
+  <Tag Value="European" />
+  <!-- Link to the forum post where the mod can be discussed -->
+  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/dutch-localization.1936570/" />
+  <!-- Version of the mod -->
+  <ModVersion Value="1.1.0" />
+  <!-- Recommended version of the base game to use the mod -->
+  <GameVersion Value="1.6.*" />
+  <!-- Dependency for the mod, can be set multiple times -->
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
+  <ChangeLog>Change Thumbnail + add strings</ChangeLog>
+  <!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/DutchLocalization" />
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <!-- Content folder where the mod files are located -->
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>

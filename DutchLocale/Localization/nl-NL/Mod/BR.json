@@ -1,0 +1,19 @@
+{
+  "Assets.NAME[BR422VRREngineCar01]": "S-Bahn VRR Groen (1x4 rijtuig - 600)",
+  "Assets.NAME[BR422VRREngineCar02]": "S-Bahn VRR Groen (2x4 rijtuig - 1.200)",
+  "Assets.NAME[BR422VRREngineCar03]": "S-Bahn VRR Rood (1x4 rijtuig - 600)",
+  "Assets.NAME[BR422VRREngineCar04]": "S-Bahn VRR Rood (2x4 rijtuig - 1.200)",
+  "Assets.NAME[BR422VRREngineCar05]": "S-Bahn VRR Mix (2x4 rijtuig - 1.200)",
+  "Assets.NAME[BR422VRR_Prop01]": "BR422 VRR Groene Trein-Prop",
+  "Assets.DESCRIPTION[BR422VRR_Prop01]": "De DB BR422 van de S-Bahn Rhein-Ruhr, gebouwd door Bombardier en Alstom, is een elektrische treinstel dat door Deutsche Bahn wordt geëxploiteerd en veelvuldig wordt ingezet op het dichte S-Bahn-netwerk van de Ruhrregio in Duitsland. Met zijn S-Bahn Rhein-Ruhr VRR-livrei is deze trein een vertrouwd beeld geworden op de passagiersroutes tussen grote steden als Dortmund, Essen, Duisburg en Düsseldorf.\n\nDit voertuig heeft een maximumsnelheid van 140 km/u en biedt plaats aan maximaal 600 personen per trein.",
+  "Assets.NAME[BR422VRR_Prop02]": "BR422 VRR Rode Trein-Prop",
+  "Assets.DESCRIPTION[BR422VRR_Prop02]": "De DB BR422 van de S-Bahn Rhein-Ruhr, gebouwd door Bombardier en Alstom, is een elektrische treinstel dat door Deutsche Bahn wordt geëxploiteerd en veelvuldig wordt ingezet op het dichte S-Bahn-netwerk van de Ruhrregio in Duitsland. Met zijn VRR S-Bahn Rhein-Ruhr-livrei is deze trein een vertrouwd beeld geworden op de passagiersroutes tussen grote steden als Dortmund, Essen, Duisburg en Düsseldorf.\n\nDit voertuig heeft een maximumsnelheid van 140 km/u en biedt plaats aan maximaal 600 personen per trein.",
+  "Assets.NAME[BR422VRRFakeEngineMiddleCar01]": "BR422VRRFakeEngineMiddleCar01",
+  "Assets.DESCRIPTION[BR422VRRFakeEngineMiddleCar01]": "Deze locomotiefrijtuig-prefab bootst een passagiersrijtuig na. Wordt gebruikt in de Gemengde Treinsamenstelling.",
+  "Assets.NAME[BR422VRRFakeEngineMiddleCar02]": "BR422VRRFakeEngineMiddleCar02",
+  "Assets.DESCRIPTION[BR422VRRFakeEngineMiddleCar02]": "Deze locomotiefrijtuig-prefab bootst een passagiersrijtuig na. Wordt gebruikt in de gemengde treinsamenstelling.",
+  "Assets.NAME[BR422VRRPantoCar01]": "BR422VRRPantoCar01",
+  "Assets.NAME[BR422VRRPantoCar02]": "BR422VRRPantoCar02",
+  "Assets.NAME[BR422VRRPassengerCar01]": "BR422VRRPassengerCar01",
+  "Assets.NAME[BR422VRRPassengerCar02]": "BR422VRRPassengerCar02"
+}

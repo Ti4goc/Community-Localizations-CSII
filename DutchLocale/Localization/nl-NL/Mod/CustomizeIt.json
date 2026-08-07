@@ -1,0 +1,23 @@
+{
+  "Options.SECTION[CustomizeIt.CustomizeIt.Mod]": "Custom Tourism",
+  "Options.TAB[CustomizeIt.CustomizeIt.Mod.Tourism]": "Toerisme",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Tourism Settings]": "Toerisme-instellingen",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Arrival Distribution]": "Verdeling van aankomsten",
+  "Options.GROUP[CustomizeIt.CustomizeIt.Mod.Reset]": "Herstellen",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Streefaantal toeristen",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TargetTouristCount]": "Stelt het streefaantal toeristen voor je stad in.\n**0 = uitgeschakeld** (gebruikt de oorspronkelijke formule van het spel).\nHogere waarden staan meer toeristen toe. De oorspronkelijke limiet ligt rond 2100. Bereik: 0-60.000.\n\n**Let op:** streefwaarden boven 20.000 kunnen de prestaties van het spel beïnvloeden, afhankelijk van je computer.\nToeristen hebben ook goede toegang tot je stad nodig — zorg voor externe verbindingen via weg, spoor, lucht of water, anders kunnen toeristen niet aankomen.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Snelheid van generatie",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.Aggressiveness]": "Hoe snel de mod in elke cyclus toeristen toevoegt of verwijdert om het streefaantal te bereiken.\nLagere waarden zijn geleidelijker; hogere waarden dichten grote verschillen sneller, maar kunnen kleine haperingen veroorzaken.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Aankomsten via de weg",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.RoadWeight]": "Relatief aandeel toeristen dat via de weg aankomt. De waarden zijn relatief — alleen de verhouding tussen de modaliteiten telt.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Aankomsten per trein",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.TrainWeight]": "Relatief aandeel toeristen dat per trein aankomt. Vereist een passagierstreinlijn die een externe spoorverbinding aandoet.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Aankomsten per vliegtuig",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.AirWeight]": "Relatief aandeel toeristen dat per vliegtuig aankomt. Vereist een passagiersluchtroute tussen je vliegveld en een externe luchtverbinding.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Aankomsten per schip",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ShipWeight]": "Relatief aandeel toeristen dat per schip aankomt. Vereist een passagiersveerlijn die een externe waterverbinding aandoet.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Standaardwaarden herstellen",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.ResetTourism]": "Herstelt het streefaantal toeristen naar 0 (uitgeschakeld). Activeert de oorspronkelijke toeristengeneratie van het spel opnieuw.",
+  "Options.OPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Alle toeristen naar huis sturen",
+  "Options.OPTION_DESCRIPTION[CustomizeIt.CustomizeIt.Mod.Setting.EvictAllTourists]": "Markeert alle toeristen in de stad als vertrekkend. Gebruik dit als je overgebleven toeristen hebt van een eerdere versie van de mod die niet uit zichzelf vertrekken.\n\n**Let op:** als je veel toeristen hebt, kan het even haperen terwijl ze allemaal vertrekken. Sla het spel eerst op, voor de zekerheid.\n\nDit heeft invloed op iedereen, niet alleen op de door de mod gegenereerde toeristen. Het oorspronkelijke spel zal daarna weer zijn eigen toeristen genereren als het streefaantal 0 is."
+}

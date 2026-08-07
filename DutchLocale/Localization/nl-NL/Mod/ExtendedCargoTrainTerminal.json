@@ -1,0 +1,13 @@
+{
+  "Assets.NAME[ExtendedCargoTrainTerminal]": "Uitgebreide Vrachttreinterminal",
+  "Assets.DESCRIPTION[ExtendedCargoTrainTerminal]": "Grote vrachttreinterminal met wegtransportmogelijkheden. Kan worden uitgebreid met een rangeerterrein, een laadzone en magazijnen.",
+
+  "Assets.UPGRADE_NAME[ExtendedCTTWarehouse]": "Magazijn",
+  "Assets.UPGRADE_DESCRIPTION[ExtendedCTTWarehouse]": "Magazijn waarmee meer goederen kunnen worden opgeslagen.",
+
+  "Assets.UPGRADE_NAME[ECTTLoading]": "Laadzone",
+  "Assets.UPGRADE_DESCRIPTION[ECTTLoading]": "Een tweede laadzone die grotere verkeersvolumes kan verwerken.",
+
+  "Assets.UPGRADE_NAME[YardExtension]": "Rangeerterrein",
+  "Assets.UPGRADE_DESCRIPTION[YardExtension]": "Een geïntegreerd rangeerterrein waarmee de terminal zijn eigen treinen kan beheren."
+}

@@ -1,0 +1,22 @@
+{
+  "CrowdedStation.Title": "Crowded Station",
+  "CrowdedStation.Description": "Toon informatie over overvolle haltes",
+  "Options.SECTION[CrowdedStation.CrowdedStation.Mod]": "Crowded Station",
+  "Options.GROUP[CrowdedStation.CrowdedStation.Mod.General]": "Algemeen",
+  "Options.OPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.ResetMainPanelPosition]": "Positie van paneel herstellen",
+  "Options.OPTION_DESCRIPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.ResetMainPanelPosition]": "Herstelt de positie van het paneel als het buiten beeld staat.",
+  "Options.GROUP[CrowdedStation.CrowdedStation.Mod.Setting]": "Instellingen",
+  "Options.GROUP[CrowdedStation.CrowdedStation.Mod.About]": "Over",
+  "Options.OPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.ModVersion]": "Versie",
+  "Options.OPTION_DESCRIPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.ModVersion]": "Huidige versie. Ondersteunt versie 1.2.0f1",
+  "Options.OPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.iShowListTop]": "Totaal aantal in lijst",
+  "Options.OPTION_DESCRIPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.iShowListTop]": "Stelt het totale aantal weer te geven overvolle haltes in.",
+  "Options.OPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.bShowLineOnOpen]": "Routegegevens weergeven",
+  "Options.OPTION_DESCRIPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.bShowLineOnOpen]": "Toont routegegevens wanneer het paneel wordt geopend.",
+  "Options.OPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.uiShowScale]": "Grootte van paneel",
+  "Options.OPTION_DESCRIPTION[CrowdedStation.CrowdedStation.Mod.ModSettings.uiShowScale]": "Stelt de grootte van het paneel in. Normaal is de standaard.\\n Als 'groter' is geselecteerd, wordt TOP5 aanbevolen.",
+  "CrowdedStation.RowLabelStationCounts": "Totaal aantal haltes",
+  "CrowdedStation.ToolTipStationCounts": "Totaal aantal haltes",
+  "CrowdedStation.ColumnLabelStationName": "Haltes",
+  "CrowdedStation.ColumnLabelCrowdeds": "Wachtende passagiers"
+}

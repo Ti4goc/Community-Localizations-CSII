@@ -1,0 +1,15 @@
+{
+  "Options.SECTION[FPS_Limiter.FPS_Limiter.Mod]": "FPS Limiter",
+  "Options.OPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.Menu]": "Hoofdmenu en opties",
+  "Options.OPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.MenuLimitEnabled]": "Limiet in hoofdmenu en opties ingeschakeld",
+  "Options.OPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.InGame]": "In het spel",
+  "Options.OPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.InGameLimitEnabled]": "Limiet in het spel ingeschakeld",
+  "Options.OPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.Paused]": "Simulatie gepauzeerd",
+  "Options.OPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.PausedLimitEnabled]": "Limiet bij gepauzeerde simulatie ingeschakeld",
+  "Options.OPTION_DESCRIPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.Menu]": "FPS-limiet in het hoofdmenu",
+  "Options.OPTION_DESCRIPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.MenuLimitEnabled]": "Werkt mogelijk niet correct met VSync ingeschakeld",
+  "Options.OPTION_DESCRIPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.InGame]": "FPS-limiet in het spel wanneer de simulatie actief is",
+  "Options.OPTION_DESCRIPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.InGameLimitEnabled]": "Werkt mogelijk niet correct met VSync ingeschakeld",
+  "Options.OPTION_DESCRIPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.Paused]": "FPS-limiet in het spel wanneer de simulatie is gepauzeerd",
+  "Options.OPTION_DESCRIPTION[FPS_Limiter.FPS_Limiter.Mod.FPSLimiterSettings.PausedLimitEnabled]": "Werkt mogelijk niet correct met VSync ingeschakeld"
+}

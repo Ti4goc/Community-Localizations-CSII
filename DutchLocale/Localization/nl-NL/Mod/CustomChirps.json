@@ -1,0 +1,8 @@
+{
+  "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Custom Chirps",
+  "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Instellingen",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Standaard chirps uitschakelen",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Schakelt de standaard chirps uit. Chirps van andere mods blijven wel zichtbaar.",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Standaard chirps verbergen in het Chirper-paneel",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Toont alleen aangepaste chirps bij het openen van het Chirper-paneel"
+}

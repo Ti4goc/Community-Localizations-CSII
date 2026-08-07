@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[MiniElementarySchool]": "Kleine basisschool",
+  "Assets.DESCRIPTION[MiniElementarySchool]": "Kleine school voor 340 leerlingen",
+  "Assets.UPGRADE_NAME[ext1]": "Schoolparkeerplaats",
+  "Assets.UPGRADE_DESCRIPTION[ext1]": "Uitsluitend voor personeel",
+  "Assets.UPGRADE_NAME[ext2]": "Achtertuin",
+  "Assets.UPGRADE_DESCRIPTION[ext2]": "Bij het plaatsen van een upgrade ontstaat een doorgang door het gebouw. Speeltuin, sportveld en podium"
+}

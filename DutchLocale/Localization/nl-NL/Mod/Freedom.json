@@ -1,0 +1,16 @@
+{
+  "Assets.NAME[FreedomBusStation01]": "FreedomBusStation01",
+  "Assets.UPGRADE_NAME[FreedomBusStation01]": "FreedomBusStation01",
+  "Assets.NAME[FreedomBusStation02]": "FreedomBusStation02",
+  "Assets.UPGRADE_NAME[FreedomBusStation02]": "FreedomBusStation02",
+  "Assets.NAME[FreedomSmallTramDepot]": "Klein tramdepot",
+  "Assets.DESCRIPTION[FreedomSmallTramDepot]": "Klein depot dat tot acht voertuigen kan uitzenden.",
+  "Assets.NAME[FreedomSubwayStation02]": "FreedomSubwayStation02",
+  "Assets.UPGRADE_NAME[FreedomSubwayStation02]": "FreedomSubwayStation02",
+  "Assets.NAME[FreedomSubwayStationElevated02]": "FreedomSubwayStationElevated02",
+  "Assets.UPGRADE_NAME[FreedomSubwayStationElevated02]": "FreedomSubwayStationElevated02",
+  "Assets.NAME[FreedomSubwayStationInvisibleEntranceUpgrade]": "Onzichtbare ingang",
+  "Assets.DESCRIPTION[FreedomSubwayStationInvisibleEntranceUpgrade]": "Een ingang die binnen een gebouw kan worden geplaatst en verbonden met een onzichtbaar voetpad",
+  "Assets.UPGRADE_NAME[FreedomSubwayStationInvisibleEntranceUpgrade]": "Onzichtbare ingang",
+  "Assets.UPGRADE_DESCRIPTION[FreedomSubwayStationInvisibleEntranceUpgrade]": "Een ingang die binnen een gebouw kan worden geplaatst en verbonden met een onzichtbaar voetpad"
+}

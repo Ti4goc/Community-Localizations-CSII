@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[FedEx_TrainCargoCar_Prop]": "Intermodale Containerwagon (FedEx) – Prop",
+  "Assets.NAME[FedEx_TrainCargoCar]": "Intermodale Containerwagon (FedEx)",
+
+  "Assets.NAME[DHL_TrainCargoCar_Prop]": "Goederenwagon (DHL) – Prop",
+  "Assets.NAME[DHL_TrainCargoCar]": "Goederenwagon (DHL)",
+
+  "Assets.NAME[LKW Walter_TrainCargoCar_Prop]": "Goederenwagon (LKW Walter) – Prop",
+  "Assets.NAME[LKW Walter_TrainCargoCar]": "Intermodale Containerwagon (LKW Walter)"
+}

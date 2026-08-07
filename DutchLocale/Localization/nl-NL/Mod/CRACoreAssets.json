@@ -1,0 +1,16 @@
+{
+	"Assets.NAME[CRA LaneGroups Car]": "CRA-rijstroken",
+	"Assets.DESCRIPTION[CRA LaneGroups Car]": "CRA-rijstroken voor autoverkeer.",
+	"Assets.NAME[CRA LaneGroups Car - 2-way]": "CRA-rijstroken met 2 richtingen",
+	"Assets.DESCRIPTION[CRA LaneGroups Car - 2-way]": "CRA-rijstroken voor autoverkeer met verkeer in twee richtingen.",
+	"Assets.NAME[CRA LaneGroups Medians]": "CRA-middenbermen",
+	"Assets.DESCRIPTION[CRA LaneGroups Medians]": "Middenbermen tussen CRA-rijstroken.",
+	"Assets.NAME[CRA LaneGroups Sidewalks]": "CRA-trottoirs",
+	"Assets.DESCRIPTION[CRA LaneGroups Sidewalks]": "CRA-voetpaden langs de wegen.",
+	"Assets.NAME[CRA LaneGroups Parking]": "CRA-parkeren",
+	"Assets.DESCRIPTION[CRA LaneGroups Parking]": "CRA-parkeergebieden naast de wegen.",
+	"Assets.NAME[CRA LaneGroups Empty Surfaces]": "CRA-oppervlakken",
+	"Assets.DESCRIPTION[CRA LaneGroups Empty Surfaces]": "Lege CRA-oppervlakken voor ontwikkeling of ander gebruik.",
+	"Assets.NAME[CRA LaneGroups Empty]": "CRA Leeg",
+	"Assets.DESCRIPTION[CRA LaneGroups Empty]": "Volledig lege CRA-gebieden, zonder vastgestelde functie."
+}

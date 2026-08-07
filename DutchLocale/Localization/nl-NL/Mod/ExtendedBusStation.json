@@ -1,0 +1,16 @@
+{
+  "Assets.NAME[CarProp]": "Decoratieve auto",
+  "Assets.DESCRIPTION[CarProp]": "Een kleine decoratieve auto, zonder enige functionaliteit",
+
+  "Assets.NAME[ExtendedBus_station]": "Uitgebreid busstation",
+  "Assets.DESCRIPTION[ExtendedBus_station]": "Een busstation dat kan worden uitgebreid met een taxistandplaats, een oplaadstation en een metrostation.",
+
+  "Assets.NAME[ExtendedBSUpgrade1]": "Oplaadstationuitbreiding",
+  "Assets.DESCRIPTION[ExtendedBSUpgrade1]": "Een oplaadstation voor elektrische bussen, waardoor ze grotere afstanden kunnen afleggen.",
+
+  "Assets.NAME[ExtendedBSUpgrade2]": "Taxistandplaatsuitbreiding",
+  "Assets.DESCRIPTION[ExtendedBSUpgrade2]": "Geïntegreerde taxistandplaatsen die inwoners een betere mobiliteit binnen de stad bieden.",
+
+  "Assets.NAME[ExtendedBSUpgrade3]": "Metrostationuitbreiding",
+  "Assets.DESCRIPTION[ExtendedBSUpgrade3]": "Een metrostation met twee geïntegreerde haltes, voor meer mobiliteit."
+}

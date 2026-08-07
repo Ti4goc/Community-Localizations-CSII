@@ -1,0 +1,8 @@
+{
+  "Assets.NAME[medclbyMrSandcrfat test]": "Lokaal ziekenhuis",
+  "Assets.DESCRIPTION[medclbyMrSandcrfat test]": "Klein ziekenhuis voor 150 patiënten",
+  "Assets.UPGRADE_NAME[scext1]": "Garage met parkeerplaats",
+  "Assets.UPGRADE_DESCRIPTION[scext1]": "Extra garage voor 5 ambulances",
+  "Assets.UPGRADE_NAME[scext2]": "Uitbreidingsvleugel met park",
+  "Assets.UPGRADE_DESCRIPTION[scext2]": "Uitbreidingsvleugel met park voor 150 patiënten"
+}

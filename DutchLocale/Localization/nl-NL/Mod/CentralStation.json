@@ -1,0 +1,10 @@
+{
+  "Assets.NAME[CentralStation]": "Centraal Station",
+  "Assets.DESCRIPTION[CentralStation]": "Een groot centraal treinstation met perrons voor meerdere treinen.",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Lounge]": "Uitbreiding wachtruimte",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Lounge]": "Een extra wachtruimte die het comfort van reizigers verbetert.",
+
+  "Assets.UPGRADE_NAME[CentralStation Extra Platforms]": "Extra perrons",
+  "Assets.UPGRADE_DESCRIPTION[CentralStation Extra Platforms]": "Extra perrons die de capaciteit van het station voor meer treinen vergroten."
+}

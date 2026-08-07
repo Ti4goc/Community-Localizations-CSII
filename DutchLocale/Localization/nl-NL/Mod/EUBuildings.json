@@ -1,0 +1,47 @@
+{
+  "Assets.NAME[EU_titangd0001x01-RathausAugsburg]": "Historisch stadhuis van Augsburg",
+  "Assets.DESCRIPTION[EU_titangd0001x01-RathausAugsburg]": "Het historische stadhuis van Augsburg, in Duitsland, wordt beschouwd als een van de belangrijkste renaissancegebouwen ten noorden van de Alpen. Het werd gebouwd in het begin van de 17e eeuw en was bij voltooiing het hoogste gebouw ter wereld qua aantal bruikbare verdiepingen. Gemaakt door TITAN.",
+
+  "Assets.NAME[EU_titangd0002x01-NeogotischeKirche]": "Neogotische kerk",
+  "Assets.DESCRIPTION[EU_titangd0002x01-NeogotischeKirche]": "Een middelgrote kerk in neogotische stijl. Kerken van dit type werden in grote aantallen gebouwd aan het einde van de 19e eeuw, toen steden ver buiten hun grenzen groeiden en de groeiende bevolking meer plekken voor eredienst nodig had. Deze kerk is geïnspireerd op verschillende bouwwerken in Duitsland. Het gebouw biedt een redelijke hoeveelheid vrije tijd en aantrekkelijkheid en kan meerdere keren worden geplaatst. Het kan worden uitgebreid met een dwarsschip en een oude pastorie die nu dienst doet als kleine school. Het gebouw kan volledig worden herschilderd met de Recolor-mod. Gemaakt door TITAN.",
+
+  "Assets.NAME[EU_titangd0002x02-NeogotKirQuerhaus]": "Dwarsschip",
+  "Assets.DESCRIPTION[EU_titangd0002x02-NeogotKirQuerhaus]": "Voegt een dwarsschip toe aan de kerk, wat de visuele uitstraling verbetert en enkele extra bonussen geeft.",
+  "Assets.UPGRADE_NAME[EU_titangd0002x02-NeogotKirQuerhaus]": "Dwarsschip",
+  "Assets.UPGRADE_DESCRIPTION[EU_titangd0002x02-NeogotKirQuerhaus]": "Voegt een dwarsschip toe aan de kerk, wat de visuele uitstraling verbetert en enkele extra bonussen geeft.",
+
+  "Assets.NAME[EU_titangd0002x03-NeogotKirSchule]": "Basisschool van de pastorie",
+  "Assets.DESCRIPTION[EU_titangd0002x03-NeogotKirSchule]": "Voegt een bijgebouw toe met een kleine basisschool. Voorheen gebruikt als pastorie met het kantoor van de pastoor en andere voorzieningen. Kan meerdere keren worden gebouwd.",
+  "Assets.UPGRADE_NAME[EU_titangd0002x03-NeogotKirSchule]": "Basisschool van de pastorie",
+  "Assets.UPGRADE_DESCRIPTION[EU_titangd0002x03-NeogotKirSchule]": "Voegt een bijgebouw toe met een kleine basisschool. Voorheen gebruikt als pastorie met het kantoor van de pastoor en andere voorzieningen. Kan meerdere keren worden gebouwd.",
+
+  "Assets.NAME[Holy Ghost Church]": "Heilige Geestkerk",
+  "Assets.DESCRIPTION[Holy Ghost Church]": "Een neogotisch kerkgebouw met een langgerekte plattegrond en een prominente toren, ontworpen als visueel baken in dichtbebouwde stedelijke gebieden.",
+
+  "Assets.NAME[NewspaperOffice1_Prop]": "Prop van het technisch stadhuis",
+  "Assets.DESCRIPTION[NewspaperOffice1_Prop]": "Kan worden gebruikt om gebouwen met elkaar te verbinden.",
+
+  "Assets.NAME[NewspaperOffice1_Ext03]": "Technisch stadhuis",
+  "Assets.DESCRIPTION[NewspaperOffice1_Ext03]": "Het technisch stadhuis houdt toezicht op de bouw en het onderhoud van gemeentelijke gebouwen en infrastructuur, zoals scholen, wegen, parken, sportfaciliteiten, metrolijnen of afvalwaterzuiveringsinstallaties. Hiervoor beschikt het over een groot team van specialisten op het gebied van architectuur, techniek, geologie of recht. Kan worden uitgebreid met een extra bureau voor civiele techniek, een parkenautoriteit en een milieubeschermingsdienst.",
+
+  "Assets.NAME[NewspaperOffice1_Ext01]": "Gemeentelijke milieubeschermingsdienst",
+  "Assets.DESCRIPTION[NewspaperOffice1_Ext01]": "Monitort de uitstoot van vervuilende stoffen, geluid en trillingen van industriële en commerciële bedrijven, en zorgt zo voor minder vervuiling voor mens en natuur.",
+  "Assets.UPGRADE_NAME[NewspaperOffice1_Ext01]": "Gemeentelijke milieubeschermingsdienst",
+  "Assets.UPGRADE_DESCRIPTION[NewspaperOffice1_Ext01]": "Monitort de uitstoot van vervuilende stoffen, geluid en trillingen van industriële en commerciële bedrijven, en zorgt zo voor minder vervuiling voor mens en natuur.",
+
+  "Assets.NAME[NewspaperOffice1_Ext02]": "Parkenautoriteit",
+  "Assets.DESCRIPTION[NewspaperOffice1_Ext02]": "Centraal beheer van alle onderhoudsdepots voor parken. De openbare terrassen verhogen het lokale welzijn.",
+  "Assets.UPGRADE_NAME[NewspaperOffice1_Ext02]": "Parkenautoriteit",
+  "Assets.UPGRADE_DESCRIPTION[NewspaperOffice1_Ext02]": "Centraal beheer van alle onderhoudsdepots voor parken. De openbare terrassen verhogen het lokale welzijn.",
+
+  "Assets.NAME[NewspaperOffice1_Ext04]": "Bureau voor civiele techniek",
+  "Assets.DESCRIPTION[NewspaperOffice1_Ext04]": "Extra ruimte voor het plannen, bouwen en onderhouden van wegen en openbare pleinen.",
+  "Assets.UPGRADE_NAME[NewspaperOffice1_Ext04]": "Bureau voor civiele techniek",
+  "Assets.UPGRADE_DESCRIPTION[NewspaperOffice1_Ext04]": "Extra ruimte voor het plannen, bouwen en onderhouden van wegen en openbare pleinen.",
+
+  "Assets.NAME[Waste Collection Center]": "Afvalinzamelingscentrum",
+  "Assets.DESCRIPTION[Waste Collection Center]": "Dit afvalinzamelingscentrum maakt het mogelijk om afval te scheiden in speciale containers (groenafval, restafval, metaal, karton, enz.). Centraliseert het beheer van de inzamelwagens om de dekking van de hele stad te garanderen. Er kan een uitbreiding worden toegevoegd om de capaciteit te vergroten en meer voertuigen in te zetten.",
+
+  "Assets.NAME[WasteCollectionCenter_Ext01]": "Depot voor afvalinzamelingswagens",
+  "Assets.UPGRADE_NAME[WasteCollectionCenter_Ext01]": "Depot voor afvalinzamelingswagens"
+}
