@@ -1,11 +1,11 @@
 {
-  "Assets.NAME[UbPr_ElementarySchool01]": "Urban Elementary School",
+  "Assets.NAME[UbPr_ElementarySchool01]": "Hiriko lehen hezkuntzako eskola",
   "Assets.DESCRIPTION[UbPr_ElementarySchool01]": "Oinarrizko hezkuntzako hiri-eskola trinkoa, sorta eta edukiera gehigarria duten haurrentzat. Lehen hezkuntza maila ematen du. Hedapen hegal batekin eta teilatupeko jolastokiarekin berritu daiteke.",
   "Assets.UPGRADE_NAME[UbPr_ElementarySchool01_Ext01]": "Hedapen hegala",
   "Assets.UPGRADE_DESCRIPTION[UbPr_ElementarySchool01_Ext01]": "Leku gehiago ikasle gehiagorentzat eta hangout-terraza bat bigarren solairuan.",
   "Assets.UPGRADE_NAME[UbPr_ElementarySchool01_Ext02]": "Hiri-jolastokia",
   "Assets.UPGRADE_DESCRIPTION[UbPr_ElementarySchool01_Ext02]": "Teilatupeko jolastokian aukerak dira eta skyline ikuspegi politak daude, eta horrek herritarren ongizatea areagotzen du.",
-  "Assets.NAME[UbPr_HighSchool01]": "Urban High School",
+  "Assets.NAME[UbPr_HighSchool01]": "Hiriko institutua",
   "Assets.DESCRIPTION[UbPr_HighSchool01]": "Nerabeentzako hiri-eskola trinkoa. Bigarren hezkuntza maila ematen du. Hedapen-hegala eta gimnasioa berritu, igerilekua eta saskibaloi kantxa barne.",
   "Assets.UPGRADE_NAME[UbPr_HighSchool01_Ext01]": "Hedapenaren hegala",
   "Assets.UPGRADE_DESCRIPTION[UbPr_HighSchool01_Ext01]": "Eskola maila anitzetan handitu da, ikasle gehiagorentzat lekua egiteko gaitasuna bikoiztuz, aztarna trinko orokorra mantenduz. Teilatuko terraza gehitzen du.",

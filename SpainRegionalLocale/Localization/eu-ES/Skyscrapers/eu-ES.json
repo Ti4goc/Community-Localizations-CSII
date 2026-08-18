@@ -15,7 +15,7 @@
   "Assets.DESCRIPTION[Pack10-RHSignature03]": "Bizilagunei etxebizitza eta erosotasunak dituzten etxe orratz oso altua. Herensuge-eskalako teilatuko solairuak ematen dio izena eraikinari, eta behatokia dauka. Eraikina hezkuntza bateratze bateragarria da unibertsitateko eta institutu geoteknikoen berrikuntzekin.\r\nAltuera: {600:Height} .",
   "Assets.UPGRADE_NAME[Pack10-RHSignature03_Sub01]": "Institutu Geoteknikoa",
   "Assets.UPGRADE_DESCRIPTION[Pack10-RHSignature03_Sub01]": "Institutu Geoteknikoak geologiari eta baliabide naturalei buruzko ikerketa esperimentalak egiten ditu, hezkuntza-adarrekin eta hiriko industria-eragile nagusiekin elkarlanean aritzen dira bitartean.\r\nAltuera: {194:Height} .",
-  "Assets.UPGRADE_NAME[Pack10-RHSignature03_Sub02]": "City College and Library",
+  "Assets.UPGRADE_NAME[Pack10-RHSignature03_Sub02]": "Hiriko unibertsitatea eta liburutegia",
   "Assets.UPGRADE_DESCRIPTION[Pack10-RHSignature03_Sub02]": "Unibertsitate eta liburutegi baten funtzionalitateak bateratuz, oso kalitate handiko hezkuntza modu egokian eskaintzen du.\r\nAltuera: {78:Height} .",
   "Assets.NAME[Pack10-PostOffice01]": "Westmont dorrea",
   "Assets.DESCRIPTION[Pack10-PostOffice01]": "Nazioarteko estiloan eraikia eta hirigune jendetsuetarako ezin hobea, posta bulegoa eta lurpeko aparkalekua ditu. Berritu daiteke Posta Zerbitzuen egoitza bat sailkatzeko instalazioarekin eta hiriguneko jatetxe bat bertakoentzat zein langileentzat erlaxatzeko espazioa duen.\r\nAltuera: {116:Height} .",
@@ -84,8 +84,8 @@
   "Assets.NAME[Pack10-BMU01]": "Eraikinen Mantentze-unitatea",
   "Assets.NAME[Pack10-Bench01]": "1. Hiri Bankua",
   "Assets.DESCRIPTION[Pack10-Bench01]": "Egurrezko banku hauek hiritarren ematen dute bizimoduaren aukera zalapartan erlaxatzeko. Esertzeko jarraibideak bankuen alboetan ikono batekin markatuta daude erosotasunerako.",
-  "Assets.NAME[Pack10-Bench02]": "Urban Bench 2",
+  "Assets.NAME[Pack10-Bench02]": "Hiriko bankua 2",
   "Assets.DESCRIPTION[Pack10-Bench02]": "Egurrezko banku lurzorua hauei esker, hiritarren bizimoduaren zalapartan erlaxatzeko aukera ematen dute. Esertzeko jarraibideak bankuen alboetan ikono batekin markatuta daude erosotasunerako.",
-  "Assets.NAME[Pack10-Bench03]": "Urban Bank 3",
+  "Assets.NAME[Pack10-Bench03]": "Hiriko bankua 3",
   "Assets.DESCRIPTION[Pack10-Bench03]": "Egurrezko banku hauek hiritarren bizimoduaren zalapartan erlaxatzeko aukera ematen dute. Esertzeko jarraibideak bankuen alboetan ikono batekin markatuta daude erosotasunerako."
 }

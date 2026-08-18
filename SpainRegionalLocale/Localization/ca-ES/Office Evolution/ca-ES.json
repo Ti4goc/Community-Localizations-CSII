@@ -1,14 +1,14 @@
 {
-  "Assets.NAME[OfficeEvolutionPack]": "Paquet Creator: Office Evolution",
-  "Assets.NAME[OfficeEvolution]": "Paquet Creator: Office Evolution",
-  "Assets.NAME[Pack9-OfficeHighZone]": "High Density Office Evolution",
-  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Edificis d'oficines de mitjana a gran. Aquests edificis s'engloben amb façanes d'estil patrimonial. Amb el temps, a mesura que la ciutat creix, aquests edificis obtenen nous desenvolupaments moderns, renovacions i activacions.",
+  "Assets.NAME[OfficeEvolutionPack]": "Creador de Paquets: Office Evolution",
+  "Assets.NAME[OfficeEvolution]": "Creador de Paquets: Office Evolution",
+  "Assets.NAME[Pack9-OfficeHighZone]": "Evolució d'oficines d'alta densitat",
+  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Edificis d'oficines de mitjana a gran. ",
   "Assets.NAME[Pack9-OfficeSignature01]": "Edifici Brunswick Corner",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "D'aquest històric edifici administratiu neogòtic, només les ruïnes van sobreviure a la prova del temps. Recentment, però, l'entrada principal s'ha assegurat, restaurat i integrat en aquest modern espai d'oficines i acull la seu d'una empresa de mitjans coneguda.\r\nPotencia l'entreteniment i les oficines de la teva ciutat.",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "D'aquest edifici històric administratiu neogòtic, només les ruïnes van sobreviure a la prova del temps. ",
   "Assets.NAME[Pack9-OfficeSignature02]": "Plaça J98 de la base",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "El modest edifici d'oficines de principis del segle XX ha caigut en mal estat i recentment s'ha inclòs com a base d'una impressionant torre de gran alçada.\r\nL'edifici dóna un avantatge a l'atractiu de la vostra ciutat i als districtes d'oficines.",
-  "Assets.NAME[Pack9-OfficeSignature03]": "Frankfort Court",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Antigament va ser un gran hotel, el sorprenent edifici de la cantonada historicista s'ha afegit a la dècada de 1990 i ara acull espais d'oficines. Els rumors diuen que un proper lliurament de l'edifici suposarà l'addició d'un gratacels al nucli.\r\nProporciona benestar a l'entorn.",
-  "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Torre de la cort de Frankfort",
-  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "La torre de la cort de Frankfort és una addició sorprenent al vostre perfil i una meravella d'enginyeria que s'ha afegit amb cura al nucli de l'edifici d'oficines existent.\r\nOfereix un impuls d'atractiu a tota la ciutat."
+  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "El modest edifici d'oficines de principis del segle XX ha caigut en mal estat i recentment s'ha inclòs com a base d'una impressionant torre de gran alçada.\r\n",
+  "Assets.NAME[Pack9-OfficeSignature03]": "Cort de Frankfort",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Antigament va ser un gran hotel, el sorprenent edifici de la cantonada historicista s'ha afegit a la dècada de 1990 i ara acull espais d'oficines. ",
+  "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Torre de la cort de Francfort",
+  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "La torre de la cort de Frankfort és una addició sorprenent al vostre perfil i una meravella d'enginyeria que s'ha afegit amb cura al nucli de l'edifici d'oficines existent.\r\n"
 }
