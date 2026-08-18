@@ -1,14 +1,14 @@
 {
-  "Assets.NAME[OfficeEvolutionPack]": "Creator Pack: Office Evolution",
-  "Assets.NAME[OfficeEvolution]": "Creator Pack: Office Evolution",
+  "Assets.NAME[OfficeEvolutionPack]": "Paquete de creadores: Office Evolution",
+  "Assets.NAME[OfficeEvolution]": "Paquete de creadores: Office Evolution",
   "Assets.NAME[Pack9-OfficeHighZone]": "High Density Office Evolution",
-  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Medium to large office buildings. These buildings zone in with heritage-styled facades. Over time, as the city grows, these buildings get new modern developments, renovations, and activations.",
-  "Assets.NAME[Pack9-OfficeSignature01]": "Brunswick Corner Building",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Of this historic neo-Gothic administrative building, only ruins survived the test of time. Recently, however, the main entrance has been secured, restored, and integrated into this modern office space and houses the headquarters of a known media company.\r\nBoosts your city's entertainment and offices.",
-  "Assets.NAME[Pack9-OfficeSignature02]": "Base J98 Plaza",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "The modest office building from the turn of the 20th century has fallen into disrepair and has recently been included as the base of a striking new high-rise tower.\r\nThe building gives your city's attractiveness and office districts a head start.",
+  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Edificios de oficinas medianos a grandes. Estes edificios engloban fachadas de estilo patrimonial. Co paso do tempo, a medida que a cidade crece, estes edificios reciben novos desenvolvementos modernos, renovacións e activacións.",
+  "Assets.NAME[Pack9-OfficeSignature01]": "Edificio da esquina Brunswick",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Deste histórico edificio administrativo neogótico, só as ruínas sobreviviron á proba do tempo. Non obstante, recentemente, a entrada principal foi asegurada, restaurada e integrada neste moderno espazo de oficinas e alberga a sede dunha empresa coñecida de medios.\r\nAumenta o entretemento e as oficinas da túa cidade.",
+  "Assets.NAME[Pack9-OfficeSignature02]": "Base J98 Praza",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "O modesto edificio de oficinas de principios do século XX quedou en mal estado e incluíuse recentemente como base dunha sorprendente torre de gran altura.\r\nO edificio dálle unha vantaxe ao atractivo da túa cidade e aos distritos de oficinas.",
   "Assets.NAME[Pack9-OfficeSignature03]": "Frankfort Court",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Once the location of a grand hotel, the striking historicist corner building has had an addition in the 1990s and now houses office spaces. Rumours are that an upcoming handover of the building will see the addition of a skyscraper at the core of it.\r\nProvides well-being for the surrounding area.",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Antigamente a localización dun gran hotel, o impresionante edificio historicista da esquina tivo un engadido na década de 1990 e agora alberga oficinas. Os rumores apuntan a que unha próxima entrega do edificio verá a incorporación dun rañaceos no núcleo do mesmo.\r\nProporciona benestar á contorna.",
   "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Frankfort Court Tower",
-  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "The Frankfort Court Tower is a striking addition to your skyline and a marvel of engineering that has been carefully added to the core of the existing office building.\r\nProvides a city-wide attractiveness boost."
+  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "A Frankfort Court Tower é unha adición sorprendente ao teu horizonte e unha marabilla de enxeñería que se coidadosamente ao núcleo do edificio de oficinas existentes.\r\nProporciona un impulso de atractivo para toda a cidade."
 }

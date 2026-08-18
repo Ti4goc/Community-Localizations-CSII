@@ -1,14 +1,14 @@
 {
-  "Assets.NAME[OfficeEvolutionPack]": "Creator Pack: Office Evolution",
-  "Assets.NAME[OfficeEvolution]": "Creator Pack: Office Evolution",
-  "Assets.NAME[Pack9-OfficeHighZone]": "High Density Office Evolution",
-  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Medium to large office buildings. These buildings zone in with heritage-styled facades. Over time, as the city grows, these buildings get new modern developments, renovations, and activations.",
-  "Assets.NAME[Pack9-OfficeSignature01]": "Brunswick Corner Building",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Of this historic neo-Gothic administrative building, only ruins survived the test of time. Recently, however, the main entrance has been secured, restored, and integrated into this modern office space and houses the headquarters of a known media company.\r\nBoosts your city's entertainment and offices.",
-  "Assets.NAME[Pack9-OfficeSignature02]": "Base J98 Plaza",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "The modest office building from the turn of the 20th century has fallen into disrepair and has recently been included as the base of a striking new high-rise tower.\r\nThe building gives your city's attractiveness and office districts a head start.",
+  "Assets.NAME[OfficeEvolutionPack]": "Sortzaile paketea: Office Evolution",
+  "Assets.NAME[OfficeEvolution]": "Sortzaile paketea: Office Evolution",
+  "Assets.NAME[Pack9-OfficeHighZone]": "Dentsitate altu Office Evolution",
+  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Bulego-eraikin eta handiak. Eraikin hauek ondare estiloko fatxadekin bat egiten dute. Denborarekin, hiriak egiten du doan heinean, hauek garatzen dituzten eraikinak, berrikuntza eta aktibazio moderno berriak lortzen dituzte.",
+  "Assets.NAME[Pack9-OfficeSignature01]": "Brunswick Corner eraikina",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Eraikin administratibo neogotiko historiko honetatik, hondakinek bakarrik iraun zuten denboraren probatik. Duela gutxi, ordea, sarrera nagusia segurtatu, zaharberritu eta bulego moderno honetan txertatu dute eta komunikabideen enpresa ezagun baten egoitza dago.\r\nZure hiriko entretenimendua eta bulegoak areagotzen ditu.",
+  "Assets.NAME[Pack9-OfficeSignature02]": "Oinarria J98 Plaza",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "XX. mende hasierako bulego-eraikin xumea hondatuta dago eta duela gutxi dorre deigarri berri baten oinarri gisa sartu da.\r\nEraikinak zure hiriaren erakargarritasunari eta bulego-barrutiei hasiera ematen die.",
   "Assets.NAME[Pack9-OfficeSignature03]": "Frankfort Court",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Once the location of a grand hotel, the striking historicist corner building has had an addition in the 1990s and now houses office spaces. Rumours are that an upcoming handover of the building will see the addition of a skyscraper at the core of it.\r\nProvides well-being for the surrounding area.",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Garai batean hotel handi batean kokatu zen, izkinako eraikin historiko deigarriak 1990eko hamarkadan gehigarri bat izan zuten eta gaur egun bulegoak. Zurrumurruen arabera, eraikinaren hurrengo eskualdaketa etxe orratz bat gehituko zaio muinean.\r\nInguruari ongizatea ematen dio.",
   "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Frankfort Court Tower",
-  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "The Frankfort Court Tower is a striking addition to your skyline and a marvel of engineering that has been carefully added to the core of the existing office building.\r\nProvides a city-wide attractiveness boost."
+  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "Frankfort Court Tower zure horizontearen osagarri deigarria da eta lehendik dagoen bulego-eraikinaren arreta handiz gehitu den ingeniaritza miraria da.\r\nHiri osoa erakargarritasuna areagotzen du."
 }
