@@ -7,23 +7,41 @@
   <ShortDescription Value="Portuguese from Portugal translation" />
   <!-- Long description of the mod. Single line or multi line. Supports minimal markdown subset -->
   <LongDescription># Portuguese Localization Mod for Cities: Skylines II
+
 A complete European Portuguese (pt-PT) translation for Cities: Skylines II, adapted with clear terminology and a natural tone for Portuguese players.
 
+## Translation Progress
+
+* **Vanilla (base game):** 22,119 / 22,120 (**100.0%**)
+* **Creator Packs (9 packs):** 650 / 650 (**100.0%**)
+* **Bridges and Ports (expansion):** 1,426 / 1,426 (**100.0%**)
+
+This is the flagship, most complete translation in the Community Localizations CSII project. More than 90 compatible mods are translated automatically through I18NEverywhere.
+
 ## Requirements
+
 You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
 
+## Compatibility Warning
+
+Do not enable this mod together with another custom language localization mod (for example, a Dutch, Arabic, Thai, or other non-built-in language locale mod) at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
+
 ## Features
+
 * Full European Portuguese translation without changing the game's visuals or gameplay
 * More than 90 mods translated automatically via I18NEverywhere
-* All DLC region packs fully translated (US Northeast, US Southwest, Netherlands, Eastern Europe, Japan, France, and more)
+* All DLC region packs fully translated (US Northeast, US Southwest, Netherlands, Eastern Europe, Japan, France, Germany, China, Brazil, UK)
+* Creator Packs and the Bridges and Ports expansion translated at 95%+
 * Consistent glossary throughout — from base game to mods
-* Additional translations maintained on Crowdin
+* Additional translations maintained on [Crowdin](https://crowdin.com/project/community-localizations-csii)
 * Frequent updates
 
 ## Special Thanks
+
 Special thanks to N7C, creator of the Thai version of this mod, for all the technical help and support.
 
 ## Mods Translated with I18NEverywhere
+
 Gameplay and simulation: Realistic Workplaces and Households, Public Works+, Change Company, Magic Garbage
 Tools and editors: Better Bulldozer, Node Controller, Anarchy, Road Builder, Asset UI Manager, Automatic Bulldoze and Repair
 Visual and UI: Texture Unifier, Road Visual Tweaks, First Person Camera Continued, Recolor
@@ -31,32 +49,46 @@ Infrastructure: Prefab Asset Fixes, Universal Zoning System
 And many more — full list available on GitHub.
 
 ## DLC Support
-All paid region packs and content packs are supported, including Leisure Venues, Mediterranean Heritage, Urban Promenades, Bridges and Ports, and all building and road packs.</LongDescription>
+
+All paid DLC region packs are fully translated (Brazil, China, Germany, Eastern Europe, France, Japan, Netherlands, UK, US Northeast, US Southwest). Creator Packs and the Bridges and Ports expansion are essentially complete as well, above 95%.
+
+## Thumbnail Credits
+
+The flag used in this mod's thumbnail comes from [kapowaz/square-flags](https://github.com/kapowaz/square-flags). The thumbnail background was generated with AI.
+
+## Source
+
+Source code available on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).
+
+
+## Latest Update
+
+Creator Packs and Bridges and Ports translations updated in this release.</LongDescription>
   <!-- Thumbnail -->
-  <Thumbnail Value="C:\Dev\EuropeanPortugueseLocale\Properties\Thumbnail.jpg" />
+  <Thumbnail Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\Thumbnail.jpg" />
   <!-- Screenshot, can be set multiple times -->
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\1.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\2.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\3.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\4.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\5.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\6.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\7.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\8.png" />
-  <Screenshot Value="C:\Dev\EuropeanPortugueseLocale\Properties\9.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\1.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\2.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\3.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\4.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\5.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\6.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\7.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\8.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\EuropeanPortugueseLocale\Properties\9.png" />
   <!-- Tag, can be set multiple times -->
   <Tag Value="Code Mod" />
   <Tag Value="European" />
   <!-- Link to the forum post where the mod can be discussed -->
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/european-portuguese-localization.1693305/" />
   <!-- Version of the mod -->
-  <ModVersion Value="3.2.5" />
+  <ModVersion Value="3.2.10" />
   <!-- Recommended version of the base game to use the mod -->
   <GameVersion Value="1.6.*" />
   <!-- Dependency for the mod, can be set multiple times -->
   <Dependency Id="75426" DisplayName="I18n EveryWhere" />
   <!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
-  <ChangeLog>Change Thumbnail</ChangeLog>
+  <ChangeLog>Updated translation coverage percentages and PDX metadata for the European Portuguese localization release.</ChangeLog>
   <!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
   <ExternalLink Type="github" Url="https://github.com/Ti4goc/EuropeanPortugueseCSII" />
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />

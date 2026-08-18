@@ -1,22 +1,66 @@
 <Publish>
-  <ModId Value="" />
+  <!-- Leave empty for the first publication. After Paradox assigns an ID,
+       insert it here and change ModPublisherCommand to Update in the csproj. -->
+  <ModId Value="155352" />
   <DisplayName Value="Romanian Localization" />
-  <ShortDescription Value="Romanian (Romania) community translation" />
-  <LongDescription># Romanian Localization for Cities: Skylines II
+  <ShortDescription Value="Romanian translation for Cities: Skylines II" />
+  <!-- Updated automatically from LongDescription.md before every build. -->
+  <LongDescription># Romanian Localization Mod for Cities: Skylines II
 
-Community translation for **Romanian (Romania)**. Translation files are managed through the Community Localizations CSII project on Crowdin.
+A Romanian (ro-RO) translation for Cities: Skylines II, created to make the game more accessible to Romanian-speaking players.
 
-## Status
+## Translation Progress
 
-Initial project scaffold. Translation is not yet complete.
+* **Vanilla (base game):** 24,194 / 24,194 (**100.0%**)
+* **Creator Packs (9 packs):** 650 / 650 (**100.0%**)
+* **Bridges and Ports (expansion):** 1,426 / 1,426 (**100.0%**)
 
-## Requirement
+Loading screen tips, city information, the full Options menu, city services overview, resources, toolbar, map tile purchase, policies, maps, sub-services, transportation, main UI tooltips, tools, achievements, event journal, the New/Load/Save Game screens and Game Mode selection, the main menu, the entire building/vehicle/citizen Selected Info Panel, the Economy panel, the City Statistics panel, all map overlay legends, the Chirper social feed, core road types and decorations, the full district, highway, street, alley, city-name, and citizen name/surname generator lists, the complete in-game Editor, all Tutorials, the Encyclopedia/Glossary, and nearly all Asset descriptions and names (buildings, vehicles, vegetation, street furniture, signature buildings, and more) have already been translated. Only internal technical identifiers with no player-visible text remain in English, along with the Creator Packs and the Bridges and Ports expansion, which are planned for a future update.
 
-Requires **I18NEverywhere**.</LongDescription>
+## A Note from the Creator
+
+I am not a native Romanian speaker, and I don't speak Romanian myself. This mod comes from a wish to see Cities: Skylines II translated for as many players as possible, in as many languages as possible. Translations are contributed and reviewed by the community on [Crowdin](https://crowdin.com/project/community-localizations-csii) for free. You can also contact me directly on Discord at **Ti4goc#0001**.
+
+## Requirements
+
+You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
+
+## Compatibility Warning
+
+Do not enable this mod together with another custom language localization mod (for example, a Portuguese, Dutch, Thai, or other non-built-in language locale mod) at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
+
+## Features
+
+* Romanian localization for the base game
+* Localization support for compatible mods through I18NEverywhere
+* Community translation work coordinated through [Crowdin](https://crowdin.com/project/community-localizations-csii)
+
+## DLC Support
+
+Creator Packs and the Bridges and Ports expansion are included in this release and continue to receive community updates.
+
+## Thumbnail Credits
+
+The flag used in this mod's thumbnail comes from [kapowaz/square-flags](https://github.com/kapowaz/square-flags). The thumbnail background was generated with AI.
+
+## Source
+
+Source code available on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).
+
+
+## Latest Update
+
+Creator Packs and Bridges and Ports translations updated in this release.</LongDescription>
+  <!-- Adapt the path only if the project is not stored in C:\Dev\Community Localizations CSII\RomanianLocale. -->
+  <Thumbnail Value="C:\Dev\Community Localizations CSII\RomanianLocale\Properties\Thumbnail.jpg" />
   <Tag Value="Code Mod" />
-  <ModVersion Value="0.1.0" />
+  <Tag Value="European" />
+  <ModVersion Value="0.4.2" />
   <GameVersion Value="1.6.*" />
   <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <!-- Updated automatically from ChangeLog.md before every build. -->
+  <ChangeLog>Updated translation coverage percentages and PDX metadata for the Romanian localization release.</ChangeLog>
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />
   <ContentFolder Value="$(OutputPath)" />
 </Publish>

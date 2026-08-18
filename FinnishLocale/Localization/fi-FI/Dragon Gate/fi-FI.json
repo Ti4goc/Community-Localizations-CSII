@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate Low Density Business",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Create a bustling shopping district infused with Chinese iconography. This zone provides your city with low density businesses. ",
+  "Assets.NAME[CCP6_ServiceBuilding01]": "Pieni kiinalainen portti",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "Perinteinen kiinalainen kaari on Kiinan tunnusomaisinta arkkitehtuuria ja Kiinan ulkopuolisten kiinalaiskaupunginosien symbolinen rakennus.",
+  "Assets.NAME[CCP6_ServiceBuilding02]": "Suuri kiinalainen portti",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "Perinteinen kiinalainen kaari on Kiinan tunnusomaisinta arkkitehtuuria ja Kiinan ulkopuolisten kiinalaiskaupunginosien symbolinen rakennus.",
+  "Assets.NAME[CCP6_ServiceBuilding03]": "Perinteinen kiinalainen temppeli",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Äskettäin kunnostettu perinteinen kiinalainen temppeli on paitsi palvontapaikka myös matkailijoita kaikkialta maailmasta houkutteleva nähtävyys.",
+  "Assets.NAME[CCP6_ServiceBuilding04]": "Kiinalainen lukio",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Historiallisessa rakennuksessa sijaitseva koulu nuorille. Tarjoaa toisen asteen koulutusta.\r\nVoidaan päivittää lisäsiivellä.",
+  "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "Lisäsiipi",
+  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Kaksi lisärakennusta molemmilla puolilla tarjoavat lisätilaa useammalle oppilaalle",
+  "Assets.NAME[CCP6_CommercialHighSignature01]": "Grand Dynasty -hotelli",
+  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Kiinalaista ja länsimaista tyyliä yhdistelevä suuri hotellirakennus tarjoaa runsaasti majoitustilaa matkailijoille ja liikematkustajille.",
+  "Assets.NAME[DragonGatePack]": "Creator Pack: Dragon Gate",
+  "Assets.NAME[DragonGate]": "Creator Pack: Dragon Gate"
+}

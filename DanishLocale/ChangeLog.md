@@ -1,1 +1,1 @@
-Initial Danish localization project scaffold.
+Updated translation coverage percentages and PDX metadata for the Danish localization release.

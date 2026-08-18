@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<OutputType>Library</OutputType>
@@ -10,7 +10,7 @@
 		<CustomManagedPath>$(ProgramFiles(x86))\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed</CustomManagedPath>
 
 		<PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
-		<ModPublisherCommand>NewVersion</ModPublisherCommand>
+		<ModPublisherCommand>Publish</ModPublisherCommand>
 		<PDXAccountDataPath>$(USERPROFILE)\Documents\Paradox Interactive\pdx_account.txt</PDXAccountDataPath>
 	</PropertyGroup>
 
@@ -129,6 +129,9 @@
 		</None>
 
 		<None Update="hi-IN.loc.cid">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+		<None Update="in.jpg">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 	</ItemGroup>

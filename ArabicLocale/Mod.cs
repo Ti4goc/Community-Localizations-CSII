@@ -15,7 +15,6 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
-using System.Text;
 
 using UnityEngine;
 
@@ -40,7 +39,16 @@ namespace ArabicLocale
 
         public void OnLoad(UpdateSystem updateSystem)
         {
-            log.Info("=== Arabic Locale Mod Loading ===");
+            // Register a tiny in-memory locale before doing any logging, asset
+            // lookup, file I/O, JSON deserialization or reflection. This is the
+            // earliest point available to a regular Paradox code mod.
+            var localizationManager = GameManager.instance.localizationManager;
+            localizationManager.AddSource(
+                "ar-SA",
+                BootstrapLocaleSource.Instance);
+            localizationManager.LoadAvailableLocales();
+
+            log.Info("=== ArabicLocale Mod Loading ===");
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
             {
@@ -48,13 +56,23 @@ namespace ArabicLocale
 
                 if (!string.IsNullOrEmpty(modDirectory))
                 {
-                    TryAddVanillaSource(modDirectory);
+                    TryAddVanillaSource(
+                        localizationManager,
+                        modDirectory);
+
+                    TryAddDlcSources(
+                        localizationManager,
+                        modDirectory);
+
                     _crowdinThumbnailUri =
                         $"assetdb://user/Mods/{Path.GetFileName(modDirectory)}/ar.jpg";
                 }
             }
 
-            GameManager.instance.localizationManager.LoadAvailableLocales();
+            // Refresh once more after the complete 22,000-entry source has
+            // replaced the minimal bootstrap source.
+            localizationManager.LoadAvailableLocales();
+            TryRefreshLoadingHints();
 
             typeof(InterfaceSettings)
                 .GetMethod(
@@ -116,7 +134,9 @@ namespace ArabicLocale
             }
         }
 
-        private void TryAddVanillaSource(string modDir)
+        private void TryAddVanillaSource(
+            LocalizationManager localizationManager,
+            string modDir)
         {
             try
             {
@@ -164,7 +184,7 @@ namespace ArabicLocale
                     }
                 }
 
-                GameManager.instance.localizationManager.AddSource(
+                localizationManager.AddSource(
                     "ar-SA",
                     new VanillaLocaleSource(allEntries, indexCounts));
 
@@ -172,12 +192,86 @@ namespace ArabicLocale
                     $"Added {allEntries.Count} entries, " +
                     $"{indexCounts.Count} indexed categories");
 
-                TryRefreshLoadingHints();
             }
             catch (Exception e)
             {
                 log.Warn(
                     $"Could not add vanilla source: {e.Message}");
+            }
+        }
+
+        // Loads translations for the Creator Packs / DLC (Bridges & Ports,
+        // City Stations, Dragon Gate, Leisure Venues, Mediterranean
+        // Heritage, Modern Architecture, Office Evolution, Skyscrapers,
+        // Supply Chains, Urban Promenades). Each pack lives in its own
+        // subfolder under Localization/ar-SA/ with one or more JSON
+        // files inside - any filename is accepted, since different packs
+        // were populated at different times using different naming
+        // conventions (some as <locale>.json, some as <PackName>.json
+        // straight from a Crowdin export). Missing/DLC-not-owned packs
+        // simply translate keys the game never asks for, which is
+        // harmless.
+        private void TryAddDlcSources(
+            LocalizationManager localizationManager,
+            string modDir)
+        {
+            try
+            {
+                var localizationDir = Path.Combine(modDir, "Localization", "ar-SA");
+
+                if (!Directory.Exists(localizationDir))
+                {
+                    return;
+                }
+
+                foreach (var packDir in Directory.GetDirectories(localizationDir))
+                {
+                    var packName = Path.GetFileName(packDir);
+
+                    // Vanilla is loaded separately above. Mod/ holds
+                    // per-third-party-mod translations (a different
+                    // feature) and is intentionally not loaded here.
+                    if (packName == "Vanilla" || packName == "Mod")
+                    {
+                        continue;
+                    }
+
+                    foreach (var jsonFile in Directory.GetFiles(packDir, "*.json"))
+                    {
+                        if (jsonFile.EndsWith(".backup.json", StringComparison.OrdinalIgnoreCase))
+                        {
+                            continue;
+                        }
+
+                        try
+                        {
+                            var entries =
+                                JsonConvert.DeserializeObject<Dictionary<string, string>>(
+                                    File.ReadAllText(jsonFile));
+
+                            if (entries == null || entries.Count == 0)
+                            {
+                                continue;
+                            }
+
+                            localizationManager.AddSource(
+                                "ar-SA",
+                                new VanillaLocaleSource(entries, new Dictionary<string, int>()));
+
+                            log.Info(
+                                $"Added {entries.Count} entries from " +
+                                $"{packName}/{Path.GetFileName(jsonFile)}");
+                        }
+                        catch (Exception e)
+                        {
+                            log.Warn($"Failed to load {jsonFile}: {e.Message}");
+                        }
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                log.Warn($"TryAddDlcSources failed: {e.Message}");
             }
         }
 
@@ -331,132 +425,196 @@ namespace ArabicLocale
                     indexCounts[kv.Key] = kv.Value;
                 }
 
-                foreach (var kv in _entries)
-                {
-                    yield return new KeyValuePair<string, string>(kv.Key, FixBidi(kv.Value));
-                }
+                return _entries;
             }
 
             public void Unload()
             {
             }
+        }
 
-            private static readonly System.Text.RegularExpressions.Regex PlaceholderPattern =
-                new System.Text.RegularExpressions.Regex(
-                    "\\{[A-Za-z0-9_]+\\}",
-                    System.Text.RegularExpressions.RegexOptions.Compiled);
+        private sealed class BootstrapLocaleSource : IDictionarySource
+        {
+            public static readonly BootstrapLocaleSource Instance =
+                new BootstrapLocaleSource();
 
-            private static string FixBidi(string text)
+            private static readonly KeyValuePair<string, string>[] Entries =
             {
-                if (string.IsNullOrEmpty(text)) return text;
+        new KeyValuePair<string, string>(
+            "Loading.LOADING_TITLE",
+            "جارٍ التحميل..."),
 
-                // Processa o texto linha a linha. Permite quebrar frases longas no JSON
-                // usando \n sem destruir a lógica RTL e o alinhamento no COHTML.
-                string[] lines = text.Split(new[] { "\r\n", "\n" }, StringSplitOptions.None);
-                for (int i = 0; i < lines.Length; i++)
-                {
-                    lines[i] = FixBidiLine(lines[i]);
-                }
-                return string.Join("\n", lines);
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE",
+            "38"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:0",
+            "يمكن بناء سكك الترام مباشرة فوق الطرق الموجودة.\nلا حاجة لإعادة بناء أي شيء."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:1",
+            "تحقق مما إذا كان بإمكانك شراء قطعة خريطة جديدة!\nإذا كانت المساحة المتاحة للبناء تنفد،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:2",
+            "يتم عرض نطاق تغطية الخدمة للمباني الموجودة من النوع نفسه.\nعند وضع مبنى خدمة بلدية،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:3",
+            "الروابط الخارجية هي أي مسارات برية أو بحرية أو جوية تربط مدينتك بالخارج.\nتتولى هذه الروابط حركة التصدير والاستيراد والسياحة."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:4",
+            "يمكن استخدام العديد من الأدوات بأوضاع مختلفة.\nتحقق من أسفل يسار الشاشة للاطلاع على الخيارات."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:5",
+            "تعمل المناطق السكنية بشكل أفضل بالقرب من أماكن العمل."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:6",
+            "تعمل المناطق التجارية بشكل أفضل بالقرب من الزبائن المحتملين."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:7",
+            "لكنها تسبب أيضًا تلوثًا.\nتعمل المناطق الصناعية بشكل أفضل بالقرب من الموارد،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:8",
+            "عن طريق تعيين نوع منطقة جديد فوق القديم.\nيمكن إعادة تقسيم المناطق الموجودة ببساطة"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:9",
+            "الوصول إلى معالم جديدة يتيح الوصول إلى خدمات بلدية جديدة."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:10",
+            "مساهمة السكان والشركات والصناعات في ميزانية المدينة.\nمن خلال تعديل الضرائب، يمكنك تحديد مقدار"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:11",
+            "من شاشة اقتصاد المدينة.\nيمكن تعديل ميزانية كل خدمة بلدية على حدة"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:12",
+            "بعض الوقت خارج الخدمة للتزود بالوقود والصيانة وما إلى ذلك.\nبعد كل وردية عمل، تحتاج مركبات الخدمة البلدية إلى قضاء\nتعمل بعض الترقيات على تقصير هذه المدة."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:13",
+            "أيضًا على منصات مرتفعة وكذلك تحت الأرض.\nبالإضافة إلى مستوى الأرض، يمكن بناء الطرق والسكك"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:14",
+            "وكذلك من الأنهار والبحيرات.\nيمكن ضخ المياه العذبة من الرواسب الجوفية"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:15",
+            "تعرض طبقات المعلومات بيانات عن المدينة عبر تراكبات بصرية.\nتساعدك هذه على فهم ما يحدث وأين."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:16",
+            "تمتلك المباني المقسمة إلى مناطق خمسة مستويات تطوير.\nالمباني الأعلى مستوى لها تكاليف صيانة أكبر، لكنها تنتج نفايات وتلوثًا أقل.\nكما تستهلك ماءً الكهرباء أقل."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:17",
+            "قد تضرب الكوارث الطبيعية المدينة بشكل عشوائي.\nيمكن لأنظمة الإنذار وملاجئ الطوارئ مساعدة سكانك عند حدوث ذلك.\nيمكن أيضًا تعطيل الكوارث الطبيعية من قائمة الخيارات."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:18",
+            "تُستخدم الموارد الطبيعية من قبل الصناعة المحلية.\nتظهر أيضًا صناعات أخرى ذات صلة.\nعندما تكون لديك صناعات زراعية أو حراجية أو استخراج نفط أو تعدين نشطة،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:19",
+            "يمكن تحديد كل مواطن ومركبة ومبنى على حدة.\nيفتح هذا لوحة معلومات تعرض لك المزيد من التفاصيل."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:20",
+            "في لوحة المعالم، ضمن أشجار التطوير الخاصة بها.\nيمكن فتح الأشكال المتقدمة لمباني الخدمات البلدية"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:21",
+            "راقب تشيربر، خلاصة التواصل الاجتماعي.\nأو بشكل سيئ. سيكتب سكانك بالتأكيد عندما تسير الأمور على ما يرام."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:22",
+            "يمكنك إيقاف تدفق الزمن مؤقتًا أو تسريعه عند الحاجة.\nأدوات التحكم موجودة في الزاوية السفلية اليسرى من شاشتك."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:23",
+            "يمكن ترقية معظم مباني الخدمة البلدية أكثر بعد بنائها.\nتعزز الترقيات القدرة التشغيلية للمبنى أو توفر وظائف إضافية."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:24",
+            "يمكنك سن سياسات لتغيير كيفية عمل أشياء معينة في المدينة.\nوسياسات المناطق من لوحات معلومات كل منطقة على حدة.\nيمكن تفعيل السياسات على مستوى المدينة من لوحة معلومات المدينة،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:25",
+            "مما يؤدي إلى انخفاض سرعات القيادة ويزيد من احتمالية الحوادث.\nيسبب الطقس وحركة المرور تآكلًا في الطرق،\nتتولى خدمة صيانة الطرق البلدية إصلاح الطرق."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:26",
+            "من خلال بناء ترقية مهبط المروحيات على مباني الخدمات ذات الصلة.\nيُمنح الوصول إلى مروحيات الطوارئ الطبية والشرطة والإطفاء"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:27",
+            "لأن الطرق مزودة ببنية تحتية متكاملة للكهرباء والمياه.\nتحتاج معظم المباني إلى اتصال بالطريق،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:28",
+            "عند وضع مناطق صناعية أو محطات طاقة تعمل بحرق الوقود.\nانتبه لمواقع رواسب المياه الجوفية لتجنب تلويثها"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:29",
+            "في الزاوية العلوية اليمنى من شاشتك، حتى تتمكن من العودة إليها متى شئت.\nتُجمع كل نصوص الإرشاد داخل اللعبة في لوحة المستشار"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:30",
+            "يتطلب شراء قطعة خريطة جديدة كلًا من المال وتصاريح توسع كافية."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:31",
+            "يحدد إعداد الطابع العام النمط الافتراضي للمباني والطرق.\nيمكنك دائمًا تغيير هذا داخل اللعبة إذا أردت."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:32",
+            "بناء مجموعتين من الطرق أو السكك بجانب بعضهما.\nيتيح لك الوضع المتوازي في خيارات الأداة"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:33",
+            "إلى موقع جديد عن طريق فتح لوحة معلومات المبنى واختيار نقل.\nيمكن نقل مباني الخدمة البلدية والمباني المميزة الموجودة"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:34",
+            "تتوفر الحافلات الكهربائية من خلال ترقية مستودع الحافلات."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:35",
+            "افتح لوحة معلومات المبنى واختر مناطق التشغيل.\nإذا أردت أن تعمل خدمة بلدية داخل منطقة معينة فقط،"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:36",
+            "انتبه عند بناء محطات ضخ المياه.\nالمياه الملوثة تُمرض السكان."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:37",
+            "يتأثر عدد مسارات انعطاف في التقاطع بأنواع الطرق.\nجرّب استخدام الطرق غير المتماثلة حيث تحتاج إلى مسارات انعطاف أكثر.")
+    };
+
+            private BootstrapLocaleSource()
+            {
             }
 
-            private static string FixBidiLine(string text)
+            public IEnumerable<KeyValuePair<string, string>> ReadEntries(
+                IList<IDictionaryEntryError> errors,
+                Dictionary<string, int> indexCounts)
             {
-                if (string.IsNullOrEmpty(text) || text.Length < 2) return text;
-
-                var tokens = new List<string>();
-                int lastEnd = 0;
-                foreach (System.Text.RegularExpressions.Match m in PlaceholderPattern.Matches(text))
-                {
-                    if (m.Index > lastEnd) tokens.Add(text.Substring(lastEnd, m.Index - lastEnd));
-                    tokens.Add(m.Value);
-                    lastEnd = m.Index + m.Length;
-                }
-                if (lastEnd < text.Length) tokens.Add(text.Substring(lastEnd));
-
-                var runs = new List<(bool isArabic, StringBuilder text)>();
-                bool? currentIsArabic = null;
-
-                foreach (var token in tokens)
-                {
-                    bool isPlaceholder = token.Length > 0 && token[0] == '{';
-                    if (isPlaceholder)
-                    {
-                        if (currentIsArabic == null || currentIsArabic != false)
-                        {
-                            runs.Add((false, new StringBuilder()));
-                            currentIsArabic = false;
-                        }
-                        runs[runs.Count - 1].text.Append(token);
-                        continue;
-                    }
-
-                    foreach (char c in token)
-                    {
-                        bool? strongType = GetStrongDirection(c);
-
-                        if (strongType.HasValue)
-                        {
-                            if (currentIsArabic == null || currentIsArabic != strongType)
-                            {
-                                runs.Add((strongType.Value, new StringBuilder()));
-                                currentIsArabic = strongType;
-                            }
-                        }
-                        else if (runs.Count == 0)
-                        {
-                            runs.Add((false, new StringBuilder()));
-                            currentIsArabic = false;
-                        }
-
-                        runs[runs.Count - 1].text.Append(c);
-                    }
-                }
-
-                // CORREÇÃO DA PONTUAÇÃO: Separa a pontuação neutra no fim da frase árabe
-                // e cria um bloco separado. Ao inverter os runs, a pontuação vai para a esquerda!
-                if (runs.Count > 0 && runs[runs.Count - 1].isArabic)
-                {
-                    var lastRunText = runs[runs.Count - 1].text.ToString();
-                    int trailingNeutrals = 0;
-                    for (int i = lastRunText.Length - 1; i >= 0; i--)
-                    {
-                        if (GetStrongDirection(lastRunText[i]) == null && !IsPlaceholderEnd(lastRunText, i)) trailingNeutrals++;
-                        else break;
-                    }
-
-                    if (trailingNeutrals > 0)
-                    {
-                        string neutrals = lastRunText.Substring(lastRunText.Length - trailingNeutrals);
-                        runs[runs.Count - 1].text.Length -= trailingNeutrals;
-                        runs.Add((false, new StringBuilder(neutrals)));
-                    }
-                }
-
-                bool hasArabic = false;
-                foreach (var run in runs) if (run.isArabic) { hasArabic = true; break; }
-
-                // Se a frase não tiver árabe, o jogo renderiza normalmente (ex: se o idioma reverter para inglês)
-                if (!hasArabic) return text;
-
-                runs.Reverse();
-
-                var result = new StringBuilder();
-                foreach (var run in runs) result.Append(run.text);
-
-                return result.ToString();
+                indexCounts["Loading.HINTMESSAGE"] = 38;
+                return Entries;
             }
 
-            private static bool IsPlaceholderEnd(string text, int index)
+            public void Unload()
             {
-                return text[index] == '}';
-            }
-
-            private static bool? GetStrongDirection(char c)
-            {
-                if ((c >= '؀' && c <= 'ۿ') || (c >= 'ݐ' && c <= 'ݿ')) return true;
-                if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9')) return false;
-                return null;
             }
         }
     }

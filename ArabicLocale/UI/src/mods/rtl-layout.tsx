@@ -1,8 +1,14 @@
 import { useEffect, useRef, useState } from "react";
+import { useLocalization } from "cs2/l10n";
 
 const STYLE_ID = "arabic-locale-rtl-style";
 const STORAGE_KEY = "arabic-locale-rtl-enabled";
 const TOOLBAR_TOGGLE_ID = "arabic-locale-rtl-toolbar-toggle";
+// Only present in ar-SA.json. translate() resolves through whichever locale
+// dictionary is currently active, so this is null unless Arabic is the
+// player's active language — used to gate RTL on/off so it never leaks into
+// other (LTR) languages.
+const ACTIVE_LOCALE_MARKER = "ArabicLocale.RTL_ACTIVE_LOCALE_MARKER";
 // Matches the "Economy" infoview icon in the bottom toolbar — used only as a
 // stable anchor to find the toolbar row (`end_G0e`) and insert our own
 // toggle right after it, styled with the game's own button classes so it
@@ -1469,26 +1475,39 @@ function removeToolbarToggle() {
 }
 
 export const RtlLayoutComponent = () => {
+  const loc = useLocalization();
+  // translate() only finds this key while ar-SA is the game's active locale
+  // (it comes from our own Vanilla source, merged into whichever dictionary
+  // is currently selected). If the player picks another language, this goes
+  // back to null and RTL must never be applied.
+  const isArabicActive = loc.translate(ACTIVE_LOCALE_MARKER, null) !== null;
+
   const [enabled, setEnabled] = useState<boolean>(readStoredEnabled);
+  const effectiveEnabled = isArabicActive && enabled;
 
   useEffect(() => {
-    applyRtl(enabled);
+    applyRtl(effectiveEnabled);
 
     try {
       window.localStorage.setItem(STORAGE_KEY, enabled ? "true" : "false");
     } catch {
       // ignore storage errors
     }
-  }, [enabled]);
+  }, [effectiveEnabled, enabled]);
 
-  const enabledRef = useRef(enabled);
-  enabledRef.current = enabled;
+  const enabledRef = useRef(effectiveEnabled);
+  enabledRef.current = effectiveEnabled;
 
   // Runs once: inserts the toolbar button and keeps re-inserting it if the
   // toolbar remounts. Reads enabledRef instead of `enabled` directly so this
   // effect doesn't need to restart (and tear down/recreate the button) every
   // time the user toggles RTL — that's handled by the effect below instead.
   useEffect(() => {
+    if (!isArabicActive) {
+      removeToolbarToggle();
+      return;
+    }
+
     const toggle = () => setEnabled((prev) => !prev);
     const trySync = () => syncToolbarToggle(enabledRef.current, toggle);
 
@@ -1500,11 +1519,11 @@ export const RtlLayoutComponent = () => {
       observer.disconnect();
       removeToolbarToggle();
     };
-  }, []);
+  }, [isArabicActive]);
 
   useEffect(() => {
-    document.getElementById(TOOLBAR_TOGGLE_ID)?.classList.toggle("item-selected_tAM", enabled);
-  }, [enabled]);
+    document.getElementById(TOOLBAR_TOGGLE_ID)?.classList.toggle("item-selected_tAM", effectiveEnabled);
+  }, [effectiveEnabled]);
 
   return null;
 };

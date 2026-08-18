@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate Low Density Business",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Create a bustling shopping district infused with Chinese iconography. This zone provides your city with low density businesses. ",
+  "Assets.NAME[CCP6_ServiceBuilding01]": "بوابة صينية صغيرة",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "القوس الصيني التقليدي هو عمارة أيقونية في الصين، ومبنى رمزي للأحياء الصينية خارج الصين.",
+  "Assets.NAME[CCP6_ServiceBuilding02]": "بوابة صينية كبيرة",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "القوس الصيني التقليدي هو عمارة أيقونية في الصين، ومبنى رمزي للأحياء الصينية خارج الصين.",
+  "Assets.NAME[CCP6_ServiceBuilding03]": "معبد صيني تقليدي",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "تم ترميمه مؤخرًا، وهذا المعبد الصيني التقليدي ليس مكانًا للعبادة فحسب، بل يجذب أيضًا السياح من جميع أنحاء العالم.",
+  "Assets.NAME[CCP6_ServiceBuilding04]": "مدرسة ثانوية صينية",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "مدرسة للمراهقين في المبنى التاريخي. توفر المستوى الثاني من التعليم.\r\nيمكن ترقيتها بجناح إضافي.",
+  "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "الجناح الإضافي",
+  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "مبنيان إضافيان على كلا الجانبين يوفران مساحة أكبر لمزيد من الطلاب",
+  "Assets.NAME[CCP6_CommercialHighSignature01]": "فندق السلالة الكبرى",
+  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "مبنى فندقي كبير يجمع بين الطرازين الصيني والغربي، يوفر أماكن إقامة وفيرة للسياح ورجال الأعمال المسافرين.",
+  "Assets.NAME[DragonGatePack]": "Creator Pack: Dragon Gate",
+  "Assets.NAME[DragonGate]": "Creator Pack: Dragon Gate"
+}

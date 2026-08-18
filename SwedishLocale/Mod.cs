@@ -39,7 +39,16 @@ namespace SwedishLocale
 
         public void OnLoad(UpdateSystem updateSystem)
         {
-            log.Info("=== Swedish Locale Mod Loading ===");
+            // Register a tiny in-memory locale before doing any logging, asset
+            // lookup, file I/O, JSON deserialization or reflection. This is the
+            // earliest point available to a regular Paradox code mod.
+            var localizationManager = GameManager.instance.localizationManager;
+            localizationManager.AddSource(
+                "sv-SE",
+                BootstrapLocaleSource.Instance);
+            localizationManager.LoadAvailableLocales();
+
+            log.Info("=== SwedishLocale Mod Loading ===");
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
             {
@@ -47,14 +56,19 @@ namespace SwedishLocale
 
                 if (!string.IsNullOrEmpty(modDirectory))
                 {
-                    TryAddVanillaSource(modDirectory);
+                    TryAddVanillaSource(
+                        localizationManager,
+                        modDirectory);
 
                     _crowdinThumbnailUri =
                         $"assetdb://user/Mods/{Path.GetFileName(modDirectory)}/se.jpg";
                 }
             }
 
-            GameManager.instance.localizationManager.LoadAvailableLocales();
+            // Refresh once more after the complete 22,000-entry source has
+            // replaced the minimal bootstrap source.
+            localizationManager.LoadAvailableLocales();
+            TryRefreshLoadingHints();
 
             typeof(InterfaceSettings)
                 .GetMethod(
@@ -116,7 +130,9 @@ namespace SwedishLocale
             }
         }
 
-        private void TryAddVanillaSource(string modDir)
+        private void TryAddVanillaSource(
+            LocalizationManager localizationManager,
+            string modDir)
         {
             try
             {
@@ -164,7 +180,7 @@ namespace SwedishLocale
                     }
                 }
 
-                GameManager.instance.localizationManager.AddSource(
+                localizationManager.AddSource(
                     "sv-SE",
                     new VanillaLocaleSource(allEntries, indexCounts));
 
@@ -172,7 +188,6 @@ namespace SwedishLocale
                     $"Added {allEntries.Count} entries, " +
                     $"{indexCounts.Count} indexed categories");
 
-                TryRefreshLoadingHints();
             }
             catch (Exception e)
             {
@@ -332,6 +347,191 @@ namespace SwedishLocale
                 }
 
                 return _entries;
+            }
+
+            public void Unload()
+            {
+            }
+        }
+
+        private sealed class BootstrapLocaleSource : IDictionarySource
+        {
+            public static readonly BootstrapLocaleSource Instance =
+                new BootstrapLocaleSource();
+
+            private static readonly KeyValuePair<string, string>[] Entries =
+            {
+        new KeyValuePair<string, string>(
+            "Loading.LOADING_TITLE",
+            "Laster inn..."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE",
+            "38"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:0",
+            "Spårvagnsspår kan byggas direkt ovanpå befintliga vägar. Du behöver inte bygga om något."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:1",
+            "Om du börjar få ont om byggutrymme kan du se efter om du kan köpa en ny kartplatta!"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:2",
+            "När du placerar en kommunal servicebyggnad visas täckningsområdet för befintliga byggnader av samma typ."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:3",
+            "Externa förbindelser är alla land-, sjö- och flygrutter som leder ut ur staden. De hanterar export, import och turisttrafik."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:4",
+            "Många verktyg kan användas i olika lägen. Kontrollera alternativen längst ned till vänster på skärmen."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:5",
+            "Bostadsområden fungerar bäst nära arbetsplatser."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:6",
+            "Kommersiella områden fungerar bäst nära potentiella kunder."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:7",
+            "Industriområden fungerar bäst nära naturresurser, men orsakar också föroreningar."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:8",
+            "Befintliga zoner kan ändras genom att helt enkelt placera en ny zontyp ovanpå den gamla."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:9",
+            "När du når nya milstolpar får du tillgång till nya kommunala tjänster."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:10",
+            "Genom att justera skatterna kan du bestämma hur mycket invånare, företag och industrier ska bidra till stadens budget."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:11",
+            "Budgeten för varje kommunal tjänst kan justeras separat på stadens ekonomiskärm."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:12",
+            "Efter varje arbetspass måste servicefordon tas ur drift en stund för tankning, underhåll och liknande. Vissa uppgraderingar förkortar denna tid."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:13",
+            "Vägar och spår kan byggas på marknivå, på upphöjda konstruktioner och under jord."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:14",
+            "Färskvatten kan pumpas upp ur underjordiska vattenreserver samt från floder och sjöar."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:15",
+            "Informationsvyer visar uppgifter om staden med visuella överlägg. De hjälper dig att förstå vad som händer och var."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:16",
+            "Zonindelade byggnader har fem utvecklingsnivåer. Byggnader på högre nivåer har högre underhållskostnader, men producerar mindre avfall och föroreningar. De förbrukar också mindre vatten och el."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:17",
+            "Naturkatastrofer kan drabba staden slumpmässigt. Varningssystem och skyddsrum kan hjälpa invånarna när det händer. Naturkatastrofer kan även inaktiveras i inställningsmenyn."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:18",
+            "Naturresurser används av den lokala industrin. När jordbruk, skogsbruk, oljeborrning eller gruvdrift är aktiva kan även andra relaterade industrier dyka upp."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:19",
+            "Varje invånare, fordon och byggnad kan väljas separat. Då öppnas en informationspanel med mer information."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:20",
+            "Avancerade kommunala servicebyggnader kan låsas upp i milstolpspanelen under respektive utvecklingsträd."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:21",
+            "Håll ett öga på Chirper, stadens sociala medieflöde. Invånarna skriver garanterat när något går bra. Eller dåligt."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:22",
+            "Du kan pausa tiden eller öka hastigheten när det behövs. Kontrollerna finns längst ned till vänster på skärmen."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:23",
+            "De flesta kommunala servicebyggnader kan uppgraderas efter att de har byggts. Uppgraderingar ökar byggnadens kapacitet eller ger ytterligare funktioner."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:24",
+            "Du kan införa riktlinjer som ändrar hur vissa delar av staden fungerar. Stadsövergripande riktlinjer aktiveras i stadens informationspanel och distriktsriktlinjer i informationspanelen för respektive distrikt."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:25",
+            "Väder och trafik sliter på vägarna, vilket sänker körhastigheten och ökar olycksrisken. Vägreparationer sköts av den kommunala vägunderhållstjänsten."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:26",
+            "Tillgång till ambulans-, polis- och brandbekämpningshelikoptrar fås genom att bygga helikopterplattans uppgradering på relevanta servicebyggnader."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:27",
+            "De flesta byggnader behöver en väganslutning, eftersom vägar har inbyggd el- och vatteninfrastruktur."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:28",
+            "Var uppmärksam på var grundvattenreserverna finns så att de inte förorenas när du placerar industriområden eller bränsleeldade kraftverk."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:29",
+            "Alla hjälptexter i spelet samlas i rådgivarpanelen längst upp till höger på skärmen, så att du kan återvända till dem när det behövs."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:30",
+            "För att köpa nya kartplattor behöver du både pengar och tillräckligt många expansionstillstånd."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:31",
+            "Inställningen för globalt tema bestämmer standardstilen för byggnader och vägar. Du kan alltid ändra detta under spelets gång."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:32",
+            "Det parallella läget i verktygsalternativen låter dig bygga två uppsättningar vägar eller spår bredvid varandra."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:33",
+            "Befintliga kommunala servicebyggnader och signaturbyggnader kan flyttas genom att öppna byggnadens informationspanel och välja Flytta."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:34",
+            "Elbussar blir tillgängliga genom en uppgradering av bussdepån."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:35",
+            "Om du vill att en kommunal tjänst endast ska arbeta inom ett visst distrikt öppnar du byggnadens informationspanel och väljer Verksamhetsområden."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:36",
+            "Var försiktig när du bygger vattenpumpstationer. Förorenat vatten gör invånarna sjuka."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:37",
+            "Antalet svängfält i en korsning påverkas av vägtyperna. Prova asymmetriska vägar där fler svängfält behövs.")
+    };
+
+            private BootstrapLocaleSource()
+            {
+            }
+
+            public IEnumerable<KeyValuePair<string, string>> ReadEntries(
+                IList<IDictionaryEntryError> errors,
+                Dictionary<string, int> indexCounts)
+            {
+                indexCounts["Loading.HINTMESSAGE"] = 38;
+                return Entries;
             }
 
             public void Unload()

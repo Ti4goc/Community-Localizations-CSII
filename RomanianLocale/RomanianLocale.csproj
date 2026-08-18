@@ -12,6 +12,8 @@
 		<PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
 		<ModPublisherCommand>NewVersion</ModPublisherCommand>
 		<PDXAccountDataPath>$(USERPROFILE)\Documents\Paradox Interactive\pdx_account.txt</PDXAccountDataPath>
+		<CSIIUserDataPath>$(USERPROFILE)\AppData\LocalLow\Colossal Order\Cities Skylines II</CSIIUserDataPath>
+		<LocalModPath>$(CSIIUserDataPath)\Mods\RomanianLocale</LocalModPath>
 	</PropertyGroup>
 
 	<Import Project="$([System.Environment]::GetEnvironmentVariable('CSII_TOOLPATH', 'EnvironmentVariableTarget.User'))\Mod.props" />
@@ -103,16 +105,16 @@
 		<None Include="$(ModTargetsFile)" Link="Properties\Mod.targets" />
 	</ItemGroup>
 
-	<Target Name="SetupPublishAttributes" BeforeTargets="BeforeBuild">
+	<Target Name="SetupPublishAttributes" BeforeTargets="BeforeBuild" Condition="'$(DesignTimeBuild)' != 'true'">
 		<XmlPoke
 		  XmlInputPath="$(MSBuildProjectDirectory)\$(PublishConfigurationPath)"
-		  Value="$([System.IO.File]::ReadAllText($(MSBuildProjectDirectory)\LongDescription.md))"
-		  Query="//LongDescription" />
+		  Value="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\LongDescription.md'))"
+		  Query="/Publish/LongDescription" />
 
 		<XmlPoke
 		  XmlInputPath="$(MSBuildProjectDirectory)\$(PublishConfigurationPath)"
-		  Value="$([System.IO.File]::ReadAllText($(MSBuildProjectDirectory)\ChangeLog.md))"
-		  Query="//ChangeLog" />
+		  Value="$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)\ChangeLog.md'))"
+		  Query="/Publish/ChangeLog" />
 	</Target>
 
 	<ItemGroup>
@@ -131,6 +133,38 @@
 		<None Update="ro-RO.loc.cid">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
+
+		<None Update="ro.jpg">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+
+		<None Update="Properties\Thumbnail.jpg">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
 	</ItemGroup>
+
+	<Target Name="RemoveStaleGeneratedContent" BeforeTargets="BeforeBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+		<RemoveDir Directories="$(TargetDir)Localization" Condition="Exists('$(TargetDir)Localization')" />
+	</Target>
+
+	<Target Name="InstallLocalMod" AfterTargets="Build" Condition="'$(DesignTimeBuild)' != 'true'">
+		<MakeDir Directories="$(LocalModPath)" />
+
+		<ItemGroup>
+			<OutputModFiles Include="$(TargetDir)**\*" />
+			<CurrentLocalizationFiles Include="$(MSBuildProjectDirectory)\Localization\**\*.json" Exclude="$(MSBuildProjectDirectory)\Localization\**\*.backup.json" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\i18n.json" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\ro-RO.loc" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\ro-RO.loc.cid" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\ro.jpg" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\Properties\Thumbnail.jpg" />
+		</ItemGroup>
+
+		<Copy SourceFiles="@(OutputModFiles)" DestinationFiles="@(OutputModFiles->'$(LocalModPath)\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="false" />
+		<Copy SourceFiles="@(CurrentLocalizationFiles)" DestinationFiles="@(CurrentLocalizationFiles->'$(LocalModPath)\Localization\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="false" />
+		<Copy SourceFiles="@(CurrentRootFiles)" DestinationFiles="@(CurrentRootFiles->'$(LocalModPath)\%(Filename)%(Extension)')" SkipUnchangedFiles="false" />
+
+		<Message Text="Mod instalado localmente em: $(LocalModPath)" Importance="high" />
+	</Target>
 
 </Project>

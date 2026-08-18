@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate Low Density Business",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Create a bustling shopping district infused with Chinese iconography. This zone provides your city with low density businesses. ",
+  "Assets.NAME[CCP6_ServiceBuilding01]": "Μικρή Κινεζική Πύλη",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "Η παραδοσιακή κινεζική αψίδα είναι εμβληματική αρχιτεκτονική στην Κίνα και συμβολικό κτίριο των Κινεζικών Συνοικιών εκτός Κίνας.",
+  "Assets.NAME[CCP6_ServiceBuilding02]": "Μεγάλη Κινεζική Πύλη",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "Η παραδοσιακή κινεζική αψίδα είναι εμβληματική αρχιτεκτονική στην Κίνα και συμβολικό κτίριο των Κινεζικών Συνοικιών εκτός Κίνας.",
+  "Assets.NAME[CCP6_ServiceBuilding03]": "Παραδοσιακός Κινεζικός Ναός",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Πρόσφατα ανακαινισμένος, αυτός ο παραδοσιακός κινεζικός ναός δεν είναι μόνο χώρος λατρείας, αλλά προσελκύει και τουρίστες από όλο τον κόσμο.",
+  "Assets.NAME[CCP6_ServiceBuilding04]": "Κινεζικό Λύκειο",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Ένα σχολείο για εφήβους στο ιστορικό κτίριο. Παρέχει το δεύτερο επίπεδο εκπαίδευσης.\r\nΜπορεί να αναβαθμιστεί με πτέρυγα επέκτασης.",
+  "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "Πτέρυγα Επέκτασης",
+  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Δύο κτίρια επέκτασης και στις δύο πλευρές προσφέρουν περισσότερο χώρο για περισσότερους μαθητές.",
+  "Assets.NAME[CCP6_CommercialHighSignature01]": "Ξενοδοχείο Μεγάλη Δυναστεία",
+  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Ένα μεγάλο ξενοδοχείο που συνδυάζει κινεζικό και δυτικό στιλ προσφέρει άφθονο κατάλυμα για τουρίστες και επαγγελματίες ταξιδιώτες.",
+  "Assets.NAME[DragonGatePack]": "Creator Pack: Dragon Gate",
+  "Assets.NAME[DragonGate]": "Creator Pack: Dragon Gate"
+}

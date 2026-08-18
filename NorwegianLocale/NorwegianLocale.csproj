@@ -10,7 +10,7 @@
 		<CustomManagedPath>$(ProgramFiles(x86))\Steam\steamapps\common\Cities Skylines II\Cities2_Data\Managed</CustomManagedPath>
 
 		<PublishConfigurationPath>Properties\PublishConfiguration.xml</PublishConfigurationPath>
-		<ModPublisherCommand>Publish</ModPublisherCommand>
+		<ModPublisherCommand>NewVersion</ModPublisherCommand>
 		<PDXAccountDataPath>$(USERPROFILE)\Documents\Paradox Interactive\pdx_account.txt</PDXAccountDataPath>
 	</PropertyGroup>
 

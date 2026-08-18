@@ -1,7 +1,7 @@
 <Publish>
   <!-- Leave empty for the first publication. After Paradox assigns an ID,
        insert it here and change ModPublisherCommand to Update in the csproj. -->
-  <ModId Value="" />
+  <ModId Value="154199" />
   <DisplayName Value="Swedish Localization" />
   <ShortDescription Value="Swedish  translation for Cities: Skylines II" />
   <!-- Updated automatically from LongDescription.md before every build. -->
@@ -11,7 +11,9 @@ A Swedish (sv-SE) translation for Cities: Skylines II, adapted with clear termin
 
 ## Translation Progress
 
-This is the first release. The main elements of the base game are already translated, and the overall translation is currently at **99%**. DLC region packs and other content packs are not yet translated, but support for them is planned for an upcoming update.
+* **Vanilla (base game):** 22,118 / 22,120 (**100.0%**)
+* **Creator Packs (9 packs):** 650 / 650 (**100.0%**)
+* **Bridges and Ports (expansion):** 1,426 / 1,426 (**100.0%**)
 
 ## A Note from the Creator
 
@@ -23,7 +25,7 @@ You must install **I18NEverywhere**, which enables this mod to translate other m
 
 ## Compatibility Warning
 
-Do not enable this mod together with another custom language localization mod, for example a Portuguese, Thai, Dutch, or other non-built-in language locale mod, at the same time. The game crashes on startup when two such locale mods are active together because they conflict internally. Only one custom language locale mod can be active at a time.
+Do not enable this mod together with another custom language localization mod (for example, a Portuguese, Thai, Dutch, or other non-built-in language locale mod) at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
 
 ## Features
 
@@ -35,36 +37,40 @@ Do not enable this mod together with another custom language localization mod, f
 
 ## DLC Support
 
-DLC region packs and content packs, including Leisure Venues, Mediterranean Heritage, Urban Promenades, Bridges and Ports, and more, are not yet translated, but support is planned for a future update.
+Creator Packs and the Bridges and Ports expansion are included in this release and continue to receive community updates.
+
+## Thumbnail Credits
+
+The flag used in this mod's thumbnail comes from [kapowaz/square-flags](https://github.com/kapowaz/square-flags). The thumbnail background was generated with AI.
 
 ## Source
 
-Source code available on [GitHub](https://github.com/Ti4goc/SwedishLocalization).</LongDescription>
-  <!-- Adapt the path only if the project is not stored in C:\Dev\SwedishLocale. -->
-  <Thumbnail Value="C:\Dev\SwedishLocale\Properties\Thumbnail.jpg" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\1.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\2.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\3.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\4.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\5.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\6.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\7.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\8.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\9.png" />
-  <Screenshot Value="C:\Dev\SwedishLocale\Properties\10.png" />
+Source code available on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).
+
+
+## Latest Update
+
+Creator Packs and Bridges and Ports translations updated in this release.</LongDescription>
+  <!-- Adapt the path only if the project is not stored in C:\Dev\Community Localizations CSII\SwedishLocale. -->
+  <Thumbnail Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\Thumbnail.jpg" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\1.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\2.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\3.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\4.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\5.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\6.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\7.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\8.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\9.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\SwedishLocale\Properties\10.png" />
   <Tag Value="Code Mod" />
   <Tag Value="European" />
-  <ModVersion Value="1.0.0" />
+  <ModVersion Value="1.0.4" />
   <GameVersion Value="1.6.*" />
   <Dependency Id="75426" DisplayName="I18n EveryWhere" />
   <!-- Updated automatically from ChangeLog.md before every build. -->
-  <ChangeLog># Initial Release
-- Added the first public version of the Swedish localization.
-- Translated the main user interface, information views, selected information panels, policies, economy panels and other core gameplay elements.
-- Added compatibility with I18NEverywhere.
-- Added a Crowdin link for community translation contributions.
-- Some editor, tutorial, glossary and asset-related texts may still remain untranslated or require revision.</ChangeLog>
+  <ChangeLog>Updated translation coverage percentages and PDX metadata for the Swedish localization release.</ChangeLog>
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
-  <ExternalLink Type="github" Url="https://github.com/Ti4goc/SwedishLocalization" />
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />
   <ContentFolder Value="$(OutputPath)" />
 </Publish>

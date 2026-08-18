@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate Low Density Business",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Create a bustling shopping district infused with Chinese iconography. This zone provides your city with low density businesses. ",
+  "Assets.NAME[CCP6_ServiceBuilding01]": "छोटा चीनी द्वार",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "पारंपरिक चीनी मेहराब चीन की एक प्रतिष्ठित वास्तुकला है, और चीन से बाहर स्थित चाइनाटाउन का एक प्रतीकात्मक भवन है।",
+  "Assets.NAME[CCP6_ServiceBuilding02]": "बड़ा चीनी द्वार",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "पारंपरिक चीनी मेहराब चीन की एक प्रतिष्ठित वास्तुकला है, और चीन से बाहर स्थित चाइनाटाउन का एक प्रतीकात्मक भवन है।",
+  "Assets.NAME[CCP6_ServiceBuilding03]": "पारंपरिक चीनी मंदिर",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "हाल ही में नवीनीकृत यह पारंपरिक चीनी मंदिर न केवल पूजा-स्थल है, बल्कि यह दुनिया भर से पर्यटकों को भी आकर्षित करता है।",
+  "Assets.NAME[CCP6_ServiceBuilding04]": "चीनी उच्च विद्यालय",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "इस ऐतिहासिक भवन में किशोरों के लिए एक विद्यालय। शिक्षा का दूसरा स्तर प्रदान करता है।\r\nएक विस्तार विंग के साथ अपग्रेड किया जा सकता है।",
+  "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "विस्तार विंग",
+  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "दोनों ओर के दो विस्तार भवन अधिक विद्यार्थियों के लिए अधिक जगह प्रदान करते हैं",
+  "Assets.NAME[CCP6_CommercialHighSignature01]": "ग्रैंड डायनेस्टी होटल",
+  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "चीनी और पश्चिमी शैलियों को मिलाने वाला यह विशाल होटल भवन पर्यटकों और व्यावसायिक यात्रियों के लिए ढेर सारी आवास सुविधाएँ प्रदान करता है।",
+  "Assets.NAME[DragonGatePack]": "Creator Pack: Dragon Gate",
+  "Assets.NAME[DragonGate]": "Creator Pack: Dragon Gate"
+}

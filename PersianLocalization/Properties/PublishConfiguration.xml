@@ -1,0 +1,79 @@
+<Publish>
+  <ModId Value="154644" />
+  <DisplayName Value="Persian Localization" />
+  <ShortDescription Value="Persian translation for Cities: Skylines II" />
+  <LongDescription># Persian Localization Mod for Cities: Skylines II
+
+A full Persian (fa-IR) localization for Cities: Skylines II — translation **and** a complete right-to-left (RTL) mirror of the game's UI, not just translated text. Panels, toolbars, sliders, charts and layouts are flipped to read naturally right-to-left, the way a Persian-speaking player expects.
+
+## Translation Progress
+
+* **Vanilla (base game):** 22,120 / 22,120 (**100.0%**)
+* **Creator Packs (9 packs):** 650 / 650 (**100.0%**)
+* **Bridges and Ports (expansion):** 1,426 / 1,426 (**100.0%**)
+
+The most-used parts of the game are already translated and mirrored: the citizen info panel (state, condition, happiness, occupation and wealth), all Infoview categories/legends/tooltips, the per-service info panels (Water, Electricity, Police, Education, Pollution, etc.), tool tooltips used while building, the Economy panel (budgets, taxes, loans), and the Paradox account/login screens.
+
+## A Note from the Creator
+
+I am not a native Persian speaker myself. This mod comes from a wish to see Cities: Skylines II properly usable — RTL layout included, not just translated words — for Persian-speaking players. Translations are contributed and reviewed by the community on [Crowdin](https://crowdin.com/project/community-localizations-csii) for free. You can also contact me directly on Discord at **Ti4goc#0001**.
+
+## Why RTL is a Technical Challenge
+
+Creating a true Right-to-Left experience in *Cities: Skylines II* is highly complex due to the game's UI engine (Cohtml). By default, the engine lacks native support for Complex Text Layout (CTL) required for RTL scripts such as Persian. Standard web development properties, such as CSS `direction: rtl` or `unicode-bidi`, are frequently ignored, stripped, or overridden by the engine's hardcoded Left-to-Right (LTR) logic. This naturally causes issues like inverted sentences, broken word wrapping on multi-line paragraphs, misplaced punctuation, and incorrect handling of mixed Persian/Latin/number strings. To overcome these deep-rooted engine limitations, this mod relies on extensive UI reverse-engineering, complex CSS structural overrides, bidi-safe formatting, and manual layout patching to force the text and interface to display correctly.
+
+## Requirements
+
+You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
+
+## Compatibility Warning
+
+Do not enable this mod together with another custom language localization mod (for example, an Arabic, Dutch, Portuguese, Thai, or other non-built-in language locale mod) at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
+
+## Features
+
+* Full right-to-left (RTL) mirroring of the game's UI: toolbar, info panels, infoviews, economy panel, tax sliders, notifications, radio player and more
+* Persian translation without changing the game's underlying visuals or gameplay
+* Bidi-safe formatting for mixed Persian/number and Persian/Latin strings
+* Mods translated automatically via I18NEverywhere
+* Consistent glossary throughout — from base game to mods
+* Additional translations maintained on [Crowdin](https://crowdin.com/project/community-localizations-csii)
+* Frequent updates
+
+## DLC Support
+
+Creator Packs and the Bridges and Ports expansion are included in this release and continue to receive community updates.
+
+## Thumbnail Credits
+
+The flag used in this mod's thumbnail comes from [kapowaz/square-flags](https://github.com/kapowaz/square-flags). The thumbnail background was generated with AI.
+
+## Source
+
+Source code available on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).
+
+
+## Latest Update
+
+Creator Packs and Bridges and Ports translations updated in this release.</LongDescription>
+  <Thumbnail Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\Thumbnail.jpg" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\1.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\2.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\3.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\4.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\5.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\6.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\7.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\8.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\9.png" />
+  <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\10.png" />
+  <Tag Value="Code Mod" />
+  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/persian-localization.1937924/" />
+  <ModVersion Value="1.0.4" />
+  <GameVersion Value="1.6.*" />
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <ChangeLog>Updated translation coverage percentages and PDX metadata for the Persian localization release.</ChangeLog>
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>

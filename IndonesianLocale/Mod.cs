@@ -39,7 +39,16 @@ namespace IndonesianLocale
 
         public void OnLoad(UpdateSystem updateSystem)
         {
-            log.Info("=== Indonesian Locale Mod Loading ===");
+            // Register a tiny in-memory locale before doing any logging, asset
+            // lookup, file I/O, JSON deserialization or reflection. This is the
+            // earliest point available to a regular Paradox code mod.
+            var localizationManager = GameManager.instance.localizationManager;
+            localizationManager.AddSource(
+                "id-ID",
+                BootstrapLocaleSource.Instance);
+            localizationManager.LoadAvailableLocales();
+
+            log.Info("=== IndonesianLocale Mod Loading ===");
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
             {
@@ -47,14 +56,19 @@ namespace IndonesianLocale
 
                 if (!string.IsNullOrEmpty(modDirectory))
                 {
-                    TryAddVanillaSource(modDirectory);
+                    TryAddVanillaSource(
+                        localizationManager,
+                        modDirectory);
 
                     _crowdinThumbnailUri =
                         $"assetdb://user/Mods/{Path.GetFileName(modDirectory)}/id.jpg";
                 }
             }
 
-            GameManager.instance.localizationManager.LoadAvailableLocales();
+            // Refresh once more after the complete 22,000-entry source has
+            // replaced the minimal bootstrap source.
+            localizationManager.LoadAvailableLocales();
+            TryRefreshLoadingHints();
 
             typeof(InterfaceSettings)
                 .GetMethod(
@@ -116,7 +130,9 @@ namespace IndonesianLocale
             }
         }
 
-        private void TryAddVanillaSource(string modDir)
+        private void TryAddVanillaSource(
+            LocalizationManager localizationManager,
+            string modDir)
         {
             try
             {
@@ -164,7 +180,7 @@ namespace IndonesianLocale
                     }
                 }
 
-                GameManager.instance.localizationManager.AddSource(
+                localizationManager.AddSource(
                     "id-ID",
                     new VanillaLocaleSource(allEntries, indexCounts));
 
@@ -172,7 +188,6 @@ namespace IndonesianLocale
                     $"Added {allEntries.Count} entries, " +
                     $"{indexCounts.Count} indexed categories");
 
-                TryRefreshLoadingHints();
             }
             catch (Exception e)
             {
@@ -332,6 +347,191 @@ namespace IndonesianLocale
                 }
 
                 return _entries;
+            }
+
+            public void Unload()
+            {
+            }
+        }
+
+        private sealed class BootstrapLocaleSource : IDictionarySource
+        {
+            public static readonly BootstrapLocaleSource Instance =
+                new BootstrapLocaleSource();
+
+            private static readonly KeyValuePair<string, string>[] Entries =
+            {
+        new KeyValuePair<string, string>(
+            "Loading.LOADING_TITLE",
+            "Memuat…"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE",
+            "38"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:0",
+            "Rel trem dapat dibangun langsung di atas jalan yang ada tanpa perlu membangunnya ulang."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:1",
+            "Jika ruang pembangunan hampir habis, pertimbangkan untuk membeli Petak Peta baru!"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:2",
+            "Saat menempatkan bangunan Layanan Kota, area jangkauan bangunan sejenis yang sudah ada akan ditampilkan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:3",
+            "Koneksi Luar adalah rute darat, laut, atau udara yang keluar dari kota. Koneksi ini menangani ekspor, impor, dan wisatawan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:4",
+            "Banyak alat memiliki beberapa mode. Lihat opsi di kiri bawah layar."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:5",
+            "Zona permukiman bekerja paling baik di dekat tempat kerja."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:6",
+            "Zona komersial bekerja paling baik di dekat calon pelanggan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:7",
+            "Zona industri bekerja paling baik di dekat sumber daya, tetapi juga menghasilkan polusi."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:8",
+            "Zona yang ada dapat diubah dengan menempatkan jenis zona baru di atas zona lama."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:9",
+            "Mencapai Tonggak baru akan membuka Layanan Kota baru."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:10",
+            "Dengan menyesuaikan pajak, Anda menentukan kontribusi warga, perusahaan, dan industri pada anggaran kota."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:11",
+            "Anggaran setiap Layanan Kota dapat disesuaikan secara terpisah di layar Ekonomi Kota."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:12",
+            "Setelah setiap giliran kerja, kendaraan Layanan Kota memerlukan waktu untuk mengisi bahan bakar dan menjalani pemeliharaan. Beberapa peningkatan mempersingkat waktu ini."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:13",
+            "Selain di permukaan, jalan dan rel dapat dibangun di atas struktur layang maupun di bawah tanah."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:14",
+            "Air bersih dapat dipompa dari cadangan bawah tanah, sungai, dan danau."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:15",
+            "Tampilan Informasi menunjukkan data kota melalui hamparan visual agar Anda memahami apa yang terjadi dan lokasinya."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:16",
+            "Bangunan zona memiliki 5 tingkat perkembangan. Tingkat yang lebih tinggi memerlukan biaya pemeliharaan lebih besar, tetapi menghasilkan lebih sedikit sampah dan polusi serta memakai lebih sedikit air dan listrik."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:17",
+            "Bencana alam dapat melanda kota secara acak. Sistem peringatan dan tempat perlindungan darurat dapat membantu warga. Bencana Alam juga dapat dinonaktifkan dari menu opsi."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:18",
+            "Sumber daya alam digunakan oleh industri lokal. Industri terkait lain akan muncul saat pertanian, kehutanan, pengeboran minyak, atau pertambangan aktif."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:19",
+            "Setiap warga, kendaraan, dan bangunan dapat dipilih untuk membuka panel informasi lebih lanjut."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:20",
+            "Bangunan Layanan Kota tingkat lanjut dapat dibuka dari pohon perkembangan masing-masing di panel Tonggak."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:21",
+            "Perhatikan Chirper. Warga akan menulis saat keadaan berjalan baik maupun buruk."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:22",
+            "Anda dapat menjeda atau mempercepat waktu kapan saja melalui kontrol di kiri bawah layar."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:23",
+            "Sebagian besar bangunan Layanan Kota dapat ditingkatkan untuk menambah kapasitas atau fungsi."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:24",
+            "Kebijakan dapat mengubah cara kerja kota. Kebijakan seluruh kota tersedia di panel Informasi Kota, sedangkan kebijakan distrik berada di panel distrik."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:25",
+            "Cuaca dan lalu lintas menyebabkan jalan aus, menurunkan kecepatan dan meningkatkan risiko kecelakaan. Perbaikan ditangani Layanan Pemeliharaan Jalan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:26",
+            "Helikopter medis, polisi, dan pemadam tersedia setelah membangun peningkatan Helipad pada bangunan layanan terkait."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:27",
+            "Sebagian besar bangunan memerlukan koneksi jalan karena jalan memiliki infrastruktur listrik dan air terpadu."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:28",
+            "Perhatikan lokasi cadangan air tanah agar tidak tercemar oleh zona industri atau pembangkit listrik berbahan bakar."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:29",
+            "Semua panduan permainan dikumpulkan di panel Penasihat di kanan atas layar."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:30",
+            "Membeli Petak Peta baru memerlukan uang dan Izin Ekspansi yang cukup."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:31",
+            "Tema Global menentukan gaya bawaan bangunan dan jalan, dan dapat diubah dalam permainan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:32",
+            "Mode paralel memungkinkan pembangunan dua jalan atau rel berdampingan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:33",
+            "Bangunan Layanan Kota dan Bangunan Khas dapat dipindahkan melalui panel informasi bangunan dengan memilih Pindahkan."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:34",
+            "Bus listrik tersedia melalui peningkatan Depo Bus."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:35",
+            "Agar Layanan Kota hanya bekerja dalam distrik tertentu, buka panel informasi bangunan dan pilih Distrik Operasional."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:36",
+            "Hati-hati saat membangun stasiun pompa air. Air tercemar membuat warga sakit."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:37",
+            "Jumlah lajur belok di persimpangan dipengaruhi jenis jalan. Gunakan jalan asimetris jika memerlukan lebih banyak lajur belok.")
+    };
+
+            private BootstrapLocaleSource()
+            {
+            }
+
+            public IEnumerable<KeyValuePair<string, string>> ReadEntries(
+                IList<IDictionaryEntryError> errors,
+                Dictionary<string, int> indexCounts)
+            {
+                indexCounts["Loading.HINTMESSAGE"] = 38;
+                return Entries;
             }
 
             public void Unload()

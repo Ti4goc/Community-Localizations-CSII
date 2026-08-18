@@ -4,7 +4,9 @@ A Swedish (sv-SE) translation for Cities: Skylines II, adapted with clear termin
 
 ## Translation Progress
 
-This is the first release. The main elements of the base game are already translated, and the overall translation is currently at **99%**. DLC region packs and other content packs are not yet translated, but support for them is planned for an upcoming update.
+* **Vanilla (base game):** 22,118 / 22,120 (**100.0%**)
+* **Creator Packs (9 packs):** 650 / 650 (**100.0%**)
+* **Bridges and Ports (expansion):** 1,426 / 1,426 (**100.0%**)
 
 ## A Note from the Creator
 
@@ -16,7 +18,7 @@ You must install **I18NEverywhere**, which enables this mod to translate other m
 
 ## Compatibility Warning
 
-Do not enable this mod together with another custom language localization mod, for example a Portuguese, Thai, Dutch, or other non-built-in language locale mod, at the same time. The game crashes on startup when two such locale mods are active together because they conflict internally. Only one custom language locale mod can be active at a time.
+Do not enable this mod together with another custom language localization mod (for example, a Portuguese, Thai, Dutch, or other non-built-in language locale mod) at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
 
 ## Features
 
@@ -28,8 +30,17 @@ Do not enable this mod together with another custom language localization mod, f
 
 ## DLC Support
 
-DLC region packs and content packs, including Leisure Venues, Mediterranean Heritage, Urban Promenades, Bridges and Ports, and more, are not yet translated, but support is planned for a future update.
+Creator Packs and the Bridges and Ports expansion are included in this release and continue to receive community updates.
+
+## Thumbnail Credits
+
+The flag used in this mod's thumbnail comes from [kapowaz/square-flags](https://github.com/kapowaz/square-flags). The thumbnail background was generated with AI.
 
 ## Source
 
-Source code available on [GitHub](https://github.com/Ti4goc/SwedishLocalization).
+Source code available on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).
+
+
+## Latest Update
+
+Creator Packs and Bridges and Ports translations updated in this release.

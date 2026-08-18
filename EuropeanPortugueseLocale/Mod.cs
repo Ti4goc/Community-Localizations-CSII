@@ -39,6 +39,15 @@ namespace EuropeanPortugueseLocale
 
         public void OnLoad(UpdateSystem updateSystem)
         {
+            // Register a tiny in-memory locale before doing any logging, asset
+            // lookup, file I/O, JSON deserialization or reflection. This is the
+            // earliest point available to a regular Paradox code mod.
+            var localizationManager = GameManager.instance.localizationManager;
+            localizationManager.AddSource(
+                "pt-PT",
+                BootstrapLocaleSource.Instance);
+            localizationManager.LoadAvailableLocales();
+
             log.Info("=== European Portuguese Locale Mod Loading ===");
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
@@ -47,14 +56,23 @@ namespace EuropeanPortugueseLocale
 
                 if (!string.IsNullOrEmpty(modDirectory))
                 {
-                    TryAddVanillaSource(modDirectory);
+                    TryAddVanillaSource(
+                        localizationManager,
+                        modDirectory);
+
+                    TryAddDlcSources(
+                        localizationManager,
+                        modDirectory);
 
                     _crowdinThumbnailUri =
                         $"assetdb://user/Mods/{Path.GetFileName(modDirectory)}/pt.jpg";
                 }
             }
 
-            GameManager.instance.localizationManager.LoadAvailableLocales();
+            // Refresh once more after the complete 22,000-entry source has
+            // replaced the minimal bootstrap source.
+            localizationManager.LoadAvailableLocales();
+            TryRefreshLoadingHints();
 
             typeof(InterfaceSettings)
                 .GetMethod(
@@ -116,7 +134,9 @@ namespace EuropeanPortugueseLocale
             }
         }
 
-        private void TryAddVanillaSource(string modDir)
+        private void TryAddVanillaSource(
+            LocalizationManager localizationManager,
+            string modDir)
         {
             try
             {
@@ -164,7 +184,7 @@ namespace EuropeanPortugueseLocale
                     }
                 }
 
-                GameManager.instance.localizationManager.AddSource(
+                localizationManager.AddSource(
                     "pt-PT",
                     new VanillaLocaleSource(allEntries, indexCounts));
 
@@ -172,12 +192,86 @@ namespace EuropeanPortugueseLocale
                     $"Added {allEntries.Count} entries, " +
                     $"{indexCounts.Count} indexed categories");
 
-                TryRefreshLoadingHints();
             }
             catch (Exception e)
             {
                 log.Warn(
                     $"Could not add vanilla source: {e.Message}");
+            }
+        }
+
+        // Loads translations for the Creator Packs / DLC (Bridges & Ports,
+        // City Stations, Dragon Gate, Leisure Venues, Mediterranean
+        // Heritage, Modern Architecture, Office Evolution, Skyscrapers,
+        // Supply Chains, Urban Promenades). Each pack lives in its own
+        // subfolder under Localization/pt-PT/ with one or more JSON
+        // files inside - any filename is accepted, since different packs
+        // were populated at different times using different naming
+        // conventions (some as <locale>.json, some as <PackName>.json
+        // straight from a Crowdin export). Missing/DLC-not-owned packs
+        // simply translate keys the game never asks for, which is
+        // harmless.
+        private void TryAddDlcSources(
+            LocalizationManager localizationManager,
+            string modDir)
+        {
+            try
+            {
+                var localizationDir = Path.Combine(modDir, "Localization", "pt-PT");
+
+                if (!Directory.Exists(localizationDir))
+                {
+                    return;
+                }
+
+                foreach (var packDir in Directory.GetDirectories(localizationDir))
+                {
+                    var packName = Path.GetFileName(packDir);
+
+                    // Vanilla is loaded separately above. Mod/ holds
+                    // per-third-party-mod translations (a different
+                    // feature) and is intentionally not loaded here.
+                    if (packName == "Vanilla" || packName == "Mod")
+                    {
+                        continue;
+                    }
+
+                    foreach (var jsonFile in Directory.GetFiles(packDir, "*.json"))
+                    {
+                        if (jsonFile.EndsWith(".backup.json", StringComparison.OrdinalIgnoreCase))
+                        {
+                            continue;
+                        }
+
+                        try
+                        {
+                            var entries =
+                                JsonConvert.DeserializeObject<Dictionary<string, string>>(
+                                    File.ReadAllText(jsonFile));
+
+                            if (entries == null || entries.Count == 0)
+                            {
+                                continue;
+                            }
+
+                            localizationManager.AddSource(
+                                "pt-PT",
+                                new VanillaLocaleSource(entries, new Dictionary<string, int>()));
+
+                            log.Info(
+                                $"Added {entries.Count} entries from " +
+                                $"{packName}/{Path.GetFileName(jsonFile)}");
+                        }
+                        catch (Exception e)
+                        {
+                            log.Warn($"Failed to load {jsonFile}: {e.Message}");
+                        }
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                log.Warn($"TryAddDlcSources failed: {e.Message}");
             }
         }
 
@@ -332,6 +426,191 @@ namespace EuropeanPortugueseLocale
                 }
 
                 return _entries;
+            }
+
+            public void Unload()
+            {
+            }
+        }
+
+        private sealed class BootstrapLocaleSource : IDictionarySource
+        {
+            public static readonly BootstrapLocaleSource Instance =
+                new BootstrapLocaleSource();
+
+            private static readonly KeyValuePair<string, string>[] Entries =
+            {
+        new KeyValuePair<string, string>(
+            "Loading.LOADING_TITLE",
+            "A carregar..."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE",
+            "38"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:0",
+            "Podes construir trilhos de metro ligeiro diretamente nas estradas, sem precisares de refazer nada."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:1",
+            "Se te falta espaço para construir, tenta adquirir uma nova área do mapa!"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:2",
+            "Ao colocares um edifício público, podes ver a área de cobertura dos serviços próximos."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:3",
+            "As ligações terrestres, marítimas e aéreas ligam a tua cidade ao mundo, facilitando exportações, importações e turismo."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:4",
+            "Muitas ferramentas têm modos de uso diferentes. Explora as opções no canto inferior esquerdo do ecrã."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:5",
+            "As zonas residenciais prosperam quando próximas dos locais de trabalho, criando uma vida urbana mais vibrante."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:6",
+            "As zonas comerciais funcionam melhor quando perto de potenciais clientes."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:7",
+            "As zonas industriais operam melhor perto de recursos naturais, mas também geram poluição."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:8",
+            "Podes substituir zonas existentes aplicando um novo tipo de zona por cima."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:9",
+            "Atingir novas etapas desbloqueia novos serviços municipais, elevando a tua cidade para novos níveis."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:10",
+            "Ajusta os impostos e define quanto os residentes, empresas e indústrias contribuem para o orçamento da cidade."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:11",
+            "Gere o orçamento de cada serviço municipal individualmente no ecrã de Economia da Cidade."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:12",
+            "Os veículos dos serviços municipais precisam de tempo para reabastecimento e manutenção após cada turno. Algumas melhorias podem reduzir esse tempo."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:13",
+            "As estradas e os trilhos podem ser construídos elevados ou subterrâneos, não se limitam ao nível do solo."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:14",
+            "A água potável pode ser retirada de depósitos subterrâneos, rios e lagos."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:15",
+            "Os painéis de informação oferecem dados valiosos sobre a cidade e ajudam-te a acompanhar o que se passa em cada zona."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:16",
+            "Os edifícios zoneados têm 5 níveis de desenvolvimento. Níveis superiores têm custos de manutenção mais altos, mas produzem menos lixo e poluição, além de consumir menos água e eletricidade."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:17",
+            "Os desastres naturais podem ocorrer aleatoriamente. Sistemas de alerta e abrigos de emergência são fundamentais para proteger os cidadãos. Podes desativar os desastres naturais no menu de definições."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:18",
+            "Os recursos naturais são essenciais para a indústria local. Indústrias de agricultura, silvicultura, petróleo ou mineração atraem outras indústrias relacionadas."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:19",
+            "Cada cidadão, veículo e edifício pode ser selecionado individualmente, abrindo um painel de informações com mais detalhes."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:20",
+            "As versões avançadas dos edifícios de serviços municipais podem ser desbloqueadas no painel de Etapas, dentro dos seus ramos específicos de desenvolvimento."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:21",
+            "Fica atento ao Chirper, a rede social da cidade. Os cidadãos partilham opiniões e preocupações, mantendo-te a par do que pensam."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:22",
+            "Podes meter em pausa ou acelerar o tempo conforme necessário. Os controlos estão no canto inferior esquerdo do ecrã."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:23",
+            "Muitos edifícios de serviços municipais podem ser melhorados após a construção. Atualizações aumentam a capacidade ou adicionam novas funcionalidades."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:24",
+            "Aplica políticas para ajustar o funcionamento da cidade. Políticas gerais podem ser ativadas no painel de Informações da Cidade, enquanto políticas específicas podem ser aplicadas nos bairros."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:25",
+            "O clima e o tráfego desgastam as estradas, diminuindo as velocidades de condução e aumentando o risco de acidentes. O serviço de manutenção da cidade cuida das reparações."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:26",
+            "Para teres acesso a helicópteros médicos, da polícia e dos bombeiros, instala um heliporto nos respetivos edifícios de serviços."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:27",
+            "A maioria dos edifícios precisa de uma ligação rodoviária, pois as estradas têm infraestruturas de eletricidade e água."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:28",
+            "Tem atenção aos depósitos de água subterrâneos e evita poluí-los ao colocar zonas industriais ou centrais a combustível nas proximidades."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:29",
+            "Todas as dicas de jogo estão no Painel de Conselhos no canto superior direito do ecrã, podes consultá-las sempre que precisares."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:30",
+            "Comprar novas áreas do mapa exige dinheiro e licenças de expansão suficientes."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:31",
+            "A configuração do Tema Global define o estilo padrão dos edifícios e estradas. Podes mudar isso durante o jogo, se quiseres."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:32",
+            "O modo paralelo da ferramenta permite construir duas estradas ou trilhos lado a lado."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:33",
+            "Podes mudar os edifícios de serviços municipais e os emblemáticos de lugar. Basta abrir o painel de informações e selecionar 'Reposicionar'."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:34",
+            "Os autocarros elétricos estão disponíveis após uma atualização do depósito de autocarros."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:35",
+            "Para que um serviço municipal funcione apenas num bairro específico, abre o painel de informações do edifício e seleciona 'Bairros operativos'."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:36",
+            "Tem cuidado ao construir estações de bombeamento de água. Água poluída pode deixar os cidadãos doentes."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:37",
+            "O número de faixas de viragem numa interseção depende do tipo de estrada. Usa estradas assimétricas quando precisares de mais faixas de viragem.")
+    };
+
+            private BootstrapLocaleSource()
+            {
+            }
+
+            public IEnumerable<KeyValuePair<string, string>> ReadEntries(
+                IList<IDictionaryEntryError> errors,
+                Dictionary<string, int> indexCounts)
+            {
+                indexCounts["Loading.HINTMESSAGE"] = 38;
+                return Entries;
             }
 
             public void Unload()

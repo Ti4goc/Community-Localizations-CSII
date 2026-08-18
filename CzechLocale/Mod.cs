@@ -32,14 +32,23 @@ namespace CzechLocale
         private const string CrowdinUrl =
             "https://crowdin.com/project/community-localizations-csii";
 
-        private const string CrowdinThumbnailUri =
-            null;
+        private static string _crowdinThumbnailUri =
+            "assetdb://user/Mods/CzechLocale/cz.jpg";
 
         private static bool _crowdinNotificationShown;
 
         public void OnLoad(UpdateSystem updateSystem)
         {
-            log.Info("=== Czech Locale Mod Loading ===");
+            // Register a tiny in-memory locale before doing any logging, asset
+            // lookup, file I/O, JSON deserialization or reflection. This is the
+            // earliest point available to a regular Paradox code mod.
+            var localizationManager = GameManager.instance.localizationManager;
+            localizationManager.AddSource(
+                "cs-CZ",
+                BootstrapLocaleSource.Instance);
+            localizationManager.LoadAvailableLocales();
+
+            log.Info("=== CzechLocale Mod Loading ===");
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
             {
@@ -47,11 +56,23 @@ namespace CzechLocale
 
                 if (!string.IsNullOrEmpty(modDirectory))
                 {
-                    TryAddVanillaSource(modDirectory);
+                    TryAddVanillaSource(
+                        localizationManager,
+                        modDirectory);
+
+                    TryAddDlcSources(
+                        localizationManager,
+                        modDirectory);
+
+                    _crowdinThumbnailUri =
+                        $"assetdb://user/Mods/{Path.GetFileName(modDirectory)}/cz.jpg";
                 }
             }
 
-            GameManager.instance.localizationManager.LoadAvailableLocales();
+            // Refresh once more after the complete 22,000-entry source has
+            // replaced the minimal bootstrap source.
+            localizationManager.LoadAvailableLocales();
+            TryRefreshLoadingHints();
 
             typeof(InterfaceSettings)
                 .GetMethod(
@@ -94,7 +115,7 @@ namespace CzechLocale
                     identifier: CrowdinNotificationId,
                     title: "Problémy s překladem, nesrovnalosti, chyby, nebo jen chcete pomoci?",
                     text: "Kliknutím sem pomůžete vylepšit překlad na Crowdin.",
-                    thumbnail: CrowdinThumbnailUri,
+                    thumbnail: _crowdinThumbnailUri,
                     onClicked: () => Application.OpenURL(CrowdinUrl)
                 );
 
@@ -102,7 +123,7 @@ namespace CzechLocale
 
                 log.Info(
                     $"Crowdin notification displayed. Thumbnail: " +
-                    $"{CrowdinThumbnailUri}");
+                    $"{_crowdinThumbnailUri}");
 
                 return true;
             }
@@ -113,7 +134,9 @@ namespace CzechLocale
             }
         }
 
-        private void TryAddVanillaSource(string modDir)
+        private void TryAddVanillaSource(
+            LocalizationManager localizationManager,
+            string modDir)
         {
             try
             {
@@ -161,7 +184,7 @@ namespace CzechLocale
                     }
                 }
 
-                GameManager.instance.localizationManager.AddSource(
+                localizationManager.AddSource(
                     "cs-CZ",
                     new VanillaLocaleSource(allEntries, indexCounts));
 
@@ -169,12 +192,86 @@ namespace CzechLocale
                     $"Added {allEntries.Count} entries, " +
                     $"{indexCounts.Count} indexed categories");
 
-                TryRefreshLoadingHints();
             }
             catch (Exception e)
             {
                 log.Warn(
                     $"Could not add vanilla source: {e.Message}");
+            }
+        }
+
+        // Loads translations for the Creator Packs / DLC (Bridges & Ports,
+        // City Stations, Dragon Gate, Leisure Venues, Mediterranean
+        // Heritage, Modern Architecture, Office Evolution, Skyscrapers,
+        // Supply Chains, Urban Promenades). Each pack lives in its own
+        // subfolder under Localization/cs-CZ/ with one or more JSON
+        // files inside - any filename is accepted, since different packs
+        // were populated at different times using different naming
+        // conventions (some as <locale>.json, some as <PackName>.json
+        // straight from a Crowdin export). Missing/DLC-not-owned packs
+        // simply translate keys the game never asks for, which is
+        // harmless.
+        private void TryAddDlcSources(
+            LocalizationManager localizationManager,
+            string modDir)
+        {
+            try
+            {
+                var localizationDir = Path.Combine(modDir, "Localization", "cs-CZ");
+
+                if (!Directory.Exists(localizationDir))
+                {
+                    return;
+                }
+
+                foreach (var packDir in Directory.GetDirectories(localizationDir))
+                {
+                    var packName = Path.GetFileName(packDir);
+
+                    // Vanilla is loaded separately above. Mod/ holds
+                    // per-third-party-mod translations (a different
+                    // feature) and is intentionally not loaded here.
+                    if (packName == "Vanilla" || packName == "Mod")
+                    {
+                        continue;
+                    }
+
+                    foreach (var jsonFile in Directory.GetFiles(packDir, "*.json"))
+                    {
+                        if (jsonFile.EndsWith(".backup.json", StringComparison.OrdinalIgnoreCase))
+                        {
+                            continue;
+                        }
+
+                        try
+                        {
+                            var entries =
+                                JsonConvert.DeserializeObject<Dictionary<string, string>>(
+                                    File.ReadAllText(jsonFile));
+
+                            if (entries == null || entries.Count == 0)
+                            {
+                                continue;
+                            }
+
+                            localizationManager.AddSource(
+                                "cs-CZ",
+                                new VanillaLocaleSource(entries, new Dictionary<string, int>()));
+
+                            log.Info(
+                                $"Added {entries.Count} entries from " +
+                                $"{packName}/{Path.GetFileName(jsonFile)}");
+                        }
+                        catch (Exception e)
+                        {
+                            log.Warn($"Failed to load {jsonFile}: {e.Message}");
+                        }
+                    }
+                }
+            }
+            catch (Exception e)
+            {
+                log.Warn($"TryAddDlcSources failed: {e.Message}");
             }
         }
 
@@ -329,6 +426,191 @@ namespace CzechLocale
                 }
 
                 return _entries;
+            }
+
+            public void Unload()
+            {
+            }
+        }
+
+        private sealed class BootstrapLocaleSource : IDictionarySource
+        {
+            public static readonly BootstrapLocaleSource Instance =
+                new BootstrapLocaleSource();
+
+            private static readonly KeyValuePair<string, string>[] Entries =
+            {
+        new KeyValuePair<string, string>(
+            "Loading.LOADING_TITLE",
+            "Načítání..."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE",
+            "38"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:0",
+            "Tramvajové koleje lze položit přímo na stávající silnice. Není třeba nic přestavovat."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:1",
+            "Pokud vám dochází prostor pro výstavbu, zkuste koupit nové mapové pole!"),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:2",
+            "Při umísťování budovy městské služby se zobrazí oblast pokrytí stávajících budov stejného typu."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:3",
+            "Vnější spojení jsou pozemní, námořní nebo letecké trasy vedoucí z města. Zajišťují vývoz, dovoz a turistickou dopravu."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:4",
+            "Mnoho nástrojů lze používat v různých režimech. Dostupné možnosti najdete vlevo dole na obrazovce."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:5",
+            "Obytné zóny fungují nejlépe v blízkosti pracovišť."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:6",
+            "Komerční zóny fungují nejlépe poblíž potenciálních zákazníků."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:7",
+            "Průmyslové zóny fungují nejlépe poblíž surovin, ale zároveň produkují znečištění."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:8",
+            "Stávající zónu můžete změnit pouhým umístěním nového typu zóny přes původní."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:9",
+            "Dosažením nových milníků získáte přístup k novým městským službám."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:10",
+            "Úpravou daní určíte, kolik obyvatelé, společnosti a průmysl přispívají do městského rozpočtu."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:11",
+            "Rozpočet každé městské služby lze samostatně upravit na obrazovce Ekonomika města."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:12",
+            "Po každé pracovní směně potřebují vozidla městských služeb čas na doplnění paliva, údržbu a další úkony. Některá vylepšení tuto dobu zkracují."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:13",
+            "Silnice a koleje lze stavět nejen na zemi, ale také na vyvýšených konstrukcích a v podzemí."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:14",
+            "Sladkou vodu lze čerpat z podzemních zásob i z řek a jezer."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:15",
+            "Informační přehledy zobrazují údaje o městě pomocí grafických vrstev a pomáhají pochopit, co a kde se děje."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:16",
+            "Budovy v zónách mají pět úrovní rozvoje. Budovy vyšší úrovně mají vyšší náklady na údržbu, ale produkují méně odpadu a znečištění a spotřebují méně vody a elektřiny."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:17",
+            "Město mohou náhodně zasáhnout přírodní katastrofy. Varovné systémy a nouzové kryty pomohou obyvatelům. Přírodní katastrofy lze také vypnout v nastavení."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:18",
+            "Místní průmysl využívá přírodní zdroje. Aktivní zemědělství, lesnictví, těžba ropy nebo hornictví přitahují také související odvětví."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:19",
+            "Každého obyvatele, vozidlo i budovu lze samostatně vybrat. Otevře se informační panel s dalšími údaji."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:20",
+            "Pokročilé budovy městských služeb lze odemknout v panelu milníků v příslušných stromech rozvoje."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:21",
+            "Sledujte sociální síť Chirper. Obyvatelé určitě napíší, když se věci daří — i když se nedaří."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:22",
+            "Běh času můžete kdykoli pozastavit nebo zrychlit. Ovládací prvky jsou vlevo dole na obrazovce."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:23",
+            "Většinu budov městských služeb lze po postavení dále vylepšovat. Vylepšení zvyšují kapacitu nebo přidávají nové funkce."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:24",
+            "Pomocí zásad můžete měnit fungování města. Celoměstské zásady aktivujete v panelu Informace o městě a zásady čtvrtí v informačních panelech jednotlivých čtvrtí."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:25",
+            "Počasí a doprava opotřebovávají silnice, snižují rychlost jízdy a zvyšují riziko nehod. Opravy zajišťuje služba údržby silnic."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:26",
+            "Zdravotnické, policejní a hasičské vrtulníky zpřístupníte vybudováním heliportu u příslušných budov městských služeb."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:27",
+            "Většina budov potřebuje připojení k silnici, protože silnice obsahují rozvody elektřiny a vody."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:28",
+            "Při umísťování průmyslových zón a elektráren spalujících palivo dávejte pozor na ložiska podzemní vody, abyste je neznečistili."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:29",
+            "Veškerá herní nápověda je uložena v panelu Poradce vpravo nahoře, takže se k ní můžete kdykoli vrátit."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:30",
+            "Nákup nových mapových polí vyžaduje peníze i dostatek povolení k rozšíření."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:31",
+            "Nastavení globálního tématu určuje výchozí styl budov a silnic. Ve hře jej můžete kdykoli změnit."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:32",
+            "Souběžný režim v možnostech nástroje umožňuje stavět dvě silnice nebo koleje vedle sebe."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:33",
+            "Stávající budovy městských služeb a charakteristické budovy lze přesunout otevřením informačního panelu budovy a volbou Přemístit."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:34",
+            "Elektrické autobusy zpřístupníte vylepšením autobusového depa."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:35",
+            "Chcete-li, aby městská služba působila jen v určité čtvrti, otevřete informační panel budovy a zvolte Obsluhované čtvrti."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:36",
+            "Při stavbě vodních čerpacích stanic buďte opatrní. Znečištěná voda způsobuje obyvatelům nemoci."),
+
+        new KeyValuePair<string, string>(
+            "Loading.HINTMESSAGE:37",
+            "Počet odbočovacích pruhů na křižovatce ovlivňují typy silnic. Tam, kde potřebujete více odbočovacích pruhů, zkuste asymetrické silnice.")
+    };
+
+            private BootstrapLocaleSource()
+            {
+            }
+
+            public IEnumerable<KeyValuePair<string, string>> ReadEntries(
+                IList<IDictionaryEntryError> errors,
+                Dictionary<string, int> indexCounts)
+            {
+                indexCounts["Loading.HINTMESSAGE"] = 38;
+                return Entries;
             }
 
             public void Unload()
