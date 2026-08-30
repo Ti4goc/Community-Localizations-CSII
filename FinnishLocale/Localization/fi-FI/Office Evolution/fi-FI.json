@@ -2,13 +2,13 @@
   "Assets.NAME[OfficeEvolutionPack]": "Luontipaketti: Toimistojen kehitys",
   "Assets.NAME[OfficeEvolution]": "Luontipaketti: Toimistojen kehitys",
   "Assets.NAME[Pack9-OfficeHighZone]": "Korkean tiheyden toimistojen kehitys",
-  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Keskikokoisia ja suuria toimistorakennuksia. Nämä rakennukset kaavoittuvat perinnetyylisillä julkisivuilla. Ajan myötä, kaupungin kasvaessa, näihin rakennuksiin tulee uusia moderneja lisärakennuksia, remontteja ja aktivointeja.",
+  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Keskikokoisia ja suuria toimistorakennuksia. ",
   "Assets.NAME[Pack9-OfficeSignature01]": "Brunswickin kulmarakennus",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Tästä historiallisesta uusgoottilaisesta hallintorakennuksesta vain rauniot ovat kestäneet ajan hammasta. Viime aikoina pääsisäänkäynti on kuitenkin suojattu, restauroitu ja integroitu tähän moderniin toimistotilaan, joka toimii tunnetun mediayhtiön pääkonttorina.\r\nLisää kaupunkisi viihdettä ja toimistoja.",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Tästä historiallisesta uusgoottilaisesta hallintorakennuksesta vain rauniot ovat kestäneet ajan hammasta.",
   "Assets.NAME[Pack9-OfficeSignature02]": "J98-aukio",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "1900-luvun vaihteen vaatimaton toimistorakennus on rapistunut, ja se on hiljattain otettu uuden komean pilvenpiirtäjän perustaksi.\r\nRakennus antaa kaupunkisi vetovoimalle ja toimistoalueille etulyöntiaseman.",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "1900-luvun vaihteen vaatimaton toimistorakennus on rapis ja se on hiljattunut, uuden komean pilvenpiirtäjän perustaksi.",
   "Assets.NAME[Pack9-OfficeSignature03]": "Frankfortin oikeustalo",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Kerran suurhotellin sijaintipaikkana toiminut, vaikuttava historiantyylinen kulmarakennus sai lisäsiiven 1990-luvulla ja toimii nykyään toimistotilana. Huhujen mukaan rakennuksen tulevan omistajanvaihdoksen yhteydessä sen ytimeen lisätään pilvenpiirtäjä.\r\nTuo hyvinvointia ympäröivälle alueelle.",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Kerran suurhotellin sijaintina vaikuttava historiantyylinen kulmarakennus sai lisäsiiven 1990-luvulla ja toimii toimiva toimistotilana. ",
   "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Frankfortin oikeustalon torni",
-  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "Frankfortin oikeustalon torni on vaikuttava lisä kaupunkisi taivasrantaan ja insinööritaidon ihme, joka on huolellisesti liitetty olemassa olevan toimistorakennuksen ytimeen.\r\nTuo koko kaupungille vetovoimalisän."
+  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "Frankfortin oikeustalon torni on vaikuttava lisä kaupunkisi taivasrantaan ja insinööritaidon ihme, joka on hyvin liitetty olemassa olevan toimistorakennuksen ytimeen."
 }

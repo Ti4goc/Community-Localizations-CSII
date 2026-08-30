@@ -1,6 +1,6 @@
 {
   "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate dentsitate baxuko negozioa",
-  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Sortu txinatar ikonografiaz betetako merkataritza-barruti bizia. Zona honek zure hiriak eskaintzen ditu baxuko negozioak.",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Sortu txinatar ikonografiaz betetako merkataritza-barruti bizia. ",
   "Assets.NAME[CCP6_ServiceBuilding01]": "Txinako ate txikia",
   "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "Txinako arku tradizionala Txinako arkitektura enblematiko bat da, eta Txinatik kanpo Txinako auzoen eraikin sinbolikoa da.",
   "Assets.NAME[CCP6_ServiceBuilding02]": "Txinako ate handia",
@@ -8,11 +8,11 @@
   "Assets.NAME[CCP6_ServiceBuilding03]": "Txinako tenplu tradizionala",
   "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Duela gutxi berritua, Txinako tenplu tradizional hau gurtza-lekua izateaz gain, mundu osoko turistak ere erakartzen ditu.",
   "Assets.NAME[CCP6_ServiceBuilding04]": "Txinako Batxilergoa",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Eraikin historikoan dauden nerabeentzako eskola. Bigarren hezkuntza maila ematen du.\r\nLuzapen hegal batekin berritu daiteke.",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Eraikin historikoan dauden gazteentzako eskola. ",
   "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "Luzapenaren hegala",
-  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Bi alboetako luzapen-eraikinek leku gehiago aurkitzen dute ikasle gehiagorentzat.",
-  "Assets.NAME[CCP6_CommercialHighSignature01]": "Grand Dynasty Hotel",
-  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Txinako eta Mendebaldeko estiloak uztartzen dituzten hotel-era bat duten turista eta bidaiarientzako ostatu ugari ditu.",
+  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Bi alboetako luzapen-eraikinek leku gehiago bilatzen dute ikasle gehiagorentzat.",
+  "Assets.NAME[CCP6_CommercialHighSignature01]": "Grand Dynasty Hotela",
+  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Txinako eta Mendebaldeko estiloak uztartzen dituzte hotel-era bat duten turista eta bidaiarientzako ostatu ugari ditu.",
   "Assets.NAME[DragonGatePack]": "Sortzaile paketea: Dragon Gate",
   "Assets.NAME[DragonGate]": "Sortzaile paketea: Dragon Gate"
 }

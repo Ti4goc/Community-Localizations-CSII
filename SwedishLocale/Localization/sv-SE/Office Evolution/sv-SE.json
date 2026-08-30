@@ -2,13 +2,13 @@
   "Assets.NAME[OfficeEvolutionPack]": "Creator Pack: Office Evolution",
   "Assets.NAME[OfficeEvolution]": "Creator Pack: Office Evolution",
   "Assets.NAME[Pack9-OfficeHighZone]": "High Density Office Evolution",
-  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Medium to large office buildings. These buildings zone in with heritage-styled facades. Over time, as the city grows, these buildings get new modern developments, renovations, and activations.",
+  "Assets.DESCRIPTION[Pack9-OfficeHighZone]": "Medelstora till stora kontorsbyggnader.",
   "Assets.NAME[Pack9-OfficeSignature01]": "Brunswick Corner Building",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Of this historic neo-Gothic administrative building, only ruins survived the test of time. Recently, however, the main entrance has been secured, restored, and integrated into this modern office space and houses the headquarters of a known media company.\r\nBoosts your city's entertainment and offices.",
-  "Assets.NAME[Pack9-OfficeSignature02]": "Base J98 Plaza",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "The modest office building from the turn of the 20th century has fallen into disrepair and has recently been included as the base of a striking new high-rise tower.\r\nThe building gives your city's attractiveness and office districts a head start.",
-  "Assets.NAME[Pack9-OfficeSignature03]": "Frankfort Court",
-  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "Once the location of a grand hotel, the striking historicist corner building has had an addition in the 1990s and now houses office spaces. Rumours are that an upcoming handover of the building will see the addition of a skyscraper at the core of it.\r\nProvides well-being for the surrounding area.",
-  "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Frankfort Court Tower",
-  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "The Frankfort Court Tower is a striking addition to your skyline and a marvel of engineering that has been carefully added to the core of the existing office building.\r\nProvides a city-wide attractiveness boost."
+  "Assets.DESCRIPTION[Pack9-OfficeSignature01]": "Av denna historiska nygotiska administrativa byggnad var det bara ruiner som överlevde tidens tand.",
+  "Assets.NAME[Pack9-OfficeSignature02]": "Bas J98 Plaza",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature02]": "Den blygsamma kontorsbyggnaden från 1900-talets början har förfallit och har nyligen ingått som bas för ett iögonfallande nytt höghus.",
+  "Assets.NAME[Pack9-OfficeSignature03]": "Frankfurt Court",
+  "Assets.DESCRIPTION[Pack9-OfficeSignature03]": "En gång platsen för ett stort hotell, har den slående historicistiska hörnbyggnaden fått ett tillägg på 1990-talet och rymmer nu kontorslokaler.",
+  "Assets.UPGRADE_NAME[Pack9-OfficeSignature03_Ext01]": "Frankfurt Court Tower",
+  "Assets.UPGRADE_DESCRIPTION[Pack9-OfficeSignature03_Ext01]": "Frankfort Court Tower är ett slående tillägg till din skyline och ett underverk av ingenjörskonst som noggrant har lagts till kärnan i den befintliga kontorsbyggnaden."
 }

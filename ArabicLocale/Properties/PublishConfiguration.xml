@@ -72,13 +72,13 @@ Creator Packs and Bridges and Ports translations updated in this release.</LongD
   <!-- Link to the forum post where the mod can be discussed -->
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/arabic-localization.1937455/" />
   <!-- Version of the mod -->
-  <ModVersion Value="1.0.7" />
+  <ModVersion Value="0.1.3" />
   <!-- Recommended version of the base game to use the mod -->
   <GameVersion Value="1.6.*" />
   <!-- Dependency for the mod, can be set multiple times -->
   <Dependency Id="75426" DisplayName="I18n EveryWhere" />
   <!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
-  <ChangeLog>Updated translation coverage percentages and PDX metadata for the Arabic localization release.</ChangeLog>
+  <ChangeLog>Completed Creator Pack translations and corrected localization files; Region Packs are not included in this release.</ChangeLog>
   <!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
   <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />

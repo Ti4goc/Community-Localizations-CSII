@@ -69,10 +69,10 @@ Creator Packs and Bridges and Ports translations updated in this release.</LongD
   <Screenshot Value="C:\Dev\Community Localizations CSII\PersianLocalization\Properties\10.png" />
   <Tag Value="Code Mod" />
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/persian-localization.1937924/" />
-  <ModVersion Value="1.0.4" />
+  <ModVersion Value="0.1.3" />
   <GameVersion Value="1.6.*" />
   <Dependency Id="75426" DisplayName="I18n EveryWhere" />
-  <ChangeLog>Updated translation coverage percentages and PDX metadata for the Persian localization release.</ChangeLog>
+  <ChangeLog>Completed Creator Pack translations and corrected localization files; Region Packs are not included in this release.</ChangeLog>
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
   <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />
   <ContentFolder Value="$(OutputPath)" />

@@ -1,1 +1,1 @@
-Updated translation coverage percentages and PDX metadata for the Greek localization release.
+Completed Creator Pack translations and corrected localization files; Region Packs are not included in this release.

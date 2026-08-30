@@ -1,18 +1,18 @@
 {
-  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate Low Density Business",
-  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Create a bustling shopping district infused with Chinese iconography. This zone provides your city with low density businesses. ",
+  "Assets.NAME[CCP6 Commercial Low]": "Bisnis Kepadatan Rendah Gerbang Naga",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Ciptakan distrik hiburan yang ramai dengan ikonografi Tiongkok.",
   "Assets.NAME[CCP6_ServiceBuilding01]": "Gerbang Tiongkok Kecil",
   "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "Gerbang tradisional Tiongkok merupakan arsitektur ikonik di Tiongkok, dan bangunan simbolis dari Pecinan di luar Tiongkok.",
   "Assets.NAME[CCP6_ServiceBuilding02]": "Gerbang Tiongkok Besar",
   "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "Gerbang tradisional Tiongkok merupakan arsitektur ikonik di Tiongkok, dan bangunan simbolis dari Pecinan di luar Tiongkok.",
-  "Assets.NAME[CCP6_ServiceBuilding03]": "Kelenteng Tiongkok Tradisional",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Baru saja direnovasi, kelenteng tradisional Tiongkok ini bukan hanya tempat ibadah, tetapi juga menarik wisatawan dari seluruh dunia.",
+  "Assets.NAME[CCP6_ServiceBuilding03]": "Kelenteng Tradisional Tiongkok",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Baru saja menyebar, kelenteng tradisional Tiongkok ini bukan hanya tempat ibadah, tetapi juga menarik wisatawan dari seluruh dunia.",
   "Assets.NAME[CCP6_ServiceBuilding04]": "Sekolah Menengah Tiongkok",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Sekolah untuk remaja di bangunan bersejarah ini. Menyediakan tingkat pendidikan kedua.\r\nDapat ditingkatkan dengan sayap tambahan.",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Sekolah untuk remaja di bersejarah ini.",
   "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "Sayap Tambahan",
   "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Dua bangunan tambahan di kedua sisi memberikan ruang lebih untuk lebih banyak siswa",
   "Assets.NAME[CCP6_CommercialHighSignature01]": "Hotel Dinasti Agung",
   "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Bangunan hotel besar yang memadukan gaya Tiongkok dan Barat, menawarkan akomodasi yang memadai bagi wisatawan dan pelaku bisnis.",
-  "Assets.NAME[DragonGatePack]": "Creator Pack: Dragon Gate",
-  "Assets.NAME[DragonGate]": "Creator Pack: Dragon Gate"
+  "Assets.NAME[DragonGatePack]": "Paket Pembuat: Gerbang Naga",
+  "Assets.NAME[DragonGate]": "Paket Pembuat: Gerbang Naga"
 }

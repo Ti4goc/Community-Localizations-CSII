@@ -1,1 +1,1 @@
-Updated translation coverage percentages and PDX metadata for the Spain regional languages release.
+Completed Creator Pack translations and corrected localization files; Region Packs are not included in this release.

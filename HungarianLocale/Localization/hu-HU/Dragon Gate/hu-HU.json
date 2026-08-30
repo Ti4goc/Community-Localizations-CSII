@@ -1,18 +1,18 @@
 {
-  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate Low Density Business",
-  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Create a bustling shopping district infused with Chinese iconography. This zone provides your city with low density businesses. ",
+  "Assets.NAME[CCP6 Commercial Low]": "Dragon Gate alacsony sűrűségű üzlet",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Hozzon létre egy nyüzsgő bevásárlónegyedet kínai ikonográfiával.",
   "Assets.NAME[CCP6_ServiceBuilding01]": "Kis kínai kapu",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "A hagyományos kínai boltív jellegzetes építészeti elem Kínában, és Kínán kívül a kínai negyedek jelképi épülete.",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "A hagyományos kínai bolt jellegzetes építészeti elem Kínában, és Kínán kívül a kínai negyedek jelképi épülete.",
   "Assets.NAME[CCP6_ServiceBuilding02]": "Nagy kínai kapu",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "A hagyományos kínai boltív jellegzetes építészeti elem Kínában, és Kínán kívül a kínai negyedek jelképi épülete.",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "A hagyományos kínai bolt jellegzetes építészeti elem Kínában, és Kínán kívül a kínai negyedek jelképi épülete.",
   "Assets.NAME[CCP6_ServiceBuilding03]": "Hagyományos kínai templom",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Ez a nemrég felújított, hagyományos kínai templom nemcsak imahely, hanem turistákat is vonz a világ minden tájáról.",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Ez a legújabb felújított, hagyományos kínai templom nemcsak imahely, hanem turistákat is vonz a világ minden tájáról.",
   "Assets.NAME[CCP6_ServiceBuilding04]": "Kínai középiskola",
-  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Egy iskola tizenévesek számára a történelmi épületben. Az oktatás második szintjét biztosítja.\r\nBővíthető egy szárnnyal.",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Egy iskola tizenévesek számára a történelmi épületben.",
   "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "Bővítőszárny",
   "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Két bővítőépület mindkét oldalon több helyet biztosít több diáknak",
   "Assets.NAME[CCP6_CommercialHighSignature01]": "Nagy Dinasztia Szálloda",
   "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Ez a kínai és nyugati stílust ötvöző nagy szállodaépület bőséges szálláslehetőséget kínál turistáknak és üzleti utazóknak egyaránt.",
-  "Assets.NAME[DragonGatePack]": "Creator Pack: Dragon Gate",
-  "Assets.NAME[DragonGate]": "Creator Pack: Dragon Gate"
+  "Assets.NAME[DragonGatePack]": "Alkotói csomag: Dragon Gate",
+  "Assets.NAME[DragonGate]": "Alkotói csomag: Dragon Gate"
 }
