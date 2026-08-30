@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Residencial de baixa densidade",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "As zonas residenciais de baixa densidade son vivendas unifamiliares con grandes patios.",
+  "SubServices.NAME[Medium Density Residential]": "Residencial de densidade media",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "As zonas residenciais de densidade media son casas adosadas e pequenos bloques de apartamentos.",
+  "SubServices.NAME[High Density Residential]": "Residencial de alta densidade",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "As zonas residenciais de alta densidade son bloques altos de apartamentos e apartamentos de aluguer baixo.",
+  "SubServices.NAME[Mixed Housing]": "Vivenda mixta",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "As zonas de vivenda mixta combinan edificios residenciais e comerciais, con tendas e restaurantes na planta baixa e apartamentos nos andares superiores.",
+  "SubServices.NAME[Low Density Commercial]": "Comercial de baixa densidade",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "As zonas comerciais de baixa densidade son pequenas tendas e restaurantes, xeralmente de un ou dous andares de altura.",
+  "SubServices.NAME[High Density Commercial]": "Comercial de alta densidade",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "As zonas comerciais de alta densidade son grandes edificios comerciais.",
+  "SubServices.NAME[Low Density Office]": "Oficinas de baixa densidade",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "As zonas de oficinas de baixa densidade son pequenos edificios de oficinas, xeralmente de un ou dous andares de altura.",
+  "SubServices.NAME[High Density Office]": "Oficinas de alta densidade",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "As zonas de oficinas de alta densidade son grandes edificios de oficinas, ás veces arranca-ceos."
+}

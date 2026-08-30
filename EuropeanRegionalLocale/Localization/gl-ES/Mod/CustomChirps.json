@@ -1,0 +1,8 @@
+{
+  "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Custom Chirps",
+  "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Configuración",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Desactivar os chirps de base",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Desactiva as xanelas emerxentes de chirps de base. Os chirps doutros mods seguirán a mostrarse",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Ocultar os chirps de base no panel do Chirper",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Mostra só os chirps personalizados ao abrir o panel do Chirper"
+}

@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Eskuz kokatu gabeko eraikinak",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Eskuz kokatu gabeko eraikinek zonifikazioa behar dute",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Hau hautatzen bada, modu naturalean sortutako (eskuz kokatu gabeko) hazkuntza-eraikinek ohiko zonifikazioa beharko dute. Zonifikazio hori kentzen edo aldatzen bada, eraginpean dauden eraikinak eraisketarako kondenatuko dira.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Egin historiko",
+  "Options.OPTION[MakePloppedHistorical]": "Eskuz kokatzean eraikinak historiko bihurtu",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Ezarpen hau aktibo dagoen bitartean eskuz kokatzen (plopped) den hazkuntza-eraikin oro automatikoki historiko bihurtzen du.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Aplikatu dauden eraikinei",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Bihurtu historiko dauden eraikin guztiak",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Berehala historiko bihurtzen ditu dauden hazkuntza-eraikin guztiak. Honek EZ ditu eragiten botoi hau sakatu ondoren kokatu edo sortutako eraikinak.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Bihurtu ez-historiko dauden eraikin guztiak",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Berehala ez-historiko bihurtzen ditu dauden hazkuntza-eraikin guztiak. Honek EZ ditu eragiten botoi hau sakatu ondoren kokatu edo sortutako eraikinak.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Kendu abandonu-egoera dauden eraikin guztiei",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Berehala kentzen du abandonu-egoera dauden hazkuntza-eraikin guztietatik. Honek EZ ditu eragiten botoi hau sakatu ondoren kokatu edo sortutako eraikinak."
+}

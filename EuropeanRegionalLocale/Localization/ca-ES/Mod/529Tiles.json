@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Sense caselles extra",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Manté el comportament del joc base i no proporciona cap desbloqueig addicional de caselles.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Desbloqueja totes les caselles",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Desbloqueja automàticament i immediatament totes les caselles del mapa quan comences una ciutat nova (o en carregues una d'existent).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Proporciona caselles extra a l'inici",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Afegeix les caselles addicionals com a desbloquejos immediatament disponibles quan comences una ciutat nova (totes les fites afegiran la seva quantitat habitual de desbloquejos de caselles a més d'això).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Proporciona caselles extra a la fita final",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Afegeix els desbloquejos de caselles addicionals a la fita final.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Assigna caselles extra a les fites",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Distribueix els desbloquejos de caselles addicionals entre totes les fites habituals del joc, en proporció a la quantitat normal de cada fita.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Selecciona les caselles inicials",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Si això està seleccionat, no es desbloquejarà automàticament cap casella inicial en començar una partida nova. En canvi, podràs triar les teves pròpies caselles inicials (les primeres nou caselles seran gratuïtes per comprar).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Multiplicador de manteniment de caselles",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "El cost de manteniment per defecte de les caselles del joc es multiplicarà per aquest percentatge. Estableix-lo a zero per desactivar completament el manteniment de caselles.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Restableix als valors per defecte",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Restableix tota la configuració del mod 529 Tiles als valors per defecte.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Vols restablir tota la configuració de 529 Tiles als valors per defecte? Això no es pot desfer.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Torna a bloquejar totes les caselles",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Torna a bloquejar totes les caselles desbloquejades; pots tornar a comprar caselles immediatament fins al límit que hagis guanyat."
+}

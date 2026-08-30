@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Residencial de Baixa Densitat",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Les zones residencials de baixa densitat són habitatges unifamiliars amb jardins grans.",
+  "SubServices.NAME[Medium Density Residential]": "Residencial de Densitat Mitjana",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Les zones residencials de densitat mitjana són cases adossades, cases de fila i petits edificis d'apartaments.",
+  "SubServices.NAME[High Density Residential]": "Residencial d'Alta Densitat",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Les zones residencials d'alta densitat són edificis d'apartaments de gran alçada i apartaments de lloguer baix.",
+  "SubServices.NAME[Mixed Housing]": "Habitatge Mixt",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Les zones d'habitatge mixt combinen edificis residencials i comercials, amb botigues i restaurants a la planta baixa i apartaments a sobre.",
+  "SubServices.NAME[Low Density Commercial]": "Comercial de Baixa Densitat",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Les zones comercials de baixa densitat són botigues i restaurants petits, normalment de només una o dues plantes.",
+  "SubServices.NAME[High Density Commercial]": "Comercial d'Alta Densitat",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Les zones comercials d'alta densitat són edificis comercials grans.",
+  "SubServices.NAME[Low Density Office]": "Oficines de Baixa Densitat",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Les zones d'oficines de baixa densitat són edificis d'oficines petits, normalment de només una o dues plantes.",
+  "SubServices.NAME[High Density Office]": "Oficines d'Alta Densitat",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Les zones d'oficines d'alta densitat són edificis d'oficines grans, de vegades gratacels."
+}

@@ -1,0 +1,8 @@
+{
+  "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Xius Personalitzats",
+  "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Configuració",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Desactiva els Xius per Defecte",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Desactiva els missatges emergents dels xius per defecte. Els xius d'altres mods es continuaran mostrant",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Amaga els Xius per Defecte al Panell de Chirper",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Mostra només els xius personalitzats en obrir el panell de Chirper"
+}

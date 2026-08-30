@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[SunGlasses.SunGlasses.Mod]": "Ulleres de Sol",
+  "Options.TAB[SunGlasses.SunGlasses.Mod.Main]": "Principal",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SunSettings]": "Sol",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SkySettings]": "Cel",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.ExposureSettings]": "Exposició",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.MiscSettings]": "ALTRES",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SkyExposure]": "Exposició del Cel",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunSize]": "Mida del Disc Solar",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunBloom]": "Intensitat del Resplendor Solar",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.LensFlare]": "Reflex de Lent",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunLightIntensity]": "Intensitat de la Llum Solar",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.IndirectDiffuseSunLighting]": "Il·luminació Indirecta",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.BrightenLevel]": "Aclareix Zones Fosques",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Restableix als Valors per Defecte",
+  "Options.WARNING[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Segur que vols restablir-ho tot als valors per defecte?",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[None]": "Cap",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level1]": "Feble",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level2]": "Mitjà",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level3]": "Fort"
+}

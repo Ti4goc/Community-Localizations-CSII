@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[AssetVariationChanger.AssetVariationChanger.Mod]": "Asset Variation Changer",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Settings]": "Ezarpenak",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Compatibility]": "Bateragarritasuna",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Aurreko aldaera",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Tekla hau aurreko elementu-aldaera hautatzeko esleituko da",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Hurrengo aldaera",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Tekla hau hurrengo elementu-aldaera hautatzeko esleituko da",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Txandakatu aldaera-hautatzailea",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Erabili laster-tekla hau modua txandakatzeko menua ireki beharrik gabe",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Gaitu aldaera-hautatzailea",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Gaituta badago, modak funtzionatzen du. Desgaituta badago, modak ez du ezer egiten. Erabilgarria da oinarrizko jokoaren ausazko jokabidea nahi baduzu",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "Berrezarri laster-teklak",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/PreviousVariationBinding/binding]": "Aurreko elementu-aldaera",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/NextVariationBinding/binding]": "Hurrengo elementu-aldaera",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/ToggleVariationChooserBinding/binding]": "Txandakatu aldaera-hautatzailea",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Lerro-tresnarekiko bateragarritasuna",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Asset Variation Changer-en funtzionamendua desaktibatzen du lerro-tresna erabiltzen ari den bitartean (gomendatua)",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Tree Controller-ekiko bateragarritasuna",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Asset Variation Changer-en funtzionamendua desaktibatzen du landaredi gehienetan Tree Controller erabiltzen denean (gomendatua)"
+}

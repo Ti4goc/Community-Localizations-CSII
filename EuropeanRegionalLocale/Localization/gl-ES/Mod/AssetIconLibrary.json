@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Principal",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Configuración",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Personalizado",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Cambiar estes axustes require reiniciar o xogo para aplicar os cambios.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Substituír iconas existentes",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Cando está activado, Asset Icon Library substituirá as iconas dos activos de base, mesmo se xa teñen unha icona.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Estilo de icona",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Cambia o estilo empregado para as iconas dos activos onde corresponda.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Usa iconas personalizadas para os activos colocando os ficheiros de imaxe co nome do activo dentro do cartafol de iconas personalizadas.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Abrir o cartafol de iconas personalizadas",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Engade iconas persoais personalizadas para usar en lugar das iconas de base ou das de \"Asset Icon Library\".",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Con cor e sen adornos",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Branco e sen adornos",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Con cor e con adornos"
+}

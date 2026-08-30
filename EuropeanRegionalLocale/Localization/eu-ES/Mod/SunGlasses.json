@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[SunGlasses.SunGlasses.Mod]": "Sun Glasses",
+  "Options.TAB[SunGlasses.SunGlasses.Mod.Main]": "Nagusia",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SunSettings]": "Eguzkia",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SkySettings]": "Zerua",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.ExposureSettings]": "Esposizioa",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.MiscSettings]": "BESTELAKOAK",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SkyExposure]": "Zeruaren esposizioa",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunSize]": "Eguzki-diskoaren tamaina",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunBloom]": "Eguzki-distiraren indarra",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.LensFlare]": "Lente-dirdira",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunLightIntensity]": "Eguzki-argiaren intentsitatea",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.IndirectDiffuseSunLighting]": "Argiztapen zeharkakoa",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.BrightenLevel]": "Argitu eremu ilunak",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Berrezarri lehenetsira",
+  "Options.WARNING[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Ziur zaude dena lehenetsira ezarri nahi duzula?",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[None]": "Bat ere ez",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level1]": "Ahula",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level2]": "Ertaina",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level3]": "Indartsua"
+}

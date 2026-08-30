@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Nagusia",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Ezarpenak",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Pertsonalizatua",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Ezarpen hauek aldatzeak jokoa berrabiaraztea eskatzen du aldaketak aplikatzeko.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Gainidatzi dauden ikonoak",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Gaituta dagoenean, Asset Icon Library-k jokoko oinarrizko elementuen ikonoak gainidatziko ditu, elementuek ikonoa jada izan arren.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Ikono estiloa",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Aldatu elementuen ikonoetarako erabiliko den estiloa, dagokionean.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Erabili ikono pertsonalizatuak elementuentzat, irudi-fitxategiak elementuen izenarekin ikono pertsonalizatuen karpetan jarriz.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Ireki ikono pertsonalizatuen karpeta",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Gehitu ikono pertsonalizatuak jokoko oinarrizkoen edo 'Asset Icon Library'-ren ikonoen gainetik erabiltzeko.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Koloreztatua eta osagarririk gabe",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Zuria eta osagarririk gabe",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Koloreztatua osagarriekin"
+}

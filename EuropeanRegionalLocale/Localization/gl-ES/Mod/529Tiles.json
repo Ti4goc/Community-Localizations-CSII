@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Teselas",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Sen teselas extra",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Manter o comportamento base do xogo e non fornecer desbloqueos de teselas adicionais.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Desbloquear todas as teselas",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Desbloquea automática e inmediatamente todas as teselas do mapa cando comeces unha cidade nova (ou cargues unha existente).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Fornecer teselas extra ao inicio",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Engade as teselas adicionais como desbloqueos dispoñibles de inmediato ao comezar unha cidade nova (todos os fitos engadirán igualmente a súa cantidade habitual de desbloqueos de teselas).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Fornecer teselas extra no fito final",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Engade os desbloqueos de teselas adicionais ao fito final.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Repartir teselas extra entre os fitos",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Reparte os desbloqueos de teselas adicionais entre todos os fitos normais do xogo, en proporción á cantidade habitual de cada fito.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Escoller as teselas iniciais",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Se está seleccionado, non se desbloqueará automaticamente ningunha tesela inicial ao comezar unha partida nova. No seu lugar poderás escoller as túas propias teselas iniciais (as primeiras nove teselas serán de compra gratuíta).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Multiplicador do mantemento das teselas",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "O custo de mantemento predeterminado das teselas do xogo multiplicarase por esta porcentaxe. Establece un valor de cero para desactivar por completo o mantemento das teselas.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Restablecer valores predeterminados",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Restablece todos os axustes do mod 529 Tiles aos seus valores predeterminados.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Restablecer todos os axustes de 529 Tiles aos valores predeterminados? Esta acción non se pode desfacer.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Bloquear de novo todas as teselas",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Bloquea de novo todas as teselas desbloqueadas; poderás mercalas de novo de inmediato ata o límite que xa acadaches."
+}

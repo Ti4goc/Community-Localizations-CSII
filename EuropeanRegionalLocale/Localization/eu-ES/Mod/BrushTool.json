@@ -1,0 +1,17 @@
+{
+  "Toolbar.BRUSH": "Brotxa",
+  "Toolbar.BRUSH_ROTATION": "Brotxaren errotazioa",
+  "Assets.DESCRIPTION[Ore Resource Tool]": "Mearen baliabide-tresna",
+  "Assets.DESCRIPTION[Oil Resource Tool]": "Petrolioaren baliabide-tresna",
+  "Assets.DESCRIPTION[FertileLand Resource Tool]": "Lur emankorraren baliabide-tresna",
+  "Assets.DESCRIPTION[GroundWater Resource Tool]": "Lurpeko uraren baliabide-tresna",
+  "Options.SECTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT]": "Paisaia-tresna gehigarriak",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Bete berriro agortutako lur emankorra",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFertilityResource]": "Bete berriro agortutako lur emankorreko baliabideak mapa osoan.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Bete berriro agortutako mea-baliabideak",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOreResource]": "Bete berriro agortutako mea-baliabideak mapa osoan.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Bete berriro agortutako petrolio-baliabideak",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedOilResource]": "Bete berriro agortutako petrolio-baliabideak mapa osoan.",
+  "Options.OPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Bete berriro agortutako arrain-baliabideak",
+  "Options.OPTION_DESCRIPTION[ExtraLandscapingTools.ExtraLandscapingTools.ELT.ELTSettings.ClearDepletedFishResource]": "Bete berriro agortutako arrain-baliabideak mapa osoan."
+}

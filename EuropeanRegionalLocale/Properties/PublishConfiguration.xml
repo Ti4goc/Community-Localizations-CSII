@@ -1,0 +1,63 @@
+<Publish>
+  <!-- Id must be set in order to update existed mod. it is not required for publishing mod for the first time -->
+  <ModId Value="155626" />
+  <!-- Name of the mod to display to players -->
+  <DisplayName Value="European Regional Localizations" />
+  <!-- Short description of the mod -->
+  <ShortDescription Value="Catalan, Galician, Basque and Occitan translation" />
+  <!-- Long description of the mod. Single line or multi line. Supports minimal markdown subset -->
+  <LongDescription># European Regional Languages Localization Mod for Cities: Skylines II
+
+Translations of Cities: Skylines II into regional and minority languages of Europe, all in one mod. Each shows up as its own entry in the game's own Language dropdown (Options) — no extra menu needed.
+
+Available now:
+
+* **Catalan** — 100%
+* **Galician** — 100%
+* **Basque** — 100%
+* **Occitan** — 100% (base game)
+* **Welsh** — early support: loading screen, city/district/street/highway/alley names and citizen surnames done; the rest of the base game is still in English for now
+* **Creator Packs** — 650/650
+* **Bridges and Ports** — 1,426/1,426 (Catalan/Galician/Basque only, not yet for Occitan/Welsh)
+
+Planned for later: **Breton**, **West Frisian**, **Sardinian** and **Scots**.
+
+This mod started as "Spain Regional Languages" (Catalan, Galician, Basque) and is growing to cover other regional and minority languages of Europe over time.
+
+I'm not a native speaker of any of these languages myself. I started this because I wanted Cities: Skylines II available in as many languages as possible. Translations are done by the community on [Crowdin](https://crowdin.com/project/community-localizations-csii), for free. You can reach me on Discord at **Ti4goc#0001**.
+
+Requires **I18NEverywhere** — it's what lets this mod also translate other mods, not just the base game.
+
+Don't run this alongside another custom language mod unless you're sure their SystemLanguage tags don't clash. Two locale mods sharing the same internal tag can crash the game on startup.
+
+Thumbnail flag from [kapowaz/square-flags](https://github.com/kapowaz/square-flags).
+
+Source on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).</LongDescription>
+  <!-- Thumbnail -->
+  <Thumbnail Value="Properties\Thumbnail.jpg" />
+  <Screenshot Value="Properties\1.jpg" />
+  <Screenshot Value="Properties\2.jpg" />
+  <Screenshot Value="Properties\3.jpg" />
+  <Screenshot Value="Properties\4.jpg" />
+  <Screenshot Value="Properties\5.jpg" />
+  <Screenshot Value="Properties\6.jpg" />
+  <Screenshot Value="Properties\7.jpg" />
+  <Screenshot Value="Properties\8.jpg" />
+  <!-- Tag, can be set multiple times -->
+  <Tag Value="Code Mod" />
+  <Tag Value="European" />
+  <!-- Link to the forum post where the mod can be discussed -->
+  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/spain-regional-languages.1938655/" />
+  <!-- Version of the mod -->
+  <ModVersion Value="0.2.3" />
+  <!-- Recommended version of the base game to use the mod -->
+  <GameVersion Value="1.6.*" />
+  <!-- Dependency for the mod, can be set multiple times -->
+  <Dependency Id="75426" DisplayName="I18n EveryWhere" />
+  <!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
+  <ChangeLog>Fixed a crash on startup: Galician and Occitan were both registered under the same internal placeholder language key, so the mod failed to load and none of the four languages (Catalan, Galician, Basque, Occitan) appeared in the Language dropdown. Occitan now has full base game translation (100%), not just the early loading-screen/names support from the previous update.</ChangeLog>
+  <!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
+  <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
+  <!-- Content folder where the mod files are located -->
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>

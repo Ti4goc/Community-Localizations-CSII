@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Lauza",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Ez lauza gehigarririk",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Mantendu jokoaren jokabide estandarra eta ez eman lauza gehigarririk desblokeatzeko.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Desblokeatu lauza guztiak",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Automatikoki eta berehala desblokeatzen ditu mapako lauza guztiak hiri berri bat hasten duzunean (edo dagoen bat kargatzen duzunean).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Eman lauza gehigarriak hasieran",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Lauza gehigarriak berehala eskuragarri jartzen ditu hiri berri bat hasten duzunean lehen aldiz (mugarri guztiek beren ohiko lauza kopurua gehituko dute honetaz gain).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Eman lauza gehigarriak azken mugarrian",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Lauza desblokeatze gehigarriak azken mugarrian gehitzen ditu.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Banatu lauza gehigarriak mugarrien artean",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Lauza desblokeatze gehigarriak joko-mugarri arrunt guztien artean banatzen ditu, mugarri bakoitzaren ohiko kopuruarekiko proportzioan.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Hautatu hasierako abiapuntuko lauzak",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Hau hautatzen bada, ez da hasierako lauzarik automatikoki desblokeatuko joko berri bat hasterakoan. Horren ordez, zeure hasierako lauzak aukera ditzakezu (lehen bederatzi lauzak dohainik erosi ahal izango dituzu).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Lauzen mantentze-kostuaren biderkatzailea",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Jokoaren lauzen mantentze-kostu lehenetsia ehuneko honekin biderkatuko da. Ezarri zero balioan lauzen mantentze-kostua erabat desgaitzeko.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Berrezarri lehenetsira",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "529 Tiles modaren ezarpen guztiak lehenetsira berrezartzen ditu.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "529 Tiles-en ezarpen guztiak lehenetsira berrezarri nahi dituzu? Ekintza hau ezin da desegin.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Berblokeatu lauza guztiak",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Desblokeatutako lauza guztiak berriro blokeatzen ditu; irabazi duzun mugaraino berehala berreros ditzakezu lauzak."
+}

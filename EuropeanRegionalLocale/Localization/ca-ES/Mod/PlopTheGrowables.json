@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Edificis no col·locats manualment",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Els edificis no col·locats manualment requereixen zonificació",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Si està seleccionat, els edificis creixibles no col·locats manualment (generats de forma natural) continuaran requerint la zonificació normal. Si aquesta zonificació s'elimina o canvia, els edificis afectats quedaran condemnats a l'enderroc.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Fes-los històrics",
+  "Options.OPTION[MakePloppedHistorical]": "Fes històrics els edificis en col·locar-los",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Fa automàticament històric qualsevol edifici creixible que es col·loqui manualment mentre aquesta opció estigui activa.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Aplica als edificis existents",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Fes històrics tots els edificis existents",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Fa immediatament històrics tots els edificis creixibles existents. Això NO afecta cap edifici col·locat o generat després de prémer aquest botó.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Fes que tots els edificis existents deixin de ser històrics",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Fa immediatament que tots els edificis creixibles existents deixin de ser històrics. Això NO afecta cap edifici col·locat o generat després de prémer aquest botó.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Elimina l'abandonament de tots els edificis existents",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Elimina immediatament l'abandonament de tots els edificis creixibles existents. Això NO afecta cap edifici col·locat o generat després de prémer aquest botó."
+}

@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Dentsitate baxuko bizitegia",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Dentsitate baxuko bizitegi-zonak lorategi handiko familia bakarreko etxeak dira.",
+  "SubServices.NAME[Medium Density Residential]": "Dentsitate ertaineko bizitegia",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Dentsitate ertaineko bizitegi-zonak errenkada-etxeak, etxe atxikiak eta apartamentu-eraikin txikiak dira.",
+  "SubServices.NAME[High Density Residential]": "Dentsitate handiko bizitegia",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Dentsitate handiko bizitegi-zonak solairu askoko apartamentu-eraikinak eta errenta baxuko apartamentuak dira.",
+  "SubServices.NAME[Mixed Housing]": "Etxebizitza mistoa",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Etxebizitza misto-zonak bizitegi- eta merkataritza-eraikinen nahasketa dira, beheko solairuan dendak eta jatetxeak eta gainean apartamentuak dituztenak.",
+  "SubServices.NAME[Low Density Commercial]": "Dentsitate baxuko merkataritza",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Dentsitate baxuko merkataritza-zonak denda eta jatetxe txikiak dira, normalean solairu bat edo bi bakarrik dituztenak.",
+  "SubServices.NAME[High Density Commercial]": "Dentsitate handiko merkataritza",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Dentsitate handiko merkataritza-zonak erosketa-eraikin handiak dira.",
+  "SubServices.NAME[Low Density Office]": "Dentsitate baxuko bulegoa",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Dentsitate baxuko bulego-zonak bulego-eraikin txikiak dira, normalean solairu bat edo bi bakarrik dituztenak.",
+  "SubServices.NAME[High Density Office]": "Dentsitate handiko bulegoa",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Dentsitate handiko bulego-zonak bulego-eraikin handiak dira, batzuetan etxadi-orratzak."
+}

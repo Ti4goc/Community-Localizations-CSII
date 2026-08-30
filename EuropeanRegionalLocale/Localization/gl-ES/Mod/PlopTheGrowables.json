@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Edificios non colocados manualmente",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Os edificios non colocados manualmente requiren zonificación",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Se está seleccionado, os edificios crecentes xurdidos de forma natural (non colocados manualmente) seguirán requirindo a zonificación normal. Se esta zonificación se elimina ou se cambia, os edificios afectados quedarán condenados para a súa demolición.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Facer histórico",
+  "Options.OPTION[MakePloppedHistorical]": "Facer históricos os edificios ao colocalos manualmente",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Fai histórico automaticamente calquera edificio crecente colocado manualmente mentres este axuste estea activo.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Aplicar aos edificios existentes",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Facer históricos todos os edificios existentes",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Fai históricos de inmediato todos os edificios crecentes existentes. Isto NON afecta a ningún edificio colocado ou xurdido despois de premer este botón.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Facer non históricos todos os edificios existentes",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Fai non históricos de inmediato todos os edificios crecentes existentes. Isto NON afecta a ningún edificio colocado ou xurdido despois de premer este botón.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Eliminar o abandono de todos os edificios existentes",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Elimina de inmediato o abandono de todos os edificios crecentes existentes. Isto NON afecta a ningún edificio colocado ou xurdido despois de premer este botón."
+}

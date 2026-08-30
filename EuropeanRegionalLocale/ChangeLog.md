@@ -1,0 +1,1 @@
+Fixed a crash on startup: Galician and Occitan were both registered under the same internal placeholder language key, so the mod failed to load and none of the four languages (Catalan, Galician, Basque, Occitan) appeared in the Language dropdown. Occitan now has full base game translation (100%), not just the early loading-screen/names support from the previous update.

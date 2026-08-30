@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Biblioteca d'Icones d'Actius",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Principal",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Configuració",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Personalitzat",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Canviar aquesta configuració requereix reiniciar el joc perquè els canvis s'apliquin.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Sobreescriu les Icones Existents",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Quan està activat, Asset Icon Library sobreescriurà les icones dels actius bàsics, encara que ja tinguin una icona.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Estil d'Icona",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Canvia l'estil que s'utilitza per a les icones dels actius on sigui aplicable.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Utilitza icones personalitzades per als actius col·locant els fitxers d'imatge amb el nom de l'actiu dins de la carpeta d'icones personalitzades.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Obre la Carpeta d'Icones Personalitzades",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Afegeix icones personalitzades pròpies per utilitzar-les en lloc de les icones bàsiques o de l'\"Asset Icon Library\".",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Amb Color i Sense Props",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Blanc i Sense Props",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Amb Color i Props"
+}
