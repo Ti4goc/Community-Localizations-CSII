@@ -17,12 +17,12 @@ try {
     'base_url: https://api.crowdin.com'
   ) | Set-Content -LiteralPath $temporaryConfig -Encoding utf8
   $languages = @(
-    @{Crowdin='ar'; Local='ar-SA'; Folder='ArabicLocale'}, @{Crowdin='cs'; Local='cs-CZ'; Folder='CzechLocale'}, @{Crowdin='da'; Local='da-DK'; Folder='DanishLocale'},
-    @{Crowdin='nl'; Local='nl-NL'; Folder='DutchLocale'}, @{Crowdin='pt-PT'; Local='pt-PT'; Folder='EuropeanPortugueseLocale'}, @{Crowdin='fi'; Local='fi-FI'; Folder='FinnishLocale'},
-    @{Crowdin='el'; Local='el-GR'; Folder='GreekLocale'}, @{Crowdin='hi'; Local='hi-IN'; Folder='HindiLocale'}, @{Crowdin='hu'; Local='hu-HU'; Folder='HungarianLocale'},
-    @{Crowdin='id'; Local='id-ID'; Folder='IndonesianLocale'}, @{Crowdin='no'; Local='nb-NO'; Folder='NorwegianLocale'}, @{Crowdin='fa'; Local='fa-IR'; Folder='PersianLocalization'},
-    @{Crowdin='ro'; Local='ro-RO'; Folder='RomanianLocale'}, @{Crowdin='ca'; Local='ca-ES'; Folder='SpainRegionalLocale'}, @{Crowdin='eu'; Local='eu-ES'; Folder='SpainRegionalLocale'}, @{Crowdin='gl'; Local='gl-ES'; Folder='SpainRegionalLocale'}, @{Crowdin='sv-SE'; Local='sv-SE'; Folder='SwedishLocale'},
-    @{Crowdin='tr'; Local='tr-TR'; Folder='TurkishLocale'}
+    @{Crowdin='ar'; Local='ar-SA'; Folder='MiddleEast/ArabicLocale'}, @{Crowdin='cs'; Local='cs-CZ'; Folder='Europe/CzechLocale'}, @{Crowdin='da'; Local='da-DK'; Folder='Europe/DanishLocale'},
+    @{Crowdin='nl'; Local='nl-NL'; Folder='Europe/DutchLocale'}, @{Crowdin='pt-PT'; Local='pt-PT'; Folder='Europe/EuropeanPortugueseLocale'}, @{Crowdin='fi'; Local='fi-FI'; Folder='Europe/FinnishLocale'},
+    @{Crowdin='el'; Local='el-GR'; Folder='Europe/GreekLocale'}, @{Crowdin='hi'; Local='hi-IN'; Folder='Asia/HindiLocale'}, @{Crowdin='hu'; Local='hu-HU'; Folder='Europe/HungarianLocale'},
+    @{Crowdin='id'; Local='id-ID'; Folder='Asia/IndonesianLocale'}, @{Crowdin='no'; Local='nb-NO'; Folder='Europe/NorwegianLocale'}, @{Crowdin='fa'; Local='fa-IR'; Folder='MiddleEast/PersianLocalization'},
+    @{Crowdin='ro'; Local='ro-RO'; Folder='Europe/RomanianLocale'}, @{Crowdin='ca'; Local='ca-ES'; Folder='Europe/SpainRegionalLocale'}, @{Crowdin='eu'; Local='eu-ES'; Folder='Europe/SpainRegionalLocale'}, @{Crowdin='gl'; Local='gl-ES'; Folder='Europe/SpainRegionalLocale'}, @{Crowdin='sv-SE'; Local='sv-SE'; Folder='Europe/SwedishLocale'},
+    @{Crowdin='tr'; Local='tr-TR'; Folder='Europe/TurkishLocale'}
   )
   $packs = @(
     @{Source='City Stations.json'; LocalFolder='City Stations'; Dest='/Creator Packs/City Stations.json'},
