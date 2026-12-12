@@ -1,0 +1,8 @@
+{
+  "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Prilagođeni cvrkuti",
+  "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Postavke",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Onemogući vanilla cvrkute",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Onemogućava skočne prozore vanilla cvrkuta. Cvrkuti iz drugih modova i dalje će se prikazivati",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Sakrij vanilla cvrkute na ploči Chirpera",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Prikazuje samo prilagođene cvrkute pri otvaranju ploče Chirpera"
+}

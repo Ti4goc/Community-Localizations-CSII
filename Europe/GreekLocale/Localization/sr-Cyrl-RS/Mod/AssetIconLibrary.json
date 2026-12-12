@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Главни",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Подешавања",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Прилагођено",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️ Промена ових подешавања захтева поново покретање игре за примену промена.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Препиши постојеће иконе",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Док је омогућено, Asset Icon Library ће преписати иконе ванила средстава, чак и ако средства већ имају икону.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Стил икона",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Промените који стил ће се користити за иконе средстава где је то примењиво.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Користите прилагођене иконе за средства постављањем сликовних датотека са називом средстава у фасциклу прилагођених икона.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Отвори фасциклу прилагођених икона",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Додајте сопствене прилагођене иконе које ће се користити уместо ванила икона или икона 'Asset Icon Library'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "У боји и без реквизита",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Бело и без реквизита",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "У боји са реквизитима"
+}

@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Nema dodatnih pločica",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Zadržite osnovno ponašanje igre i nemojte davati dodatna otključavanja pločica.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Otključajte sve pločice",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Automatski i trenutno otključava sve pločice na mapi kada započnete novi grad (ili učitate postojeći).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Osigurajte dodatne pločice na početku",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Dodaje dodatne pločice kao odmah dostupne pločice koje se otključavaju kada prvi put započnete novi grad (sve prekretnice će povrh ovoga dodati svoju uobičajenu količinu otključanih pločica).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Osigurajte dodatne pločice na konačnoj prekretnici",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Dodaje dodatna otključavanja pločica konačnoj prekretnici.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Dodijelite dodatne pločice ključnim tačkama",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Dodjeljuje dodatna otključavanja pločica za sve redovne prekretnice u igri, proporcionalno normalnom iznosu za svaku prekretnicu.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Izaberite početne pločice",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Ako je ovo izabrano, nijedna početna pločica neće se automatski otključati prilikom pokretanja nove igre. Umjesto toga možete izabrati vlastite početne pločice (prvih devet pločica moći ćete besplatno kupiti).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Multiplikator održavanja pločica",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Podrazumijevani trošak održavanja pločica igre pomnožiće se s ovim procentom.  Postavite ovo na nulu da potpuno onemogućite održavanje pločica.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Vrati na podrazumijevano",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Vraća sva podešavanja moda 529 Tiles na podrazumijevane.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Vratiti sva podešavanja moda 529 Tiles na podrazumijevane?  Ovo se ne može poništiti.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Ponovo zaključajte sve pločice",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Ponovo zaključava sve otključane pločice; možete odmah ponovo kupiti pločice do limita koji ste zaradili."
+}

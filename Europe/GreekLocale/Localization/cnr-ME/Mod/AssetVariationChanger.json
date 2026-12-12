@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[AssetVariationChanger.AssetVariationChanger.Mod]": "Asset Variation Changer",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Settings]": "Podešavanja",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Compatibility]": "Kompatibilnost",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Prethodna varijacija",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Ovaj taster biće dodijeljen za izbor prethodne varijacije asseta",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Sljedeća varijacija",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Ovaj taster biće dodijeljen za izbor sljedeće varijacije asseta",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Uključi/isključi birač varijacija",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Upotrijebite ovu prečicu za prebacivanje moda bez potrebe za otvaranjem menija",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Omogući birač varijacija",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Ako je omogućeno, mod zapravo radi. Ako je onemogućeno, mod ne radi ništa. Ovo je korisno ako želite vanilla slučajno ponašanje",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "Resetuj prečice",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/PreviousVariationBinding/binding]": "Prethodna varijacija sadržaja",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/NextVariationBinding/binding]": "Sljedeća varijacija sadržaja",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/ToggleVariationChooserBinding/binding]": "Uključi/isključi birač varijacija",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Kompatibilnost linijskog alata",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Deaktivira funkciju Asset Variation Changer dok se koristi linijski alat (preporučeno)",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Kompatibilnost s Tree Controllerom",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Deaktivira funkciju Asset Variation Changer za većinu vegetacije kada se koristi Tree Controller (preporučeno)"
+}

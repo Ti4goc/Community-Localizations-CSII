@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[AssetVariationChanger.AssetVariationChanger.Mod]": "Asset Variation Changer",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Settings]": "Nastavitve",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Compatibility]": "Združljivost",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Prejšnja različica",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Ta tipka bo dodeljena izbiri prejšnje različice sredstva",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Naslednja različica",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Ta tipka bo dodeljena izbiri naslednje različice sredstva",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Preklopi izbirnik različic",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "S to bližnjico preklopite mod, ne da bi morali odpreti meni",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Omogoči izbirnik različic",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Če je omogočeno, mod deluje. Če je onemogočeno, mod ne naredi ničesar. To je uporabno, če želite izvirno naključno vedenje",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "Ponastavi bližnjice",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/PreviousVariationBinding/binding]": "Prejšnja različica sredstva",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/NextVariationBinding/binding]": "Naslednja različica sredstva",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/ToggleVariationChooserBinding/binding]": "Preklopi izbirnik različic",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Združljivost z Line Tool",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Med uporabo orodja Line Tool izklopi delovanje moda Asset Variation Changer (priporočeno)",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Združljivost s Tree Controller",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Pri uporabi moda Tree Controller izklopi delovanje moda Asset Variation Changer za večino rastlinja (priporočeno)"
+}

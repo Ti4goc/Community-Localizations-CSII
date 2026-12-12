@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Μη τοποθετημένα χειροκίνητα κτίρια",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Τα μη χειροκίνητα κτίρια απαιτούν ζωνοποίηση",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Αν επιλεγεί αυτό, τα κτίρια που δεν τοποθετήθηκαν χειροκίνητα (δηλαδή αναπτύχθηκαν φυσικά) θα εξακολουθούν να απαιτούν κανονική ζωνοποίηση. Αν αυτή η ζωνοποίηση αφαιρεθεί ή αλλάξει, τα επηρεαζόμενα κτίρια θα καταδικαστούν για κατεδάφιση.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Ιστορικός χαρακτηρισμός",
+  "Options.OPTION[MakePloppedHistorical]": "Ιστορικός χαρακτηρισμός κτιρίων κατά την τοποθέτηση",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Αυτόματος ιστορικός χαρακτηρισμός κάθε αναπτυσσόμενου κτιρίου που τοποθετείται χειροκίνητα όσο αυτή η ρύθμιση είναι ενεργή.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Εφαρμογή σε υπάρχοντα κτίρια",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Ιστορικός χαρακτηρισμός όλων των υπαρχόντων κτιρίων",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Άμεσος ιστορικός χαρακτηρισμός όλων των υπαρχόντων αναπτυσσόμενων κτιρίων. Αυτό ΔΕΝ επηρεάζει κτίρια που τοποθετούνται ή αναπτύσσονται μετά το πάτημα αυτού του κουμπιού.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Αφαίρεση ιστορικού χαρακτηρισμού από όλα τα υπάρχοντα κτίρια",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Άμεση αφαίρεση του ιστορικού χαρακτηρισμού από όλα τα υπάρχοντα αναπτυσσόμενα κτίρια. Αυτό ΔΕΝ επηρεάζει κτίρια που τοποθετούνται ή αναπτύσσονται μετά το πάτημα αυτού του κουμπιού.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Αφαίρεση εγκατάλειψης από όλα τα υπάρχοντα κτίρια",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Άμεση αφαίρεση της εγκατάλειψης από όλα τα υπάρχοντα αναπτυσσόμενα κτίρια. Αυτό ΔΕΝ επηρεάζει κτίρια που τοποθετούνται ή αναπτύσσονται μετά το πάτημα αυτού του κουμπιού."
+}

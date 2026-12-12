@@ -118,7 +118,7 @@
 	</Target>
 
 	<ItemGroup>
-		<None Include="Localization/**/*.json" Exclude="Localization/**/*.backup.json">
+		<None Include="Localization/**/*.json" Exclude="Localization/**/*.backup.json;Localization/**/*.template.json">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 
@@ -134,7 +134,7 @@
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 
-		<None Update="el.jpg">
+		<None Update="el.jpg;bg.jpg;si.jpg;al.jpg;ba.jpg;mk.jpg;me.jpg;rs.jpg">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 		</None>
 
@@ -156,7 +156,7 @@
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\i18n.json" />
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\el-GR.loc" />
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\el-GR.loc.cid" />
-			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\el.jpg" />
+			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\el.jpg;$(MSBuildProjectDirectory)\bg.jpg;$(MSBuildProjectDirectory)\si.jpg;$(MSBuildProjectDirectory)\al.jpg;$(MSBuildProjectDirectory)\ba.jpg;$(MSBuildProjectDirectory)\mk.jpg;$(MSBuildProjectDirectory)\me.jpg;$(MSBuildProjectDirectory)\rs.jpg" />
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\Properties\Thumbnail.jpg" />
 		</ItemGroup>
 

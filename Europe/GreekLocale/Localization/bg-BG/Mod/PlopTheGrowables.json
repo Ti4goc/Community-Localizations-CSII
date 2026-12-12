@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Неръчно поставени сгради",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Неръчно поставените сгради изискват зониране",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Ако е избрано, неръчно поставените (появили се естествено) развиващи се сгради ще изискват обичайно зониране.  Ако това зониране бъде премахнато или променено, засегнатите неръчно поставени сгради ще бъдат обявени за събаряне.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Направи исторически",
+  "Options.OPTION[MakePloppedHistorical]": "Прави сградите исторически при ръчно поставяне",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Автоматично прави историческа всяка развиваща се сграда, поставена ръчно, докато тази настройка е активна.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Приложи към съществуващите сгради",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Направи всички съществуващи сгради исторически",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Незабавно прави всички съществуващи развиващи се сгради исторически.  Това НЕ засяга сгради, поставени или появили се след натискането на бутона.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Направи всички съществуващи сгради неисторически",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Незабавно прави всички съществуващи развиващи се сгради неисторически.  Това НЕ засяга сгради, поставени или появили се след натискането на бутона.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Премахни изоставянето от всички съществуващи сгради",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Незабавно премахва изоставянето от всички съществуващи развиващи се сгради.  Това НЕ засяга сгради, поставени или появили се след натискането на бутона."
+}

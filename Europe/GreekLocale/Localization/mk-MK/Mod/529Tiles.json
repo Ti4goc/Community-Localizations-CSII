@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Без дополнителни парцели",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Задржи го однесувањето на основната игра и не обезбедувај дополнителни отклучувања на парцели.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Отклучи ги сите парцели",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Автоматски и веднаш ги отклучува сите парцели на мапата кога ќе започнете нов град (или ќе вчитате постоечки).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Обезбеди дополнителни парцели на почетокот",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Ги додава дополнителните парцели како отклучувања достапни веднаш кога првпат ќе започнете нов град (сите пресвртници ќе ја додадат и својата вообичаена количина отклучувања на парцели).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Обезбеди дополнителни парцели на последната пресвртница",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Ги додава дополнителните отклучувања на парцели на последната пресвртница.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Распредели ги дополнителните парцели на пресвртниците",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Ги распределува дополнителните отклучувања на парцели на сите редовни пресвртници во играта, пропорционално на нормалната количина за секоја пресвртница.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Избери почетни парцели",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Ако ова е избрано, при започнување нова игра нема автоматски да се отклучат почетни парцели. Наместо тоа, можете сами да ги изберете почетните парцели (првите девет парцели ќе бидат бесплатни за купување).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Множител на одржувањето на парцелите",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Стандардниот трошок за одржување на парцелите во играта ќе се помножи со овој процент.  Поставете го на нула за целосно да го исклучите одржувањето на парцелите.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Врати на стандардно",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Ги враќа сите поставки на модот 529 Tiles на стандардните.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Да се вратат сите поставки на 529 Tiles на стандардните?  Ова не може да се врати.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Повторно заклучи ги сите парцели",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Повторно ги заклучува сите отклучени парцели; веднаш можете повторно да купите парцели до лимитот што сте го заработиле."
+}

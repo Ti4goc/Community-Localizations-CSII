@@ -1,0 +1,8 @@
+{
+ "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Προσαρμοσμένα Chirps",
+ "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Ρυθμίσεις",
+ "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Απενεργοποίηση Κανονικών Chirps",
+ "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Απενεργοποιεί τα αναδυόμενα παράθυρα κανονικών chirps. Τα chirps από άλλα mods θα συνεχίσουν να εμφανίζονται",
+ "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Απόκρυψη Κανονικών Chirps στον Πίνακα Chirper",
+ "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Εμφανίζει μόνο προσαρμοσμένα chirps κατά το άνοιγμα του πίνακα chirper"
+}

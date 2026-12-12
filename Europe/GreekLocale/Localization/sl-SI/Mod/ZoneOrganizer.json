@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Stanovanjska cona nizke gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Stanovanjske cone nizke gostote so enodružinske hiše z velikimi vrtovi.",
+  "SubServices.NAME[Medium Density Residential]": "Stanovanjska cona srednje gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Stanovanjske cone srednje gostote so vrstne hiše, mestne hiše in manjši stanovanjski bloki.",
+  "SubServices.NAME[High Density Residential]": "Stanovanjska cona visoke gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Stanovanjske cone visoke gostote so stanovanjske stolpnice in neprofitna stanovanja.",
+  "SubServices.NAME[Mixed Housing]": "Mešana stanovanjska cona",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Mešane stanovanjske cone so mešanica stanovanjskih in poslovnih stavb s trgovinami in restavracijami v pritličju ter stanovanji nad njimi.",
+  "SubServices.NAME[Low Density Commercial]": "Poslovna cona nizke gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Poslovne cone nizke gostote so majhne trgovine in restavracije, običajno visoke le eno ali dve nadstropji.",
+  "SubServices.NAME[High Density Commercial]": "Poslovna cona visoke gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Poslovne cone visoke gostote so velike nakupovalne stavbe.",
+  "SubServices.NAME[Low Density Office]": "Pisarniška cona nizke gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Pisarniške cone nizke gostote so majhne pisarniške stavbe, običajno visoke le eno ali dve nadstropji.",
+  "SubServices.NAME[High Density Office]": "Pisarniška cona visoke gostote",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Pisarniške cone visoke gostote so velike pisarniške stavbe, včasih nebotičniki."
+}

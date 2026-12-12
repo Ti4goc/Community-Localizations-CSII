@@ -2,72 +2,51 @@
   <!-- Leave empty for the first publication. After Paradox assigns an ID,
        insert it here and change ModPublisherCommand to Update in the csproj. -->
   <ModId Value="155529" />
-  <DisplayName Value="Greek Localization" />
-  <ShortDescription Value="Greek translation for Cities: Skylines II" />
+  <DisplayName Value="Balkans Languages" />
+  <ShortDescription Value="Albanian, Bosnian, Bulgarian, Greek, Macedonian, Montenegrin, Serbian and Slovenian" />
   <!-- Updated automatically from LongDescription.md before every build. -->
-  <LongDescription># Greek Localization Mod for Cities: Skylines II
+  <LongDescription># Balkans Languages for Cities: Skylines II
 
-A Greek (el-GR) translation for Cities: Skylines II, created to make the game more accessible to Greek-speaking players.
+One mod for languages of the Balkans: eight languages, each covering the base game, DLC, Region Packs and compatible mods.
 
-## Translation Progress
+## Languages
 
-* **Vanilla (base game):** 22,120 / 22,120 (**100.0%**)
-* **Creator Packs (9 packs):** 650 / 650 (**100.0%**)
-* **Bridges and Ports (expansion):** 1,426 / 1,426 (**100.0%**)
+- Albanian (sq-AL)
+- Bosnian (bs-BA)
+- Bulgarian (bg-BG)
+- Greek (el-GR)
+- Macedonian (mk-MK)
+- Montenegrin (cnr-ME)
+- Serbian, Cyrillic (sr-Cyrl-RS)
+- Slovenian (sl-SI)
 
-The loading screen title and tips, the full city, district, highway, street, alley, and citizen name/surname generator lists, and the Options, Common, SelectedInfoPanel, EconomyPanel, StatisticsPanel, and Statistics categories have already been translated. Most other categories still remain in English and are being filled in progressively. Untranslated text automatically falls back to English.
+Albanian, Bosnian, Macedonian, Montenegrin, Serbian and Slovenian are new. These translations are AI-assisted and have not yet been reviewed by native speakers, so you may find awkward wording, especially in asset names.
 
-## A Note from the Creator
+Croatian, Romanian and Turkish remain in their own mods and are not included here. If you use this package, disable the separate Bulgarian locale mod to avoid registering the same language twice.
 
-I am not a native Greek speaker, and I don't speak Greek myself. This mod comes from a wish to see Cities: Skylines II translated for as many players as possible, in as many languages as possible. Translations are contributed and reviewed by the community on [Crowdin](https://crowdin.com/project/community-localizations-csii) for free. You can also contact me directly on Discord at **Ti4goc#0001**.
+For localization of other mods, install **I18NEverywhere**.
 
-## Requirements
+Translations live on [Crowdin](https://crowdin.com/project/community-localizations-csii). I am not a native speaker of these languages; corrections from native speakers are very welcome.
 
-You must install **I18NEverywhere**, which enables this mod to translate other mods alongside the base game.
+## Source and artwork
 
-## Compatibility Warning
-
-Do not enable this mod together with another custom language localization mod (for example, a Portuguese, Dutch, Thai, or other non-built-in language locale mod) at the same time, unless that mod's SystemLanguage tag is guaranteed distinct from this one. Two custom locale mods sharing the same internal language tag can crash the game on startup.
-
-## Features
-
-* Greek localization for the base game
-* Localization support for compatible mods through I18NEverywhere
-* Community translation work coordinated through [Crowdin](https://crowdin.com/project/community-localizations-csii)
-
-## DLC Support
-
-Creator Packs and the Bridges and Ports expansion are included in this release and continue to receive community updates.
-
-## Thumbnail Credits
-
-The flag used in this mod's thumbnail comes from [kapowaz/square-flags](https://github.com/kapowaz/square-flags). The thumbnail background was generated with AI.
-
-## Source
-
-Source code available on [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII).
-
+Source code: [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII). Flag artwork is based on [kapowaz/square-flags](https://github.com/kapowaz/square-flags).
 
 ## Latest Update
 
-Creator Packs and Bridges and Ports translations updated in this release.</LongDescription>
+Six new languages: Albanian, Bosnian, Macedonian, Montenegrin, Serbian (Cyrillic) and Slovenian. Updated for Cities: Skylines II 1.7 and the Park Adventures expansion.</LongDescription>
   <!-- Adapt the path only if the project is not stored in C:\Dev\Community Localizations CSII\GreekLocale. -->
-  <Thumbnail Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\Thumbnail.jpg" />
-  <Screenshot Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\1.png" />
-  <Screenshot Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\2.png" />
-  <Screenshot Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\3.png" />
-  <Screenshot Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\4.png" />
-  <Screenshot Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\5.png" />
-  <Screenshot Value="C:\Dev\Community Localizations CSII\GreekLocale\Properties\6.png" />
+  <Thumbnail Value="C:\Dev\Community Localizations CSII\1-Europe\GreekLocale\Properties\Thumbnail.jpg" />
   <Tag Value="Code Mod" />
   <!-- Link to the forum post where the mod can be discussed -->
-  <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/greek-localization.1938622/" />
   <Tag Value="European" />
-  <ModVersion Value="0.1.3" />
-  <GameVersion Value="1.6.*" />
+  <ModVersion Value="0.4.0" />
+  <GameVersion Value="1.7.*" />
   <Dependency Id="75426" DisplayName="I18n EveryWhere" />
   <!-- Updated automatically from ChangeLog.md before every build. -->
-  <ChangeLog>Completed Creator Pack translations and corrected localization files; Region Packs are not included in this release.</ChangeLog>
+  <ChangeLog>Six new languages: Albanian, Bosnian, Macedonian, Montenegrin, Serbian (Cyrillic) and Slovenian. Each covers the base game, DLC, Region Packs and compatible mods.
+The new translations are AI-assisted and have not yet been reviewed by native speakers. Corrections are welcome on Crowdin.
+Updated for Cities: Skylines II 1.7 and the Park Adventures expansion. Added an option to disable the Crowdin notification in the mod settings.</ChangeLog>
   <ExternalLink Type="crowdin" Url="https://crowdin.com/project/community-localizations-csii" />
   <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />
   <ContentFolder Value="$(OutputPath)" />

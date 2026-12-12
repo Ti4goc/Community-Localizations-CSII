@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Glavno",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Nastavitve",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Po meri",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Za uveljavitev sprememb teh nastavitev je treba igro znova zagnati.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Prepiši obstoječe ikone",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Ko je omogočeno, bo Asset Icon Library prepisal ikone izvirnih sredstev, tudi če sredstva ikono že imajo.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Slog ikon",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Spremeni slog, ki se uporablja za ikone sredstev, kjer je mogoče.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Uporabite ikone po meri za sredstva tako, da slikovne datoteke z imenom sredstev postavite v mapo z ikonami po meri.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Odpri mapo z ikonami po meri",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Dodajte lastne ikone po meri, ki bodo uporabljene namesto izvirnih ikon ali ikon 'Asset Icon Library'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Barvne in brez rekvizitov",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Bele in brez rekvizitov",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Barvne z rekviziti"
+}

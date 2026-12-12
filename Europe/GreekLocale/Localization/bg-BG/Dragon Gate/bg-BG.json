@@ -1,0 +1,18 @@
+{
+  "Assets.NAME[CCP6 Commercial Low]": "Търговия с ниска плътност Dragon Gate",
+  "Assets.DESCRIPTION[CCP6 Commercial Low]": "Създайте оживен търговски квартал, изпълнен с китайска иконография. Тази зона осигурява на града ви търговия с ниска плътност. ",
+  "Assets.NAME[CCP6_ServiceBuilding01]": "Малка китайска порта",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding01]": "Традиционната китайска арка е емблематичен архитектурен елемент в Китай и символична сграда на китайските квартали извън Китай.",
+  "Assets.NAME[CCP6_ServiceBuilding02]": "Голяма китайска порта",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding02]": "Традиционната китайска арка е емблематичен архитектурен елемент в Китай и символична сграда на китайските квартали извън Китай.",
+  "Assets.NAME[CCP6_ServiceBuilding03]": "Традиционен китайски храм",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding03]": "Наскоро реновиран, този традиционен китайски храм е не само място за поклонение, но и привлича туристи от цял свят.",
+  "Assets.NAME[CCP6_ServiceBuilding04]": "Китайска гимназия",
+  "Assets.DESCRIPTION[CCP6_ServiceBuilding04]": "Училище за тийнейджъри в историческа сграда. Осигурява второто ниво на образование.\r\nМоже да бъде подобрено с крило за разширение.",
+  "Assets.UPGRADE_NAME[CCP6_ServiceBuilding04_Ext01]": "Крило за разширение",
+  "Assets.UPGRADE_DESCRIPTION[CCP6_ServiceBuilding04_Ext01]": "Две допълнителни сгради от двете страни осигуряват повече място за повече ученици",
+  "Assets.NAME[CCP6_CommercialHighSignature01]": "Хотел Grand Dynasty",
+  "Assets.DESCRIPTION[CCP6_CommercialHighSignature01]": "Голяма хотелска сграда, съчетаваща китайски и западен стил, предлага много места за настаняване на туристи и бизнес пътници.",
+  "Assets.NAME[DragonGatePack]": "Пакет на създателите: Dragon Gate",
+  "Assets.NAME[DragonGate]": "Пакет на създателите: Dragon Gate"
+}

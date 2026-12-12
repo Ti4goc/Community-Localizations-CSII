@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[SunGlasses.SunGlasses.Mod]": "Sun Glasses",
+  "Options.TAB[SunGlasses.SunGlasses.Mod.Main]": "Kryesore",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SunSettings]": "Dielli",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SkySettings]": "Qielli",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.ExposureSettings]": "Ekspozimi",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.MiscSettings]": "TË NDRYSHME",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SkyExposure]": "Ekspozimi i qiellit",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunSize]": "Madhësia e diskut të diellit",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunBloom]": "Forca e shkëlqimit të diellit",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.LensFlare]": "Reflektimi i lenteve",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunLightIntensity]": "Intensiteti i dritës së diellit",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.IndirectDiffuseSunLighting]": "Ndriçimi i tërterthortë",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.BrightenLevel]": "Ndriço zonën e errët",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Rivendos në paracaktim",
+  "Options.WARNING[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Jeni të sigurt që doni t'i vendosni të gjitha në paracaktim?",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[None]": "Asnjë",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level1]": "E dobët",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level2]": "E mesme",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level3]": "E fortë"
+}

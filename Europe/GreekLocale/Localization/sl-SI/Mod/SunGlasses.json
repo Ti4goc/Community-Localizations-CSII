@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[SunGlasses.SunGlasses.Mod]": "Sun Glasses",
+  "Options.TAB[SunGlasses.SunGlasses.Mod.Main]": "Glavno",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SunSettings]": "Sonce",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SkySettings]": "Nebo",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.ExposureSettings]": "Osvetlitev",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.MiscSettings]": "RAZNO",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SkyExposure]": "Osvetlitev neba",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunSize]": "Velikost sončnega diska",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunBloom]": "Moč sončnega žarenja",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.LensFlare]": "Odsev leče",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunLightIntensity]": "Jakost sončne svetlobe",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.IndirectDiffuseSunLighting]": "Posredna osvetlitev",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.BrightenLevel]": "Posvetli temna območja",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Ponastavi na privzeto",
+  "Options.WARNING[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Ali res želite vse nastaviti na privzeto?",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[None]": "Brez",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level1]": "Šibko",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level2]": "Srednja",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level3]": "Močno"
+}

@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Banesa me densitet të ulët",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Zonat e banimit me densitet të ulët janë shtëpi për një familje me oborre të mëdha.",
+  "SubServices.NAME[Medium Density Residential]": "Banesa me densitet mesatar",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Zonat e banimit me densitet mesatar janë shtëpi në rresht, shtëpi qytetare dhe ndërtesa të vogla banimi.",
+  "SubServices.NAME[High Density Residential]": "Banesa me densitet të lartë",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Zonat e banimit me densitet të lartë janë pallate të larta banimi dhe banesa me qira të ulët.",
+  "SubServices.NAME[Mixed Housing]": "Banim i përzier",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Zonat e banimit të përzier janë një përzierje ndërtesash banimi dhe tregtare, me dyqane e restorante në katin përdhes dhe apartamente sipër.",
+  "SubServices.NAME[Low Density Commercial]": "Zonë tregtare me densitet të ulët",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Zonat tregtare me densitet të ulët janë dyqane dhe restorante të vogla, zakonisht vetëm një ose dy kate të larta.",
+  "SubServices.NAME[High Density Commercial]": "Zonë tregtare me densitet të lartë",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Zonat tregtare me densitet të lartë janë ndërtesa të mëdha tregtare.",
+  "SubServices.NAME[Low Density Office]": "Zonë zyrash me densitet të ulët",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Zonat e zyrave me densitet të ulët janë ndërtesa të vogla zyrash, zakonisht vetëm një ose dy kate të larta.",
+  "SubServices.NAME[High Density Office]": "Zonë zyrash me densitet të lartë",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Zonat e zyrave me densitet të lartë janë ndërtesa të mëdha zyrash, nganjëherë rrokaqiej."
+}

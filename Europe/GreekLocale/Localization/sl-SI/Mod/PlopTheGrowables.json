@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Nepostavljene stavbe",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Nepostavljene stavbe zahtevajo cone",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Če je to izbrano, bodo nepostavljene (naravno nastale) rastoče stavbe še vedno zahtevale običajne cone.  Če se te cone odstranijo ali spremenijo, bodo vse prizadete nepostavljene stavbe obsojene na rušenje.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Naredi zgodovinske",
+  "Options.OPTION[MakePloppedHistorical]": "Ob postavitvi naredi stavbe zgodovinske",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Samodejno naredi zgodovinsko vsako rastočo stavbo, ki je ročno postavljena, medtem ko je ta nastavitev aktivna.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Uporabi za obstoječe stavbe",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Naredi vse obstoječe stavbe zgodovinske",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Takoj naredi vse obstoječe rastoče stavbe zgodovinske.  To NE vpliva na stavbe, postavljene ali nastale po pritisku tega gumba.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Naredi vse obstoječe stavbe nezgodovinske",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Takoj naredi vse obstoječe rastoče stavbe nezgodovinske.  To NE vpliva na stavbe, postavljene ali nastale po pritisku tega gumba.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Odstrani zapuščenost z vseh obstoječih stavb",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Takoj odstrani zapuščenost z vseh obstoječih rastočih stavb.  To NE vpliva na stavbe, postavljene ali nastale po pritisku tega gumba."
+}

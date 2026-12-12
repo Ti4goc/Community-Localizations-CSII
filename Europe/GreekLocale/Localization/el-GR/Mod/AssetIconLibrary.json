@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Βιβλιοθήκη Εικονιδίων Στοιχείων",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Κύριο",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Ρυθμίσεις",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Προσαρμοσμένα",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Η αλλαγή αυτών των ρυθμίσεων απαιτεί επανεκκίνηση του παιχνιδιού για να εφαρμοστούν οι αλλαγές σας.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Αντικατάσταση Υπαρχόντων Εικονιδίων",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Όταν είναι ενεργοποιημένο, η Βιβλιοθήκη Εικονιδίων Στοιχείων θα αντικαθιστά τα εικονίδια των βασικών στοιχείων, ακόμη κι αν τα στοιχεία έχουν ήδη εικονίδιο.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Στυλ Εικονιδίου",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Αλλάξτε ποιο στυλ θα χρησιμοποιείται για τα εικονίδια στοιχείων όπου εφαρμόζεται.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Χρησιμοποιήστε προσαρμοσμένα εικονίδια για τα στοιχεία τοποθετώντας τα αρχεία εικόνας με το όνομα του στοιχείου μέσα στον φάκελο προσαρμοσμένων εικονιδίων.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Άνοιγμα Φακέλου Προσαρμοσμένων Εικονιδίων",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Προσθέστε προσωπικά προσαρμοσμένα εικονίδια για χρήση αντί των βασικών ή των εικονιδίων της 'Βιβλιοθήκης Εικονιδίων Στοιχείων'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Έγχρωμα & Χωρίς Αντικείμενα",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Λευκά & Χωρίς Αντικείμενα",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Έγχρωμα Με Αντικείμενα"
+}

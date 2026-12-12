@@ -1,6 +1,6 @@
 {
-  "Name": "Greek Localization",
-  "IncludedLanguage": "Greek (Greece)",
+  "Name": "Balkans Languages",
+  "IncludedLanguage": "Greek (el-GR), Bulgarian (bg-BG), Albanian (sq-AL), Bosnian (bs-BA), Macedonian (mk-MK), Montenegrin (cnr-ME), Serbian (sr-Cyrl-RS), Slovenian (sl-SI)",
   "Author": "Ti4goc",
-  "Description": "Greek translation for Cities: Skylines II."
+  "Description": "Community translations for the Balkan languages in Cities: Skylines II."
 }

@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Згради што не се рачно поставени",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Згради што не се рачно поставени бараат зонирање",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Ако е избрано, згради што растат кои не се рачно поставени (природно појавени) и понатаму ќе бараат нормално зонирање.  Ако ова зонирање се отстрани или промени, засегнатите згради што не се рачно поставени ќе бидат осудени на рушење.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Направи историски",
+  "Options.OPTION[MakePloppedHistorical]": "Направи ги зградите историски при рачно поставување",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Автоматски прави историска секоја зграда што расте која е рачно поставена додека е активна оваа поставка.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Примени на постојните згради",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Направи ги сите постојни згради историски",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Веднаш ги прави историски сите постојни згради што растат.  Ова НЕ влијае на згради поставени или појавени откако ќе се притисне ова копче.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Направи ги сите постојни згради неисториски",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Веднаш ги прави неисториски сите постојни згради што растат.  Ова НЕ влијае на згради поставени или појавени откако ќе се притисне ова копче.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Отстрани ја напуштеноста од сите постојни згради",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Веднаш ја отстранува напуштеноста од сите постојни згради што растат.  Ова НЕ влијае на згради поставени или појавени откако ќе се притисне ова копче."
+}

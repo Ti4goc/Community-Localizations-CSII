@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Стамбена зона ниске густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Стамбене зоне ниске густине су породичне куће са великим двориштима.",
+  "SubServices.NAME[Medium Density Residential]": "Стамбена зона средње густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Стамбене зоне средње густине су куће у низу, градске куће и мале стамбене зграде.",
+  "SubServices.NAME[High Density Residential]": "Стамбена зона високе густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Стамбене зоне високе густине су високе стамбене зграде и станови са ниском закупнином.",
+  "SubServices.NAME[Mixed Housing]": "Мешовито становање",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Зоне мешовитог становања су спој стамбених и комерцијалних зграда, са продавницама и ресторанима у приземљу и становима изнад.",
+  "SubServices.NAME[Low Density Commercial]": "Комерцијална зона ниске густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Комерцијалне зоне ниске густине су мале продавнице и ресторани, обично високи само један или два спрата.",
+  "SubServices.NAME[High Density Commercial]": "Комерцијална зона високе густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Комерцијалне зоне високе густине су велике трговинске зграде.",
+  "SubServices.NAME[Low Density Office]": "Канцеларијска зона ниске густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Канцеларијске зоне ниске густине су мале пословне зграде, обично високе само један или два спрата.",
+  "SubServices.NAME[High Density Office]": "Канцеларијска зона високе густине",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Канцеларијске зоне високе густине су велике пословне зграде, понекад и небодери."
+}
