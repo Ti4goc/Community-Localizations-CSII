@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[AssetVariationChanger.AssetVariationChanger.Mod]": "Εναλλαγέας Παραλλαγών Στοιχείων",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Settings]": "Ρυθμίσεις",
+  "Options.GROUP[AssetVariationChanger.AssetVariationChanger.Mod.Compatibility]": "Συμβατότητα",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Προηγούμενη Παραλλαγή",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.PreviousVariationBinding]": "Αυτό το πλήκτρο θα συνδεθεί για την επιλογή της προηγούμενης παραλλαγής στοιχείου",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Επόμενη Παραλλαγή",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.NextVariationBinding]": "Αυτό το πλήκτρο θα συνδεθεί για την επιλογή της επόμενης παραλλαγής στοιχείου",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Εναλλαγή Επιλογέα Παραλλαγών",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ToggleVariationChooser]": "Χρησιμοποιήστε αυτό το πλήκτρο συντόμευσης για να εναλλάξετε το mod χωρίς να χρειάζεται να ανοίξετε το μενού",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Ενεργοποίηση Επιλογέα Παραλλαγών",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.EnableVariationChooser]": "Εάν ενεργοποιηθεί, το mod λειτουργεί κανονικά. Εάν απενεργοποιηθεί, το mod δεν κάνει τίποτα. Αυτό είναι χρήσιμο εάν θέλετε τη βασική τυχαία συμπεριφορά",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "Επαναφορά πλήκτρων συντόμευσης",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.ResetBindings]": "",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/PreviousVariationBinding/binding]": "Προηγούμενη Παραλλαγή Στοιχείου",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/NextVariationBinding/binding]": "Επόμενη Παραλλαγή Στοιχείου",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod/ToggleVariationChooserBinding/binding]": "Εναλλαγή Επιλογέα Παραλλαγών",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Συμβατότητα Εργαλείου Γραμμής",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.LineToolCompatibility]": "Απενεργοποιεί τη λειτουργία του Asset Variation Changer ενώ χρησιμοποιείται το εργαλείο γραμμής (συνιστάται)",
+  "Options.OPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Συμβατότητα Tree Controller",
+  "Options.OPTION_DESCRIPTION[AssetVariationChanger.AssetVariationChanger.Mod.Setting.TreeControllerCompatibility]": "Απενεργοποιεί τη λειτουργία του Asset Variation Changer για τα περισσότερα φυτά όταν χρησιμοποιείται το Tree Controller (συνιστάται)"
+}

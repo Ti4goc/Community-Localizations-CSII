@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Stambeno niske gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Stambene zone niske gustoće su porodične kuće s velikim dvorištima.",
+  "SubServices.NAME[Medium Density Residential]": "Stambeno srednje gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Stambene zone srednje gustoće su kuće u nizu, gradske kuće i manje stambene zgrade.",
+  "SubServices.NAME[High Density Residential]": "Stambeno visoke gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Stambene zone visoke gustoće su visoke stambene zgrade i stanovi s niskom kirijom.",
+  "SubServices.NAME[Mixed Housing]": "Mješovito stanovanje",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Zone mješovitog stanovanja spoj su stambenih i poslovnih zgrada, s prodavnicama i restoranima u prizemlju i stanovima iznad.",
+  "SubServices.NAME[Low Density Commercial]": "Trgovačko niske gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Trgovačke zone niske gustoće su male prodavnice i restorani, obično visoki samo jedan ili dva sprata.",
+  "SubServices.NAME[High Density Commercial]": "Trgovačko visoke gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Trgovačke zone visoke gustoće su velike trgovačke zgrade.",
+  "SubServices.NAME[Low Density Office]": "Uredi niske gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Uredske zone niske gustoće su male poslovne zgrade, obično visoke samo jedan ili dva sprata.",
+  "SubServices.NAME[High Density Office]": "Uredi visoke gustoće",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Uredske zone visoke gustoće su velike poslovne zgrade, ponekad i neboderi."
+}

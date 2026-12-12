@@ -1,0 +1,18 @@
+{
+  "SubServices.NAME[Low Density Residential]": "Жилищни с ниска плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Residential]": "Жилищните зони с ниска плътност са еднофамилни къщи с големи дворове.",
+  "SubServices.NAME[Medium Density Residential]": "Жилищни със средна плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[Medium Density Residential]": "Жилищните зони със средна плътност са редови къщи, градски къщи и малки жилищни сгради.",
+  "SubServices.NAME[High Density Residential]": "Жилищни с висока плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Residential]": "Жилищните зони с висока плътност са високи жилищни сгради и апартаменти с нисък наем.",
+  "SubServices.NAME[Mixed Housing]": "Смесено жилищно строителство",
+  "Assets.SUB_SERVICE_DESCRIPTION[Mixed Housing]": "Зоните със смесено жилищно строителство съчетават жилищни и търговски сгради с магазини и ресторанти на партера и апартаменти над тях.",
+  "SubServices.NAME[Low Density Commercial]": "Търговски с ниска плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Commercial]": "Търговските зони с ниска плътност са малки магазини и ресторанти, обикновено само на един или два етажа.",
+  "SubServices.NAME[High Density Commercial]": "Търговски с висока плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Commercial]": "Търговските зони с висока плътност са големи търговски сгради.",
+  "SubServices.NAME[Low Density Office]": "Офиси с ниска плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[Low Density Office]": "Офис зоните с ниска плътност са малки офис сгради, обикновено само на един или два етажа.",
+  "SubServices.NAME[High Density Office]": "Офиси с висока плътност",
+  "Assets.SUB_SERVICE_DESCRIPTION[High Density Office]": "Офис зоните с висока плътност са големи офис сгради, понякога небостъргачи."
+}

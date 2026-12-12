@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 pllaka",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Pa pllaka shtesë",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Ruan sjelljen e lojës bazë dhe nuk ofron asnjë shkyçje shtesë pllakash.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Shkyç të gjitha pllakat",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Shkyç automatikisht dhe menjëherë të gjitha pllakat e hartës kur nisni një qytet të ri (ose ngarkoni një ekzistues).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Ofro pllaka shtesë në fillim",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Shton pllakat shtesë si shkyçje pllakash të disponueshme menjëherë kur nisni për herë të parë një qytet të ri (të gjitha etapat do të shtojnë sasinë e tyre të zakonshme të shkyçjeve të pllakave sipas kësaj).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Ofro pllaka shtesë në etapën e fundit",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Shton shkyçjet shtesë të pllakave në etapën e fundit.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Ndaj pllaka shtesë etapave",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Ndan shkyçjet shtesë të pllakave nëpër të gjitha etapat e rregullta të lojës, në proporcion me sasinë normale për secilën etapë.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Zgjidh pllakat fillestare",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Nëse zgjidhet kjo, asnjë pllakë fillestare nuk do të shkyçet automatikisht kur nisni një lojë të re. Në vend të kësaj mund të zgjidhni pllakat tuaja fillestare (nëntë pllakat e para do të jenë falas për t'u blerë).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Shumëzuesi i mirëmbajtjes së pllakave",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Kostoja e paracaktuar e mirëmbajtjes së pllakave të lojës do të shumëzohet me këtë përqindje.  Vendoseni në zero për të çaktivizuar plotësisht mirëmbajtjen e pllakave.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Rivendos në parazgjedhje",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Rivendos të gjitha cilësimet e modulit 529 Tiles në parazgjedhje.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Të rivendosen të gjitha cilësimet e 529 Tiles në parazgjedhje?  Kjo nuk mund të zhbëhet.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Rikyç të gjitha pllakat",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Rikyç të gjitha pllakat e shkyçura; mund të blini menjëherë sërish pllaka deri në kufirin që keni fituar."
+}

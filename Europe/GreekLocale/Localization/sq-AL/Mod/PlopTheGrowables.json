@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Ndërtesa jo të vendosura manualisht",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Ndërtesat jo të vendosura manualisht kërkojnë zonim",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Nëse kjo zgjidhet, ndërtesat e rritshme jo të vendosura manualisht (të shfaqura natyrshëm) do të kërkojnë ende zonim normal.  Nëse ky zonim hiqet ose ndryshohet, çdo ndërtesë e prekur jo e vendosur manualisht do të dënohet me rrëzim.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Bëji historike",
+  "Options.OPTION[MakePloppedHistorical]": "Bëji ndërtesat historike kur vendosen manualisht",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Bën automatikisht historike çdo ndërtesë të rritshme që vendoset manualisht ndërsa ky cilësim është aktiv.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Apliko te ndërtesat ekzistuese",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Bëji historike të gjitha ndërtesat ekzistuese",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Bën menjëherë historike të gjitha ndërtesat ekzistuese të rritshme.  Kjo NUK ndikon asnjë ndërtesë të vendosur ose të shfaqur pasi të shtypet ky buton.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Bëji jo historike të gjitha ndërtesat ekzistuese",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Bën menjëherë jo historike të gjitha ndërtesat ekzistuese të rritshme.  Kjo NUK ndikon asnjë ndërtesë të vendosur ose të shfaqur pasi të shtypet ky buton.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Hiq braktisjen nga të gjitha ndërtesat ekzistuese",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Heq menjëherë braktisjen nga të gjitha ndërtesat ekzistuese të rritshme.  Kjo NUK ndikon asnjë ndërtesë të vendosur ose të shfaqur pasi të shtypet ky buton."
+}

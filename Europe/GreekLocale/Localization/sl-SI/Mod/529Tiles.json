@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Brez dodatnih plošč",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Ohrani osnovno delovanje igre in ne zagotovi dodatnih odklepov plošč.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Odkleni vse plošče",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Samodejno in takoj odklene vse plošče na zemljevidu, ko začnete novo mesto (ali naložite obstoječe).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Dodatne plošče na začetku",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Doda dodatne plošče kot takoj razpoložljive odklepe plošč, ko prvič začnete novo mesto (vsi mejniki poleg tega dodajo svoje običajno število odklepov plošč).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Dodatne plošče ob zadnjem mejniku",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Doda dodatne odklepe plošč zadnjemu mejniku.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Razdeli dodatne plošče med mejnike",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Razdeli dodatne odklepe plošč med vse običajne mejnike igre, sorazmerno z običajnim številom za vsak mejnik.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Izberi začetne plošče",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Če je to izbrano, se ob začetku nove igre samodejno ne odklene nobena začetna plošča. Namesto tega lahko sami izberete začetne plošče (prvih devet plošč bo brezplačnih za nakup).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Množitelj vzdrževanja plošč",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Privzeti stroški vzdrževanja plošč v igri bodo pomnoženi s tem odstotkom.  Nastavite na nič, da vzdrževanje plošč povsem onemogočite.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Ponastavi na privzeto",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Ponastavi vse nastavitve modifikacije 529 Tiles na privzete.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Ponastavim vse nastavitve 529 Tiles na privzete?  Tega ni mogoče razveljaviti.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Znova zakleni vse plošče",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Znova zaklene vse odklenjene plošče; plošče lahko takoj znova kupite do omejitve, ki ste jo dosegli."
+}

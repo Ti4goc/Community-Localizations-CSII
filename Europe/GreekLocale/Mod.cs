@@ -32,10 +32,36 @@ namespace GreekLocale
         private const string CrowdinUrl =
             "https://crowdin.com/project/community-localizations-csii";
 
-        private static string _crowdinThumbnailUri =
-            "assetdb://user/Mods/GreekLocale/el.jpg";
+        private static string _crowdinThumbnailUri;
+        private static readonly (string Id, string Name, string Image, SystemLanguage Tag, string Title, string Text)[] BalkanLocales =
+        {
+            ("bg-BG", "Български", "bg.jpg", SystemLanguage.Bulgarian, "Искате ли да помогнете за подобряването на превода?", "Кликнете тук, за да помогнете за подобряването на превода в Crowdin."),
+            ("sl-SI", "Slovenščina", "si.jpg", (SystemLanguage)1013, "Želite pomagati izboljšati prevod?", "Kliknite tukaj in pomagajte izboljšati prevod na Crowdinu."),
+            ("sq-AL", "Shqip", "al.jpg", (SystemLanguage)1001, "Dëshironi të ndihmoni në përmirësimin e përkthimit?", "Klikoni këtu për të ndihmuar në përmirësimin e përkthimit në Crowdin."),
+            ("bs-BA", "Bosanski", "ba.jpg", (SystemLanguage)1002, "Želite li pomoći u poboljšanju prijevoda?", "Kliknite ovdje da pomognete poboljšati prijevod na Crowdinu."),
+            ("mk-MK", "Македонски", "mk.jpg", (SystemLanguage)1003, "Сакате да помогнете во подобрувањето на преводот?", "Кликнете тука за да помогнете во подобрувањето на преводот на Crowdin."),
+            ("cnr-ME", "Crnogorski", "me.jpg", (SystemLanguage)1004, "Želite li da pomognete u poboljšanju prevoda?", "Kliknite ovdje da pomognete da se poboljša prevod na Crowdinu."),
+            ("sr-Cyrl-RS", "Српски", "rs.jpg", (SystemLanguage)1005, "Желите ли да помогнете у побољшању превода?", "Кликните овде да помогнете да се побољша превод на Crowdin-у."),
+        };
+        private static readonly Dictionary<string, string> CrowdinThumbnails = new Dictionary<string, string>();
+        private static string _activeCrowdinLocale;
 
-        private static bool _crowdinNotificationShown;
+        // Whether the card is currently on screen (true) or not (false).
+        // Tracked separately from "is this mod's locale the active one
+        // right now" so the card can be popped exactly once when the
+        // player switches away, instead of being left on screen forever -
+        // a plain "shown once" flag that's never cleared can't tell
+        // "already showing, nothing to do" apart from "used to show,
+        // should be removed now".
+        private static bool _crowdinCardOnScreen;
+
+        // Bounds retries after a *failed* attempt (NotificationSystem
+        // throwing, e.g. because it isn't fully ready yet the very first
+        // frame GameMode flips to MainMenu). Without this, one transient
+        // failure used to give up forever.
+        private const int MaxCrowdinNotificationAttempts = 30;
+
+        private static int _crowdinNotificationAttempts;
 
         public void OnLoad(UpdateSystem updateSystem)
         {
@@ -46,6 +72,23 @@ namespace GreekLocale
             localizationManager.AddSource(
                 "el-GR",
                 BootstrapLocaleSource.Instance);
+            localizationManager.AddSource(
+                "bg-BG",
+                new VanillaLocaleSource(
+                    new Dictionary<string, string>
+                    {
+                        { "Loading.LOADING_TITLE", "Зареждане..." }
+                    },
+                    new Dictionary<string, int>()));
+            try
+            {
+                localizationManager.AddLocale(
+                    "bg-BG", SystemLanguage.Bulgarian, "Български");
+            }
+            catch (Exception e)
+            {
+                log.Warn($"Could not register bg-BG: {e.Message}");
+            }
             localizationManager.LoadAvailableLocales();
 
             log.Info("=== Greek Locale Mod Loading ===");
@@ -64,8 +107,9 @@ namespace GreekLocale
                         localizationManager,
                         modDirectory);
 
-                    _crowdinThumbnailUri =
-                        $"assetdb://user/Mods/{Path.GetFileName(modDirectory)}/el.jpg";
+                    _crowdinThumbnailUri = LoadThumbnail(modDirectory, "el.jpg");
+                    CrowdinThumbnails["el-GR"] = _crowdinThumbnailUri;
+                    AddBalkanLocales(localizationManager, modDirectory);
                 }
             }
 
@@ -85,6 +129,7 @@ namespace GreekLocale
                     GameManager.instance.settings.userInterface,
                     new object[] { "Interface", false });
 
+            CrowdinNotificationSetting.Register(this);
             Colossal.Core.MainThreadDispatcher.RegisterUpdater(
                 TryShowCrowdinNotification);
 
@@ -93,11 +138,6 @@ namespace GreekLocale
 
         private bool TryShowCrowdinNotification()
         {
-            if (_crowdinNotificationShown)
-            {
-                return true;
-            }
-
             try
             {
                 if (GameManager.instance == null
@@ -109,28 +149,130 @@ namespace GreekLocale
                     return false;
                 }
 
+                // Only pitch Crowdin to players who are actually using this
+                // translation - showing it to everyone regardless of their
+                // active language made it noise for players who have this
+                // mod installed but use a different language. Keep polling
+                // every frame (cheap: one string comparison, or a Pop() when
+                // the state actually flips) instead of giving up, since the
+                // player can switch to/away from el-GR at any point
+                // while sitting at the main menu, and the card needs to be
+                // pulled the moment they switch away - not just added once.
+                var activeLocale = GameManager.instance.localizationManager.activeLocaleId;
+                var isActive = CrowdinThumbnails.ContainsKey(activeLocale);
+
+                if (isActive == _crowdinCardOnScreen && activeLocale == _activeCrowdinLocale)
+                {
+                    return false;
+                }
+
+                if (!isActive)
+                {
+                    NotificationSystem.Pop(CrowdinNotificationId);
+                    _crowdinCardOnScreen = false;
+                    _activeCrowdinLocale = null;
+                    return false;
+                }
+
                 NotificationSystem.Pop(CrowdinNotificationId);
 
-                NotificationSystem.Push(
+                if (!CrowdinNotificationSetting.Disabled) NotificationSystem.Push(
                     identifier: CrowdinNotificationId,
-                    title: "Προβλήματα μετάφρασης, ασυνέπειες, σφάλματα ή απλά θέλετε να βοηθήσετε;",
-                    text: "Πατήστε εδώ για να βοηθήσετε στη βελτίωση της μετάφρασης στο Crowdin.",
-                    thumbnail: _crowdinThumbnailUri,
+                    title: CardText(activeLocale, true),
+                    text: CardText(activeLocale, false),
+                    thumbnail: CrowdinThumbnails[activeLocale],
                     onClicked: () => Application.OpenURL(CrowdinUrl)
                 );
 
-                _crowdinNotificationShown = true;
+                _crowdinCardOnScreen = true;
+                _activeCrowdinLocale = activeLocale;
 
                 log.Info(
                     $"Crowdin notification displayed. Thumbnail: " +
                     $"{_crowdinThumbnailUri}");
 
-                return true;
+                return false;
             }
             catch (Exception e)
             {
-                log.Warn($"Could not display the Crowdin notification: {e.Message}");
-                return true;
+                _crowdinNotificationAttempts++;
+
+                if (_crowdinNotificationAttempts >= MaxCrowdinNotificationAttempts)
+                {
+                    log.Warn(
+                        $"Giving up on the Crowdin notification after " +
+                        $"{_crowdinNotificationAttempts} failed attempts: {e.Message}");
+                    return true;
+                }
+
+                log.Warn(
+                    $"Could not display the Crowdin notification " +
+                    $"(attempt {_crowdinNotificationAttempts}, will retry): {e.Message}");
+                return false;
+            }
+        }
+
+        private static string LoadThumbnail(string modDirectory, string fileName)
+        {
+            try { var imagePath = Path.Combine(modDirectory, fileName); if (!File.Exists(imagePath)) { log.Warn($"Notification thumbnail not found: {imagePath}"); return null; } return "data:image/jpeg;base64," + Convert.ToBase64String(File.ReadAllBytes(imagePath)); }
+            catch (Exception e) { log.Warn($"Could not load notification thumbnail: {e.Message}"); return null; }
+        }
+
+        private static string CardText(string id, bool title)
+        {
+            if (id == "el-GR") return title ? "Θέλετε να βοηθήσετε στη βελτίωση της μετάφρασης;" : "Πατήστε εδώ για να βοηθήσετε στη βελτίωση της μετάφρασης στο Crowdin.";
+            foreach (var locale in BalkanLocales)
+                if (locale.Id == id) return title ? locale.Title : locale.Text;
+            return title ? "Help improve this translation" : "Contribute or review translations on Crowdin.";
+        }
+
+        private static void AddBalkanLocales(LocalizationManager manager, string root)
+        {
+            foreach (var locale in BalkanLocales)
+            {
+                var folder = Path.Combine(root, "Localization", locale.Id);
+                if (!Directory.Exists(folder)) continue;
+                var entries = new Dictionary<string, string>();
+                var vanilla = Path.Combine(folder, "Vanilla", locale.Id + ".json");
+                var files = new List<string>();
+                if (File.Exists(vanilla)) files.Add(vanilla);
+                var otherFiles = Directory.GetFiles(folder, "*.json", SearchOption.AllDirectories);
+                Array.Sort(otherFiles, StringComparer.OrdinalIgnoreCase);
+                foreach (var file in otherFiles)
+                    if (!string.Equals(file, vanilla, StringComparison.OrdinalIgnoreCase)) files.Add(file);
+                foreach (var file in files)
+                {
+                    if (file.EndsWith(".template.json", StringComparison.OrdinalIgnoreCase) ||
+                        file.EndsWith(".backup.json", StringComparison.OrdinalIgnoreCase)) continue;
+                    try
+                    {
+                        var parsed = JsonConvert.DeserializeObject<Dictionary<string, string>>(File.ReadAllText(file));
+                        if (parsed == null) continue;
+                        foreach (var item in parsed)
+                            if (!string.IsNullOrWhiteSpace(item.Value)) entries[item.Key] = item.Value;
+                    }
+                    catch (Exception e) { log.Warn($"Could not load {file}: {e.Message}"); }
+                }
+                if (entries.Count == 0) continue;
+                var indexCounts = new Dictionary<string, int>();
+                foreach (var key in entries.Keys)
+                {
+                    var colon = key.LastIndexOf(':');
+                    if (colon > 0 && int.TryParse(key.Substring(colon + 1), out var index))
+                    {
+                        var category = key.Substring(0, colon);
+                        if (!indexCounts.ContainsKey(category) || indexCounts[category] <= index)
+                            indexCounts[category] = index + 1;
+                    }
+                }
+                manager.AddSource(locale.Id, new VanillaLocaleSource(entries, indexCounts));
+                if (locale.Id != "bg-BG")
+                {
+                    try { manager.AddLocale(locale.Id, locale.Tag, locale.Name); }
+                    catch (Exception e) { log.Warn($"Could not register {locale.Id}: {e.Message}"); }
+                }
+                CrowdinThumbnails[locale.Id] = LoadThumbnail(root, locale.Image);
+                log.Info($"Loaded {entries.Count} entries for {locale.Id}");
             }
         }
 
@@ -227,10 +369,8 @@ namespace GreekLocale
                 {
                     var packName = Path.GetFileName(packDir);
 
-                    // Vanilla is loaded separately above. Mod/ holds
-                    // per-third-party-mod translations (a different
-                    // feature) and is intentionally not loaded here.
-                    if (packName == "Vanilla" || packName == "Mod")
+                    // Vanilla is loaded separately above.
+                    if (packName == "Vanilla")
                     {
                         continue;
                     }
@@ -257,9 +397,6 @@ namespace GreekLocale
                                 "el-GR",
                                 new VanillaLocaleSource(entries, new Dictionary<string, int>()));
 
-                            log.Info(
-                                $"Added {entries.Count} entries from " +
-                                $"{packName}/{Path.GetFileName(jsonFile)}");
                         }
                         catch (Exception e)
                         {
@@ -399,7 +536,9 @@ namespace GreekLocale
         public void OnDispose()
         {
             NotificationSystem.Pop(CrowdinNotificationId);
-            _crowdinNotificationShown = false;
+            _crowdinCardOnScreen = false;
+            _activeCrowdinLocale = null;
+            CrowdinThumbnails.Clear();
         }
 
         private class VanillaLocaleSource : IDictionarySource

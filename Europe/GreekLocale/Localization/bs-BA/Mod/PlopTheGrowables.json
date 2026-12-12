@@ -1,0 +1,16 @@
+{
+  "Options.SECTION[PlopTheGrowables.PlopTheGrowables.Mod]": "Plop the Growables",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.SpawnedBuildings]": "Zgrade koje nisu ručno postavljene",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Zgrade koje nisu ručno postavljene zahtijevaju zoniranje",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.SpawnedZoneDespawn]": "Ako je ovo odabrano, rastuće zgrade koje nisu ručno postavljene (prirodno nastale) i dalje će zahtijevati uobičajeno zoniranje.  Ako se to zoniranje ukloni ili promijeni, sve pogođene zgrade koje nisu ručno postavljene bit će osuđene na rušenje.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.Historical]": "Učini historijskim",
+  "Options.OPTION[MakePloppedHistorical]": "Učini zgrade historijskim pri ručnom postavljanju",
+  "Options.OPTION_DESCRIPTION[MakePloppedHistorical]": "Automatski čini historijskom svaku rastuću zgradu koja je ručno postavljena dok je ova postavka aktivna.",
+  "Options.GROUP[PlopTheGrowables.PlopTheGrowables.Mod.ApplyToExisting]": "Primijeni na postojeće zgrade",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Učini sve postojeće zgrade historijskim",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.AllBuildingsHistorical]": "Odmah čini sve postojeće rastuće zgrade historijskim.  Ovo NE utiče na zgrade postavljene ili nastale nakon pritiska ovog dugmeta.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Učini sve postojeće zgrade nehistorijskim",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllHistorical]": "Odmah čini sve postojeće rastuće zgrade nehistorijskim.  Ovo NE utiče na zgrade postavljene ili nastale nakon pritiska ovog dugmeta.",
+  "Options.OPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Ukloni napuštenost sa svih postojećih zgrada",
+  "Options.OPTION_DESCRIPTION[PlopTheGrowables.PlopTheGrowables.Mod.ModSettings.RemoveAllAbandonment]": "Odmah uklanja napuštenost sa svih postojećih rastućih zgrada.  Ovo NE utiče na zgrade postavljene ili nastale nakon pritiska ovog dugmeta."
+}

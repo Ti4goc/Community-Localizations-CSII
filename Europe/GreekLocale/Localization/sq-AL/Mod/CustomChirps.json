@@ -1,0 +1,8 @@
+{
+  "Options.SECTION[CustomChirps.CustomChirps.Mod]": "Custom Chirps",
+  "Options.TAB[CustomChirps.CustomChirps.Mod.SettingsSection]": "Cilësimet",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Çaktivizo Chirps vanilla",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.disable_vanilla_chirps]": "Çaktivizon dritaret hapëse të chirp-eve vanilla. Chirps nga modulet e tjera do të shfaqen ende",
+  "Options.OPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Fshih Chirps vanilla në panelin e Chirper",
+  "Options.OPTION_DESCRIPTION[CustomChirps.CustomChirps.Mod.Setting.hide_vanilla_chirps_in_chirper_panel]": "Shfaq vetëm chirps të personalizuara kur hapet paneli i Chirper"
+}

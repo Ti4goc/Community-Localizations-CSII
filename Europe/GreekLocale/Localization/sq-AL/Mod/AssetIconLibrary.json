@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Kryesore",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Cilësimet",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Të personalizuara",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Ndryshimi i këtyre cilësimeve kërkon rinisjen e lojës për të aplikuar ndryshimet tuaja.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Mbishkruaj ikonat ekzistuese",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Kur është aktivizuar, Asset Icon Library do të mbishkruajë ikonat e aseteve vanilla, edhe nëse asetet kanë tashmë një ikonë.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Stili i ikonës",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Ndryshoni stilin që do të përdoret për ikonat e aseteve kur është e zbatueshme.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Përdorni ikona të personalizuara për asetet duke vendosur skedarët e imazheve me emrin e aseteve brenda dosjes së ikonave të personalizuara.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Hap dosjen e ikonave të personalizuara",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Shtoni ikona personale të personalizuara për t'u përdorur mbi ikonat vanilla ose të 'Asset Icon Library'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Me ngjyra dhe pa objekte dekorative",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Të bardha dhe pa objekte dekorative",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Me ngjyra me objekte dekorative"
+}

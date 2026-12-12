@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Основни",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Настройки",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Персонализирани",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  Промяната на тези настройки изисква рестартиране на играта, за да се приложат.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Презаписвай съществуващите икони",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Когато е включено, Asset Icon Library ще презаписва иконите на стандартните ресурси, дори ако вече имат икона.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Стил на иконите",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Променя стила на иконите на ресурсите, където е приложимо.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Използвайте персонализирани икони за ресурсите, като поставите файловете с изображения с името на ресурса в папката за персонализирани икони.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Отвори папката с персонализирани икони",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Добавете свои персонализирани икони, които да се използват вместо стандартните или тези на „Asset Icon Library“.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Цветни и без декори",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Бели и без декори",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Цветни с декори"
+}

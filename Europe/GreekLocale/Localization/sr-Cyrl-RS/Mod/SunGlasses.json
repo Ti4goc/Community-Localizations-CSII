@@ -1,0 +1,21 @@
+{
+  "Options.SECTION[SunGlasses.SunGlasses.Mod]": "Sun Glasses",
+  "Options.TAB[SunGlasses.SunGlasses.Mod.Main]": "Главни",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SunSettings]": "Сунце",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.SkySettings]": "Небо",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.ExposureSettings]": "Експозиција",
+  "Options.GROUP[SunGlasses.SunGlasses.Mod.MiscSettings]": "РАЗНО",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SkyExposure]": "Експозиција неба",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunSize]": "Величина сунчевог диска",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunBloom]": "Јачина сјаја сунца",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.LensFlare]": "Одсјај сочива",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.SunLightIntensity]": "Интензитет сунчеве светлости",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.IndirectDiffuseSunLighting]": "Индиректно осветљење",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.BrightenLevel]": "Осветли тамне делове",
+  "Options.OPTION[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Врати на подразумевано",
+  "Options.WARNING[SunGlasses.SunGlasses.Mod.Setting.ResetModSettings]": "Да ли сте сигурни да желите да све вратите на подразумевано?",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[None]": "Ништа",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level1]": "Слабо",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level2]": "Средња",
+  "Options.SunGlasses.SunGlasses.Mod.BRIGHTENDARKNESSLEVEL[Level3]": "Јако"
+}

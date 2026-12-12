@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Biblioteka ikona sredstava",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Glavni",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Postavke",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Prilagođeno",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️ Promjena ovih postavki zahtijeva ponovo pokretanje igre za primjenu promjena.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Prebriši postojeće ikone",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Dok je omogućeno, Asset Icon Library će prebrisati ikone vanilla asseta, čak i ako asseti već imaju ikonu.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Stil ikona",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Promijenite koji stil koristiti za ikone sadržaja gdje je to primjenjivo.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Koristite prilagođene ikone za sadržaj postavljanjem slikovnih datoteka s nazivom sadržaja u folder prilagođenih ikona.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Otvorite folder prilagođenih ikona",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Dodajte vlastite prilagođene ikone koje će se koristiti umjesto vanilla ikona ili ikona iz 'Asset Icon Library'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "U boji i bez rekvizita",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Bijelo i bez rekvizita",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "U boji s rekvizitima"
+}

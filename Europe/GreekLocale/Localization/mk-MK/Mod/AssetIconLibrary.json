@@ -1,0 +1,17 @@
+{
+  "Options.SECTION[AssetIconLibrary.AssetIconLibrary.Mod]": "Asset Icon Library",
+  "Options.TAB[AssetIconLibrary.AssetIconLibrary.Mod.Main]": "Главно",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Settings]": "Поставки",
+  "Options.GROUP[AssetIconLibrary.AssetIconLibrary.Mod.Custom]": "Прилагодено",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.RestartRequired]": "⚠️  За промената на овие поставки да се примени, потребно е да ја рестартирате играта.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Пребриши ги постоечките икони",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OverwriteIcons]": "Кога е овозможено, Asset Icon Library ќе ги пребрише иконите на оригиналните средства, дури и ако средствата веќе имаат икона.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Стил на иконите",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.IconsStyle]": "Променете кој стил да се користи за иконите на средствата каде што е применливо.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.CustomIcons]": "Користете прилагодени икони за средствата со поставување на сликите со името на средството во папката за прилагодени икони.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Отвори ја папката за прилагодени икони",
+  "Options.OPTION_DESCRIPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.OpenCustomFolders]": "Додајте лични прилагодени икони што ќе се користат наместо оригиналните икони или иконите на 'Asset Icon Library'.",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.ColoredPropless]": "Во боја и без реквизити",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.White]": "Бели и без реквизити",
+  "Options.OPTION[AssetIconLibrary.AssetIconLibrary.Mod.Setting.Colored]": "Во боја со реквизити"
+}

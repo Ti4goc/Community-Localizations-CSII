@@ -1,0 +1,22 @@
+{
+  "Options.SECTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod]": "529 Tiles",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Χωρίς επιπλέον τετράγωνα",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockNone]": "Διατηρήστε τη συμπεριφορά του βασικού παιχνιδιού και μην παρέχετε επιπλέον ξεκλειδώματα τετραγώνων.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Ξεκλείδωμα όλων των τετραγώνων",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UnlockAll]": "Ξεκλειδώνει αυτόματα και άμεσα όλα τα τετράγωνα του χάρτη όταν ξεκινάτε μια νέα πόλη (ή φορτώνετε μια υπάρχουσα).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Παροχή επιπλέον τετραγώνων στην αρχή",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtStart]": "Προσθέτει τα επιπλέον τετράγωνα ως άμεσα διαθέσιμα ξεκλειδώματα όταν ξεκινάτε για πρώτη φορά μια νέα πόλη (όλα τα ορόσημα θα προσθέτουν το συνηθισμένο τους ποσό ξεκλειδωμάτων επιπλέον αυτού).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Παροχή επιπλέον τετραγώνων στο τελικό ορόσημο",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ExtraTilesAtEnd]": "Προσθέτει τα επιπλέον ξεκλειδώματα τετραγώνων στο τελικό ορόσημο.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Κατανομή επιπλέον τετραγώνων στα ορόσημα",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.AssignToMilestones]": "Κατανέμει τα επιπλέον ξεκλειδώματα τετραγώνων σε όλα τα κανονικά ορόσημα του παιχνιδιού, αναλογικά με το κανονικό ποσό για κάθε ορόσημο.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Επιλογή αρχικών τετραγώνων εκκίνησης",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.NoStartingTiles]": "Εάν επιλεγεί αυτό, δεν θα ξεκλειδωθούν αυτόματα τετράγωνα εκκίνησης όταν ξεκινά ένα νέο παιχνίδι. Αντ' αυτού μπορείτε να επιλέξετε τα δικά σας τετράγωνα εκκίνησης (τα πρώτα εννέα τετράγωνα θα είναι δωρεάν για αγορά).",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Πολλαπλασιαστής κόστους συντήρησης τετραγώνου",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.UpkeepMultiplier]": "Το προεπιλεγμένο κόστος συντήρησης τετραγώνου του παιχνιδιού θα πολλαπλασιαστεί με αυτό το ποσοστό.  Ορίστε το στο μηδέν για να απενεργοποιήσετε πλήρως τη συντήρηση τετραγώνων.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Επαναφορά στις προεπιλογές",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Επαναφέρει όλες τις ρυθμίσεις του mod 529 Tiles στις προεπιλογές.",
+  "Options.WARNING[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.ResetModSettings]": "Επαναφορά όλων των ρυθμίσεων του 529 Tiles στις προεπιλογές;  Αυτό δεν μπορεί να αναιρεθεί.",
+  "Options.OPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Επανακλείδωμα όλων των τετραγώνων",
+  "Options.OPTION_DESCRIPTION[FiveTwentyNineTiles.FiveTwentyNineTiles.Mod.ModSettings.RelockAllTiles]": "Επανακλειδώνει όλα τα ξεκλειδωμένα τετράγωνα· μπορείτε να τα αγοράσετε ξανά αμέσως έως το όριο που έχετε κερδίσει."
+}
