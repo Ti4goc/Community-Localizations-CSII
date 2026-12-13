@@ -152,7 +152,7 @@
 
 		<ItemGroup>
 			<OutputModFiles Include="$(TargetDir)**\*" />
-			<CurrentLocalizationFiles Include="$(MSBuildProjectDirectory)\Localization\**\*.json" Exclude="$(MSBuildProjectDirectory)\Localization\**\*.backup.json" />
+			<CurrentLocalizationFiles Include="$(MSBuildProjectDirectory)\Localization\**\*.json" Exclude="$(MSBuildProjectDirectory)\Localization\**\*.backup.json;$(MSBuildProjectDirectory)\Localization\**\*.template.json" />
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\i18n.json" />
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\el-GR.loc" />
 			<CurrentRootFiles Include="$(MSBuildProjectDirectory)\el-GR.loc.cid" />

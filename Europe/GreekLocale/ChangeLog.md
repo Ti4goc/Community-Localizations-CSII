@@ -1,3 +1,3 @@
-Six new languages: Albanian, Bosnian, Macedonian, Montenegrin, Serbian (Cyrillic) and Slovenian. Each covers the base game, DLC, Region Packs and compatible mods.
-The new translations are AI-assisted and have not yet been reviewed by native speakers. Corrections are welcome on Crowdin.
-Updated for Cities: Skylines II 1.7 and the Park Adventures expansion. Added an option to disable the Crowdin notification in the mod settings.
+Fix: in version 0.4.0, Albanian, Bosnian, Bulgarian, Macedonian, Montenegrin, Serbian and Slovenian showed blank menu buttons and raw keys such as Options.SECTION[...] instead of text. Greek was not affected.
+Cause: empty translation template files were included in the mod by mistake. I18NEverywhere loaded them after the translations and overwrote the text with empty strings.
+Solution: the templates are no longer packaged. Just update the mod and restart the game.

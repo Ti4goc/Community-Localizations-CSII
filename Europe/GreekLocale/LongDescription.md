@@ -25,6 +25,10 @@ Translations live on [Crowdin](https://crowdin.com/project/community-localizatio
 
 Source code: [GitHub](https://github.com/Ti4goc/Community-Localizations-CSII). Flag artwork is based on [kapowaz/square-flags](https://github.com/kapowaz/square-flags).
 
+## Feedback
+
+Found a mistake or a problem? Tell me in the [forum thread](https://forum.paradoxplaza.com/forum/threads/balkans-localization.1955225/).
+
 ## Latest Update
 
-Six new languages: Albanian, Bosnian, Macedonian, Montenegrin, Serbian (Cyrillic) and Slovenian. Updated for Cities: Skylines II 1.7 and the Park Adventures expansion.
+Fixed missing text (blank menus and raw keys) in every language except Greek: empty translation templates shipped with 0.4.0 were overwriting the translations. Update the mod and restart the game.
