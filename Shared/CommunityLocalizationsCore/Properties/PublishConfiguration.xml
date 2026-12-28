@@ -1,0 +1,16 @@
+<Publish>
+  <!-- Filled in after the mod is published for the first time -->
+  <ModId Value="" />
+  <DisplayName Value="Community Localizations Core" />
+  <ShortDescription Value="Shared helper for the Community Localizations language packs" />
+  <!-- LongDescription and ChangeLog are filled in from the .md files during the build -->
+  <LongDescription></LongDescription>
+  <Thumbnail Value="Properties/Thumbnail.png" />
+  <Tag Value="Code Mod" />
+  <ForumLink Value="" />
+  <ModVersion Value="0.1.0" />
+  <GameVersion Value="1.7.*" />
+  <ChangeLog></ChangeLog>
+  <ExternalLink Type="github" Url="https://github.com/Ti4goc/Community-Localizations-CSII" />
+  <ContentFolder Value="$(OutputPath)" />
+</Publish>
